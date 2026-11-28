@@ -1,6 +1,28 @@
 {
- "updated_at": "2026-11-28T13:42:27Z",
+ "updated_at": "2026-11-28T21:25:46Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "권오율의 낭만 드라이브..🛞 #LNGSHOT #BeepBeep #SWISH (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "권오율의 낭만 드라이브..🛞 #LNGSHOT #BeepBeep #SWISH (YouTube)",
+   "when": "2026-11-28T17:00:14Z",
+   "url": "https://www.youtube.com/watch?v=fenfkNCqsw4"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "어서 와요 엔빌리지 사진관으로 | 가족사진 비하인드 | 2026 ENniversary - ENHYPEN (엔하이픈) (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "어서 와요 엔빌리지 사진관으로 | 가족사진 비하인드 | 2026 ENniversary - ENHYPEN (엔하이픈) (YouTube)",
+   "when": "2026-11-28T14:29:59Z",
+   "url": "https://www.youtube.com/watch?v=B775-vRakic"
+  },
   {
    "type": "video",
    "group": "lngshot",
@@ -135,6 +157,20 @@
    "body_en": "대장 토끼와 버니의 만남 기쁘다 🐰🩵🐰🖥️#NAYEON #나연 #BABY_ANGEL#ESTHERBUNNY #에스더버니 (YouTube)",
    "when": "2026-11-28T04:00:07Z",
    "url": "https://www.youtube.com/watch?v=XdUPSYwed4w"
+  },
+  {
+   "type": "tour",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Gira: ATEEZ",
+   "body": "ATEEZ en 2027: conciertos en Ámsterdam y Amberes confirmados - KarloBag.eu (Google Noticias)",
+   "title_en": "Tour: ATEEZ",
+   "body_en": "ATEEZ in 2027: Concerts in Amsterdam and Antwerp confirmed - KarloBag.eu (Google News)",
+   "when": "2026-11-28T03:58:52Z",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRldlbU1RSFYyOUZCNXE1OXVGTjJUWF9lb1F2YlUxMm5lU2h5UTlnSXBGWTlERHE5OHhESG9JaDFnMUlNaDkyaVpWVzZrNlJQWjNXdTY5ODlHWk5pcXk5THpfWERjdUFYeUdwTXJDaHMxWGVQR3d0VE5rRVZVTlVkTnRnRHFydUVzazFzbS1EcWtWalRHWEtSN1h1VFctXzdOUDVuVVNFelRiNGxIcWxIRjZ4dmFWd2Fn?oc=5",
+   "src_lang": "es",
+   "body_orig": "ATEEZ en 2027: conciertos en Ámsterdam y Amberes confirmados - KarloBag.eu (Google Noticias)",
+   "auto": true
   },
   {
    "type": "video",
@@ -663,42 +699,6 @@
    "body_en": "hey @bazzi, where u at?🌠how’d we do? #BeepBeep 🚗💨 #Bazzi #LNGSHOT #SWISH (YouTube)",
    "when": "2026-11-26T05:00:23Z",
    "url": "https://www.youtube.com/watch?v=Yk3Q4d6TfTw"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "Who’s good at ANGEL HANDS? 👼 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "Who’s good at ANGEL HANDS? 👼 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL (YouTube)",
-   "when": "2026-11-26T05:00:11Z",
-   "url": "https://www.youtube.com/watch?v=_SKdGfLjVnw"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "ENHYPEN 2027 Do Not Disturb Kit 3D Visualizer (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "ENHYPEN 2027 Do Not Disturb Kit 3D Visualizer (YouTube)",
-   "when": "2026-11-26T04:01:36Z",
-   "url": "https://www.youtube.com/watch?v=CBLNaobVCrw"
-  },
-  {
-   "type": "official",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Anuncio oficial de SEVENTEEN: comeback",
-   "body": "«[NOTICIAS] Se ha lanzado el OST original de 'Winter Sonata' de Amazon Audible, 'My Memory (versión japonesa)' con Jeonghan de Seventeen. QUILATES a todos...» (DIECISIETE en X).",
-   "title_en": "Official SEVENTEEN news: comeback",
-   "body_en": "«[NEWS] Amazon Audible’s original ‘Winter Sonata’ OST ‘My Memory (Japanese Version)’ featuring Seventeen’s Jeonghan has been released. CARAT everyone...» (SEVENTEEN en X).",
-   "when": "2026-11-26T03:05:41Z",
-   "url": "https://x.com/pledis_17/status/2125788050445959568",
-   "src_lang": "ko",
-   "body_orig": "«[NEWS] 세븐틴 정한이 참여한 아마존 오디블(Amazon Audible) 오리지널 ‘겨울연가’ OST ‘My Memory (Japanese Version)’가 발매되었습니다. 캐럿 여러분의 ...» (SEVENTEEN en X).",
-   "auto": true
   }
  ]
 }

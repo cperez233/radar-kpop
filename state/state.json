@@ -2716,7 +2716,13 @@
   "news:4746ba1240068cdc|feed": "2026-11-28T13:42:34Z",
   "news:9160d9dada35337e|feed": "2026-11-28T13:42:34Z",
   "news:6c0d488a4dc0e263|feed": "2026-11-28T13:42:34Z",
-  "news:b0b32b78bbe57358|feed": "2026-11-28T13:42:34Z"
+  "news:b0b32b78bbe57358|feed": "2026-11-28T13:42:34Z",
+  "news:0bc70e64f35f7265|feed": "2026-11-28T21:25:53Z",
+  "news:0bc70e64f35f7265|ntfy": "2026-11-28T21:25:53Z",
+  "news:0bc70e64f35f7265|pub:radarkpop-ateez-news": "2026-11-28T21:25:53Z",
+  "news:0bc70e64f35f7265|foro": "2026-11-28T21:25:53Z",
+  "news:01b22e5db733178d|feed": "2026-11-28T21:25:53Z",
+  "news:56fa0498f9856187|feed": "2026-11-28T21:25:53Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3904,8 +3910,6 @@
   }
  },
  "news_seen": [
-  "ba2c569350f370c1",
-  "ba34adda3018d21d",
   "ba36e88456e5fdd0",
   "ba57e8392c533ab5",
   "ba6a816ae3d30632",
@@ -4487,6 +4491,7 @@
   "ecd48dc055045b83",
   "eced83e1e9f79f6a",
   "ed108b2379080406",
+  "ed1147249bbe3a7b",
   "ed14d590283a4d80",
   "ed199b017fc964f2",
   "ed1c968f3e4c34a2",
@@ -4519,6 +4524,7 @@
   "ef3bc859f6c87e5c",
   "ef5b4ad702a7ab39",
   "ef8a04922b8cb598",
+  "ef8b90607c7d8228",
   "efe598dd236e82a1",
   "eff131f8d24f399b",
   "eff6ab4f2e056ba2",
@@ -4801,6 +4807,17 @@
     "ray"
    ],
    "t": "2026-11-28T04:39:57Z"
+  },
+  {
+   "g": "ateez",
+   "w": [
+    "2027",
+    "amberes",
+    "amsterdam",
+    "conciertos",
+    "confirmados"
+   ],
+   "t": "2026-11-28T21:25:46Z"
   }
  ],
  "discord_threads": {
