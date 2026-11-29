@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-29T02:32:09Z",
+  "updated_at": "2026-11-29T19:18:30Z",
   "source": "rsshub",
   "sample": false,
   "items": [
+    {
+      "id": "x-2127039916563656820",
+      "group": "twice",
+      "group_name": "TWICE",
+      "city": "Kaohsiung",
+      "country": "Taiwán",
+      "lat": 22.6273,
+      "lon": 120.3014,
+      "text": "2026 K-WONDER CONCERT <TRIANGLE> IN KAOHSIUNG THE PERFECT TRIANGLE #MISAMO 💕 #TWICE #트와이스 #MOMO #모모 #SANA #사나 #MINA #미나",
+      "url": "https://x.com/JYPETWICE/status/2127039916563656820",
+      "account": "JYPETWICE",
+      "when": "2026-11-29T14:00:09Z"
+    },
     {
       "id": "x-2126840528960708684",
       "group": "lngshot",

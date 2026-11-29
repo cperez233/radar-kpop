@@ -2773,7 +2773,29 @@
   "news:61d227a1a34d4e47|feed": "2026-11-29T11:03:40Z",
   "news:a54d90cef042fd21|feed": "2026-11-29T11:03:40Z",
   "news:c360291497770ee0|feed": "2026-11-29T11:03:40Z",
-  "news:a9fa9b413733bc84|feed": "2026-11-29T11:03:40Z"
+  "news:a9fa9b413733bc84|feed": "2026-11-29T11:03:40Z",
+  "next:enhypen:enhypen-auto-20261129-manila|feed": "2026-11-29T19:20:16Z",
+  "next:enhypen:enhypen-auto-20261129-manila|ntfy": "2026-11-29T19:20:16Z",
+  "next:enhypen:enhypen-auto-20261129-manila|pub:radarkpop-enhypen-shows": "2026-11-29T19:20:16Z",
+  "next:enhypen:enhypen-auto-20261129-manila|foro": "2026-11-29T19:20:16Z",
+  "rel:seventeen:2026-11-30|feed": "2026-11-29T19:20:16Z",
+  "rel:seventeen:2026-11-30|ntfy": "2026-11-29T19:20:16Z",
+  "rel:seventeen:2026-11-30|pub:radarkpop-seventeen-music": "2026-11-29T19:20:16Z",
+  "rel:seventeen:2026-11-30|foro": "2026-11-29T19:20:16Z",
+  "news:04e7ab9b6d4d831f|feed": "2026-11-29T19:20:16Z",
+  "news:04e7ab9b6d4d831f|ntfy": "2026-11-29T19:20:16Z",
+  "news:04e7ab9b6d4d831f|pub:radarkpop-twice-news": "2026-11-29T19:20:16Z",
+  "news:04e7ab9b6d4d831f|foro": "2026-11-29T19:20:16Z",
+  "official:twice:tour:2026-11-29|feed": "2026-11-29T19:20:16Z",
+  "official:twice:tour:2026-11-29|ntfy": "2026-11-29T19:20:16Z",
+  "official:twice:tour:2026-11-29|pub:radarkpop-twice-shows": "2026-11-29T19:20:16Z",
+  "official:twice:tour:2026-11-29|foro": "2026-11-29T19:20:16Z",
+  "news:baabbd311fcf9ed3|feed": "2026-11-29T19:20:16Z",
+  "news:8d87cc414c3e6648|feed": "2026-11-29T19:20:16Z",
+  "news:53ab525bb385fd12|feed": "2026-11-29T19:20:16Z",
+  "news:b13726ba442a5025|feed": "2026-11-29T19:20:16Z",
+  "news:3073d5fe4d4ffa8c|feed": "2026-11-29T19:20:16Z",
+  "news:72a5c3b96d148a46|feed": "2026-11-29T19:20:16Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3961,8 +3983,6 @@
   }
  },
  "news_seen": [
-  "bb3c3a9767a8eb7f",
-  "bb434866016962a9",
   "bb57c4641a1ef5ac",
   "bb581d0e337c12c6",
   "bb648d059e0b11bf",
@@ -4363,6 +4383,7 @@
   "dc7783e42ad48b43",
   "dc7b8c52b93d8f22",
   "dcb3677f0dc21a32",
+  "dcba542aa2ed577e",
   "dcba8a19263dceb4",
   "dccf2257ca0ffbe5",
   "dcfd65826c0280b9",
@@ -4739,6 +4760,7 @@
   "fe382faa86082acd",
   "fe4b2b0a717816b4",
   "fe521a8354b82d57",
+  "fe5d5ad9f0e86598",
   "fe976a0a49f20371",
   "fea57120d0712dc9",
   "fea5af9c7eee9880",
@@ -4763,18 +4785,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "arirang",
-    "kaohsiung",
-    "live",
-    "tour",
-    "viewing",
-    "world"
-   ],
-   "t": "2026-11-27T14:16:02Z"
-  },
   {
    "g": "enhypen",
    "w": [
@@ -4860,6 +4870,21 @@
     "zero"
    ],
    "t": "2026-11-29T11:03:34Z"
+  },
+  {
+   "g": "twice",
+   "w": [
+    "2027",
+    "confirmada",
+    "conoce",
+    "estrella",
+    "festival",
+    "jihyo",
+    "mar",
+    "pop",
+    "vina"
+   ],
+   "t": "2026-11-29T19:20:09Z"
   }
  ],
  "discord_threads": {

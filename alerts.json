@@ -1,6 +1,111 @@
 {
- "updated_at": "2026-11-29T11:03:34Z",
+ "updated_at": "2026-11-29T19:20:09Z",
  "alerts": [
+  {
+   "type": "next_stop",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "ENHYPEN sigue a Tokio",
+   "body": "Cerró en Manila. Siguiente parada: Tokio, Japón (1 dic, 2 dic), a unos 3.000 km.",
+   "title_en": "ENHYPEN moves on to Tokyo",
+   "body_en": "Wrapped up in Manila. Next stop: Tokyo, Japan (Dec 1, Dec 2), about 3,000 km away.",
+   "when": "2026-11-29T19:20:09Z",
+   "url": null
+  },
+  {
+   "type": "comeback",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "💿 Hoy sale «도겸과 정한 <정답 없는 여행> PHOTOBOOK» de SEVENTEEN",
+   "body": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
+   "title_en": "💿 SEVENTEEN's «도겸과 정한 <정답 없는 여행> PHOTOBOOK» is out today",
+   "body_en": "You can now listen to it! (or in a few hours, depending on your time zone)",
+   "when": "2026-11-29T19:20:09Z",
+   "url": "https://x.com/pledis_17/status/2125152454404902938",
+   "src_lang": "es",
+   "body_orig": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "‘ILY Season’ Special Clip | 2026 ENniversary - ENHYPEN (엔하이픈) (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "‘ILY Season’ Special Clip | 2026 ENniversary - ENHYPEN (엔하이픈) (YouTube)",
+   "when": "2026-11-29T14:30:03Z",
+   "url": "https://www.youtube.com/watch?v=tArhx5T8Nlw"
+  },
+  {
+   "type": "official",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Anuncio oficial de TWICE: gira",
+   "body": "«2026 CONCIERTO DE K-WONDER <TRIANGLE> EN KAOHSIUNG EL TRIÁNGULO PERFECTO #MISAMO 💕 #TWICE #트와이스 #MOMO #모모 #SANA #스나 #MINA #미나» (TWICE en X).",
+   "title_en": "Official TWICE news: tour",
+   "body_en": "«2026 K-WONDER CONCERT <TRIANGLE> IN KAOHSIUNG THE PERFECT TRIANGLE #MISAMO 💕 #TWICE #트와이스 #MOMO #모모 #SANA #스나 #MINA #미나» (TWICE en X).",
+   "when": "2026-11-29T14:00:09Z",
+   "url": "https://x.com/JYPETWICE/status/2127039916563656820",
+   "src_lang": "ko",
+   "body_orig": "«2026 K-WONDER CONCERT <TRIANGLE> IN KAOHSIUNG THE PERFECT TRIANGLE #MISAMO 💕 #TWICE #트와이스 #MOMO #모모 #SANA #사나 #MINA #미나» (TWICE en X).",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "Cuz I want #YEONJUN 🫵 #EN_IWantYou #TXT #JAY #ENHYPEN @TXT_bighit (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "Cuz I want #YEONJUN 🫵 #EN_IWantYou #TXT #JAY #ENHYPEN @TXT_bighit (YouTube)",
+   "when": "2026-11-29T13:35:37Z",
+   "url": "https://www.youtube.com/watch?v=66OQ45ZJNIo"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "#Bananas moves, #Masterpiece energy, #BeepBeep exit🍌🖼️🚗 #LNGSHOT #SWISH (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "#Bananas moves, #Masterpiece energy, #BeepBeep exit🍌🖼️🚗 #LNGSHOT #SWISH (YouTube)",
+   "when": "2026-11-29T13:00:36Z",
+   "url": "https://www.youtube.com/watch?v=ttinaMs3r54"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "I wish you had… #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "I wish you had… #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
+   "when": "2026-11-29T12:00:36Z",
+   "url": "https://www.youtube.com/watch?v=xSFqtpPc9bY"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "엔하이픈 ♡ 엔진, 함께 채울 네 컷의 프레임 | 포토이즘 비하인드 | 2026 ENniversary - ENHYPEN (엔하이픈) (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "엔하이픈 ♡ 엔진, 함께 채울 네 컷의 프레임 | 포토이즘 비하인드 | 2026 ENniversary - ENHYPEN (엔하이픈) (YouTube)",
+   "when": "2026-11-29T12:00:01Z",
+   "url": "https://www.youtube.com/watch?v=A8WRIJqbtsw"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "best photographer (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "best photographer (YouTube)",
+   "when": "2026-11-29T11:59:57Z",
+   "url": "https://www.youtube.com/watch?v=X0MBGDARBsw"
+  },
   {
    "type": "video",
    "group": "skz",
@@ -411,6 +516,20 @@
    "auto": true
   },
   {
+   "type": "tour",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Gira: TWICE",
+   "body": "Jihyo de TWICE es confirmada en el Festival de Viña del Mar 2027: Conoce a la estrella del K-pop - LOS40 (Google Noticias)",
+   "title_en": "Tour: TWICE",
+   "body_en": "TWICE's Jihyo is confirmed at the Viña del Mar Festival 2027: Meet the K-pop star - LOS40 (Google News)",
+   "when": "2026-11-27T15:09:39Z",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeDVQSWw5eUJnNlVMSnZEQmVhZ3ljd2pyNDZmQ0cyZEVlWHBRSkVjWTJySEJPSkFncWNNV09MS28yR001UWZ4b0NpTFM5c2hPVEdnYWJsX3htNkVKOTByNXYyREpMV09KUGpVakNoWEtrWU1lS0hHcEhlOHgtX0E1a29JWTFwUXdnVmFON1QxTUFIdW9sTm5Fb1BpbWR4SnVtNnFSWTlyT2h5bUR2LVlMOW9yM096Yy1sT1Vkc3lzdWpWQdIB1gFBVV95cUxPdld6MG4zTVFBdXBYTHVrSW9KektocHpzQzBIUzdPS2hmQjV0QWctem1fX2R3bTRmcUtOSm9DX3dZZjVWV1ZLaU1SZWFBU0hTV0hSNDFoRDNLYzk4THIxTWVvMXRqaWFhREY1XzdGaUJPMUJaOHkxR2NzZE9OaF9HT0xPSDVVb1FSQWJhcFlBZml3ZlhqS3FLODN4SU8wQ1ZRVUZWZDF0LVdMRFkyZU14WmZiZ05hT1R1QldPbXhDN0JURVFiT2pxSERKT2JuVE5BZFNUYXln?oc=5",
+   "src_lang": "es",
+   "body_orig": "Jihyo de TWICE es confirmada en el Festival de Viña del Mar 2027: Conoce a la estrella del K-pop - LOS40 (Google Noticias)",
+   "auto": true
+  },
+  {
    "type": "official",
    "group": "lngshot",
    "group_name": "LNGSHOT",
@@ -586,128 +705,6 @@
    "body_en": "[HOSHI TAMTAM] 캐리어에 샴푸가 터진 날🧴🧳 | 야시장 꼬치 먹방😋 | 호랑이의 시선 (YouTube)",
    "when": "2026-11-27T09:15:05Z",
    "url": "https://www.youtube.com/watch?v=zOWSZqesAJo"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "🌬️💨🪽 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "🌬️💨🪽 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL (YouTube)",
-   "when": "2026-11-27T09:00:04Z",
-   "url": "https://www.youtube.com/watch?v=CLQ8pHtsp6M"
-  },
-  {
-   "type": "official",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Anuncio oficial de ATEEZ: gira",
-   "body": "«[📢] 2027 ATEEZ WORLD TOUR ZERO A TODOS EN EUROPA 🏴‍☠️ Información del Tour: https://ateezlive.com 🔗 Información del Evento: https://bit.ly/4AR1jpJ 🔗 Línea...» (ATEEZ en X).",
-   "title_en": "Official ATEEZ news: tour",
-   "body_en": "«[📢] 2027 ATEEZ WORLD TOUR ZERO TO ALL IN EUROPE 🏴‍☠️ Tour Information: https://ateezlive.com 🔗 Event Information: https://bit.ly/4AR1jpJ 🔗 Line...» (ATEEZ en X).",
-   "when": "2026-11-27T09:00:00Z",
-   "url": "https://x.com/ATEEZofficial/status/2126239608526586294",
-   "src_lang": "ko",
-   "body_orig": "«[📢] 2027 ATEEZ WORLD TOUR ZERO TO ALL IN EUROPE 🏴‍☠️ Tour Information : https://ateezlive.com 🔗 개최안내 : https://bit.ly/4AR1jpJ 🔗 선...» (ATEEZ en X).",
-   "auto": true
-  },
-  {
-   "type": "official",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Anuncio oficial de ATEEZ: gira",
-   "body": "«[📢] 2027 ATEEZ WORLD TOUR ZERO A TODOS EN EUROPA 🏴‍☠️ Información del Tour: https://ateezlive.com 🔗 Información del Evento: https://bit.ly/4AR1jpJ 🔗 Línea...» (ATEEZ en X).",
-   "title_en": "Official ATEEZ news: tour",
-   "body_en": "«[📢] 2027 ATEEZ WORLD TOUR ZERO TO ALL IN EUROPE 🏴‍☠️ Tour Information: https://ateezlive.com 🔗 Event Information: https://bit.ly/4AR1jpJ 🔗 Line...» (ATEEZ en X).",
-   "when": "2026-11-27T09:00:00Z",
-   "url": "https://x.com/ATEEZofficial/status/2126239608526586294",
-   "src_lang": "ko",
-   "body_orig": "«[📢] 2027 ATEEZ WORLD TOUR ZERO TO ALL IN EUROPE 🏴‍☠️ Tour Information : https://ateezlive.com 🔗 개최안내 : https://bit.ly/4AR1jpJ 🔗 선...» (ATEEZ en X).",
-   "auto": true
-  },
-  {
-   "type": "official",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Anuncio oficial de ATEEZ: gira",
-   "body": "«[📢] 2027 ATEEZ WORLD TOUR ZERO TO ALL IN EUROPE 🏴‍☠️ Información de la gira: https://ateezlive.com 🔗 Información sobre las fechas: https://bit.ly/4AR1jpJ 🔗 Pre...» (ATEEZ en X).",
-   "title_en": "Official ATEEZ news: tour",
-   "body_en": "«[📢] 2027 ATEEZ WORLD TOUR ZERO TO ALL IN EUROPE 🏴‍☠️ Tour Information: https://ateezlive.com 🔗 Event Information: https://bit.ly/4AR1jpJ 🔗 Tick...» (ATEEZ on X).",
-   "when": "2026-11-27T09:00:00Z",
-   "url": "https://x.com/ATEEZofficial/status/2126239608526586294",
-   "src_lang": "ko",
-   "body_orig": "«[📢] 2027 ATEEZ WORLD TOUR ZERO TO ALL IN EUROPE 🏴‍☠️ Tour Information : https://ateezlive.com 🔗 개최안내 : https://bit.ly/4AR1jpJ 🔗 선...» (ATEEZ en X).",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "Where you at @Official_JayDon 📞 #BeepBeep #JayDon #LNGSHOT #SWISH (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "Where you at @Official_JayDon 📞 #BeepBeep #JayDon #LNGSHOT #SWISH (YouTube)",
-   "when": "2026-11-27T07:00:20Z",
-   "url": "https://www.youtube.com/watch?v=jnu_QllVQOU"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "Poses for ANGELS ✌️ #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "Poses for ANGELS ✌️ #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL (YouTube)",
-   "when": "2026-11-27T06:00:32Z",
-   "url": "https://www.youtube.com/watch?v=7b663Du90Jc"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "끼드럭🐷🐰 vs 찡얼찡얼🐶 #StrayKids #스트레이키즈 #스키즈코드 #SKZCODE #랜덤여행 #RANDOM_Trip #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "끼드럭🐷🐰 vs 찡얼찡얼🐶 #StrayKids #스트레이키즈 #스키즈코드 #SKZCODE #랜덤여행 #RANDOM_Trip #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-11-27T04:59:30Z",
-   "url": "https://www.youtube.com/watch?v=CMl4zudk9W4"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "Office life is quite hard.. 🗂️📑 TWICE #트와이스 #NAYEON #나연 #NA_sty #BOY (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "Office life is quite hard.. 🗂️📑 TWICE #트와이스 #NAYEON #나연 #NA_sty #BOY (YouTube)",
-   "when": "2026-11-27T04:00:36Z",
-   "url": "https://www.youtube.com/watch?v=V5vA3xDy7Uw"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "#OHYUL #RYUL where you at? ʙᴇᴇᴘ ʙᴇᴇᴘ✋🤚 #LNGSHOT #BeepBeep #SWISH (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "#OHYUL #RYUL where you at? ʙᴇᴇᴘ ʙᴇᴇᴘ✋🤚 #LNGSHOT #BeepBeep #SWISH (YouTube)",
-   "when": "2026-11-27T03:00:27Z",
-   "url": "https://www.youtube.com/watch?v=52FoeMgfQB8"
-  },
-  {
-   "type": "tour",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Gira: TWICE",
-   "body": "Jihyo de TWICE podría llegar al Festival de Viña del Mar - Unnie Pop (Google Noticias)",
-   "title_en": "Tour: TWICE",
-   "body_en": "TWICE's Jihyo could be coming to the Viña del Mar Festival - Unnie Pop (Google News)",
-   "when": "2026-11-27T02:50:52Z",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNi1zbmxlazZrU2FFR0RXZXRhbWFXYjFwekxJUGhXbUJLY2lxV1RSdnhZSGtLQ2ktVklOWTJkRjAzMDE2Wlh5dXFXUjRlYmphZDJPR2VGR1lOUXU0czhUMDlBbGFPbmQ5anVzdzNPNU9PeVZxWDFSbkRmcElKYlp3ODE1VW95SDFmNUl6WC1ycnZXZw?oc=5",
-   "src_lang": "es",
-   "body_orig": "Jihyo de TWICE podría llegar al Festival de Viña del Mar - Unnie Pop (Google Noticias)",
-   "auto": true
   }
  ]
 }
