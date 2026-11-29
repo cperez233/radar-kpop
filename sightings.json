@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-11-26T13:14:48Z",
+  "updated_at": "2026-11-29T02:32:09Z",
   "source": "rsshub",
   "sample": false,
   "items": [
+    {
+      "id": "x-2126840528960708684",
+      "group": "lngshot",
+      "group_name": "LNGSHOT",
+      "city": "Seúl",
+      "country": "Corea del Sur",
+      "lat": 37.5665,
+      "lon": 126.978,
+      "text": "[TEAM LNGSHOT] 261129 SBS 인기가요 미니팬미팅 참여자 인원 체크 안내 📍 시간 : 1-140번 : 10:20AM 📍 장소 : 아싸아트홀 (서울 강서구 마곡중앙8로3길 31) 참여하시는 분들은 아래 장소로 모여 번호 순서대로 대기하여 주시기 바랍니다. - 내부에 Q&A 코너 질문 작성 공간을 마련해 두었습니다✍️ #LNGSHOT #SWISH",
+      "url": "https://x.com/LNGSHOT4sho/status/2126840528960708684",
+      "account": "LNGSHOT4sho",
+      "when": "2026-11-29T00:47:51Z"
+    },
     {
       "id": "x-2125122242770297274",
       "group": "seventeen",

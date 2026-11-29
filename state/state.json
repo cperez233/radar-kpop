@@ -2722,7 +2722,44 @@
   "news:0bc70e64f35f7265|pub:radarkpop-ateez-news": "2026-11-28T21:25:53Z",
   "news:0bc70e64f35f7265|foro": "2026-11-28T21:25:53Z",
   "news:01b22e5db733178d|feed": "2026-11-28T21:25:53Z",
-  "news:56fa0498f9856187|feed": "2026-11-28T21:25:53Z"
+  "news:56fa0498f9856187|feed": "2026-11-28T21:25:53Z",
+  "today:enhypen:enhypen-auto-20261129-manila|feed": "2026-11-29T02:33:28Z",
+  "today:enhypen:enhypen-auto-20261129-manila|ntfy": "2026-11-29T02:33:28Z",
+  "today:enhypen:enhypen-auto-20261129-manila|pub:radarkpop-enhypen-shows": "2026-11-29T02:33:28Z",
+  "today:enhypen:enhypen-auto-20261129-manila|pub:radarkpop-pais-filipinas": "2026-11-29T02:33:28Z",
+  "today:enhypen:enhypen-auto-20261129-manila|foro": "2026-11-29T02:33:28Z",
+  "news:f6391e6c85688bac|feed": "2026-11-29T02:33:28Z",
+  "news:f6391e6c85688bac|ntfy": "2026-11-29T02:33:28Z",
+  "news:f6391e6c85688bac|pub:radarkpop-seventeen-news": "2026-11-29T02:33:28Z",
+  "news:f6391e6c85688bac|foro": "2026-11-29T02:33:28Z",
+  "official:twice:comeback:2026-11-29|feed": "2026-11-29T02:33:28Z",
+  "official:twice:comeback:2026-11-29|ntfy": "2026-11-29T02:33:28Z",
+  "official:twice:comeback:2026-11-29|pub:radarkpop-twice-music": "2026-11-29T02:33:28Z",
+  "official:twice:comeback:2026-11-29|foro": "2026-11-29T02:33:28Z",
+  "official:lngshot:comeback:2026-11-29|feed": "2026-11-29T02:33:28Z",
+  "official:lngshot:comeback:2026-11-29|ntfy": "2026-11-29T02:33:28Z",
+  "official:lngshot:comeback:2026-11-29|pub:radarkpop-lngshot-music": "2026-11-29T02:33:28Z",
+  "official:lngshot:comeback:2026-11-29|foro": "2026-11-29T02:33:28Z",
+  "official:seventeen:comeback:2026-11-29|feed": "2026-11-29T02:33:28Z",
+  "official:seventeen:comeback:2026-11-29|ntfy": "2026-11-29T02:33:28Z",
+  "official:seventeen:comeback:2026-11-29|pub:radarkpop-seventeen-music": "2026-11-29T02:33:28Z",
+  "official:seventeen:comeback:2026-11-29|foro": "2026-11-29T02:33:28Z",
+  "official:enhypen:comeback:2026-11-29|feed": "2026-11-29T02:33:28Z",
+  "official:enhypen:comeback:2026-11-29|ntfy": "2026-11-29T02:33:28Z",
+  "official:enhypen:comeback:2026-11-29|pub:radarkpop-enhypen-music": "2026-11-29T02:33:28Z",
+  "official:enhypen:comeback:2026-11-29|foro": "2026-11-29T02:33:28Z",
+  "official:cortis:comeback:2026-11-29|feed": "2026-11-29T02:33:28Z",
+  "official:cortis:comeback:2026-11-29|ntfy": "2026-11-29T02:33:28Z",
+  "official:cortis:comeback:2026-11-29|pub:radarkpop-cortis-music": "2026-11-29T02:33:28Z",
+  "official:cortis:comeback:2026-11-29|foro": "2026-11-29T02:33:28Z",
+  "official:ateez:tour:2026-11-29|feed": "2026-11-29T02:33:28Z",
+  "official:ateez:tour:2026-11-29|ntfy": "2026-11-29T02:33:28Z",
+  "official:ateez:tour:2026-11-29|pub:radarkpop-ateez-shows": "2026-11-29T02:33:28Z",
+  "official:ateez:tour:2026-11-29|foro": "2026-11-29T02:33:28Z",
+  "official:ateez:comeback:2026-11-29|feed": "2026-11-29T02:33:28Z",
+  "official:ateez:comeback:2026-11-29|ntfy": "2026-11-29T02:33:28Z",
+  "official:ateez:comeback:2026-11-29|pub:radarkpop-ateez-music": "2026-11-29T02:33:28Z",
+  "official:ateez:comeback:2026-11-29|foro": "2026-11-29T02:33:28Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3910,8 +3947,6 @@
   }
  },
  "news_seen": [
-  "ba36e88456e5fdd0",
-  "ba57e8392c533ab5",
   "ba6a816ae3d30632",
   "ba71ef19905f987b",
   "ba7eb0e313ca0a56",
@@ -4045,6 +4080,7 @@
   "c5fb1ca15730cd20",
   "c61238f80b0d0d8f",
   "c61aa9ac35565fc2",
+  "c62eebb2557c7a7f",
   "c6413dde12774574",
   "c643b56965722404",
   "c645379a823bc667",
@@ -4592,6 +4628,7 @@
   "f5b794cd30a8ec4e",
   "f5fc9975a19d961a",
   "f636e3b93b8b0a3c",
+  "f6391e6c85688bac",
   "f65a357c393581df",
   "f679a0c04f86ea7e",
   "f6867dc340c1b8e4",
@@ -4713,38 +4750,6 @@
  ],
  "news_topics": [
   {
-   "g": "bts",
-   "w": [
-    "brilla",
-    "concierto",
-    "consecutivos",
-    "dias",
-    "dios",
-    "durante",
-    "global",
-    "jimin",
-    "kaohsiung",
-    "pasion",
-    "tendencia",
-    "tres"
-   ],
-   "t": "2026-11-26T22:28:36Z"
-  },
-  {
-   "g": "blackpink",
-   "w": [
-    "2027",
-    "espectaculo",
-    "live",
-    "pop",
-    "tour",
-    "tributo",
-    "world",
-    "zagreb"
-   ],
-   "t": "2026-11-26T22:28:36Z"
-  },
-  {
    "g": "twice",
    "w": [
     "festival",
@@ -4818,6 +4823,26 @@
     "confirmados"
    ],
    "t": "2026-11-28T21:25:46Z"
+  },
+  {
+   "g": "seventeen",
+   "w": [
+    "antigolpes",
+    "azul",
+    "bolsa",
+    "compartimentos",
+    "concierto",
+    "eva",
+    "fans",
+    "funda",
+    "gris",
+    "hombro",
+    "impermeable",
+    "lightstick",
+    "negro",
+    "pop"
+   ],
+   "t": "2026-11-29T02:33:21Z"
   }
  ],
  "discord_threads": {

@@ -1,6 +1,31 @@
 {
- "updated_at": "2026-11-28T21:25:46Z",
+ "updated_at": "2026-11-29T02:33:21Z",
  "alerts": [
+  {
+   "type": "stop_today",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Hoy ENHYPEN abre en Manila",
+   "body": "Manila. Hora aproximada, confirma en la boletería.",
+   "title_en": "Today ENHYPEN opens in Manila",
+   "body_en": "Manila. Approximate time, check with the box office.",
+   "when": "2026-11-29T02:33:21Z",
+   "url": null
+  },
+  {
+   "type": "official",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Anuncio oficial de LNGSHOT: comeback",
+   "body": "«[TEAM LNGSHOT] 261129 SBS Inkigayo Mini Fan Meeting Participante Verificar información 📍 Hora: 1-140: 10:20AM 📍 Ubicación: Assa Art Hall (3 Magokjungang 8-ro 3-gil, Gangseo-gu, Seúl...» (LNGSHOT en X).",
+   "title_en": "Official LNGSHOT news: comeback",
+   "body_en": "«[TEAM LNGSHOT] 261129 SBS Inkigayo Mini Fan Meeting Participant Check Information 📍 Time: 1-140: 10:20AM 📍 Location: Assa Art Hall (3 Magokjungang 8-ro 3-gil, Gangseo-gu, Seoul...» (LNGSHOT en X).",
+   "when": "2026-11-29T00:47:51Z",
+   "url": "https://x.com/LNGSHOT4sho/status/2126840528960708684",
+   "src_lang": "ko",
+   "body_orig": "«[TEAM LNGSHOT] 261129 SBS 인기가요 미니팬미팅 참여자 인원 체크 안내 📍 시간 : 1-140번 : 10:20AM 📍 장소 : 아싸아트홀 (서울 강서구 마곡중앙8로3길 3...» (LNGSHOT en X).",
+   "auto": true
+  },
   {
    "type": "video",
    "group": "lngshot",
@@ -44,6 +69,34 @@
    "body_en": "[하니랑 슈아랑] EP.2 DREAMPLATE🍳 | 요리 (HANISHUA EP.2 DREAMPLATE🍳 | Cooking) (YouTube)",
    "when": "2026-11-28T12:59:58Z",
    "url": "https://www.youtube.com/watch?v=E9MKc9e2L-k"
+  },
+  {
+   "type": "tour",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Gira: SEVENTEEN",
+   "body": "Funda EVA Para Lightstick De Concierto, Bolsa De Hombro Con Compartimentos, Impermeable Y Antigolpes, Para Seventeen Y Fans Del K-Pop (Negr… (Google Noticias)",
+   "title_en": "Tour: SEVENTEEN",
+   "body_en": "EVA Case for Concert Lightstick, Shoulder Bag with Compartments, Waterproof and Shockproof, for Seventeen and K-Pop Fans (Black… (Google News)",
+   "when": "2026-11-28T12:39:47Z",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdHBtclpKcW0tQ2ptRDg5UmtBdzdLVDVobVBrSlMwZU1EQXFsLVpBSURVMUR6RExFLXl1dWd1a0VSdnNWZ01sYnNTWk9CMUVRLTFXQTJqb1JIdUJwOUJsZ0wtNHJnaDI2NnJ1YWd4UDFmOHhUb2ZnYzB3MFYzdF9RUTB3WElVaXYzUGM1NkdySkFJbTBUdG9XNEw5SQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "Funda EVA Para Lightstick De Concierto, Bolsa De Hombro Con Compartimentos, Impermeable Y Antigolpes, Para Seventeen Y Fans Del K-Pop (Negr… (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "official",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Anuncio oficial de TWICE: comeback",
+   "body": "«¡Nayeon & Show! Un ángel de la vida real hoy 🪽 ONCE...» (DOS VECES en X).",
+   "title_en": "Official TWICE news: comeback",
+   "body_en": "«Nayeon & Show! A real-life angel today 🪽 ONCE...» (TWICE en X).",
+   "when": "2026-11-28T10:40:22Z",
+   "url": "https://x.com/JYPETWICE/status/2126627251068506181",
+   "src_lang": "ko",
+   "body_orig": "«나연 & 쇼! 음악중심 오늘 음중 완전 찐 천사 그 자체🪽미니 팬미팅까지 와준 원스들도 천사 아닐 리 없잖아 👼🏻🩵 A real-life angel today 🪽 ONCE...» (TWICE en X).",
+   "auto": true
   },
   {
    "type": "official",
@@ -113,6 +166,20 @@
    "body_en": "네 사랑을 절대 잊지 않아💖 #EN_IWantYou #THE_SIN_PARALLEL_WORLD #ENHYPEN (YouTube)",
    "when": "2026-11-28T08:24:43Z",
    "url": "https://www.youtube.com/watch?v=U7Uqmm89dSA"
+  },
+  {
+   "type": "official",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Anuncio oficial de ENHYPEN: comeback",
+   "body": "«[#ENHYPEN De Hoy] ¡Del escenario al mini fanmeeting! Fue lindo poder celebrar anticipadamente el 6to aniversario del debut con Engine 🎂 Fue un momento divertido que derritió el frío 🩵 #261128 @...» (ENHYPEN es",
+   "title_en": "Official ENHYPEN news: comeback",
+   "body_en": "«[#Today's ENHYPEN] From the stage to the mini fan meeting! It was nice to be able to celebrate the 6th anniversary of debut in advance with Engine 🎂 It was a fun time that melted away the cold 🩵 #261128 @ ...» (ENHYPEN en",
+   "when": "2026-11-28T07:50:00Z",
+   "url": "https://x.com/ENHYPEN/status/2126584377245368523",
+   "src_lang": "ko",
+   "body_orig": "«[#오늘의ENHYPEN] 무대부터 미니팬미팅까지! 엔진과 함께 미리 데뷔 6주년도 축하할 수 있어 좋았어요 🎂 추위도 사르르 녹여버린 즐거운 시간🩵 #261128 @ ...» (ENHYPEN en X).",
+   "auto": true
   },
   {
    "type": "video",
@@ -259,6 +326,20 @@
    "auto": true
   },
   {
+   "type": "official",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Anuncio oficial de CORTIS: comeback",
+   "body": "«¡Inicia el Black Friday de RSD con CORTIS! 🔥 ¡'GREENGREEN_playextended (Vinyl RSD ver.)' ya está disponible! 🔗 https://recordstoreday.com/stores #CORTIS#...» (CORTIS en X).",
+   "title_en": "Official CORTIS news: comeback",
+   "body_en": "«Kick off RSD Black Friday with CORTIS! 🔥 ‘GREENGREEN_playextended (Vinyl RSD ver.)’ is out now! 🔗 https://recordstoreday.com/stores #CORTIS #...» (CORTIS en X).",
+   "when": "2026-11-27T13:00:02Z",
+   "url": "https://x.com/cortis_bighit/status/2126300014616129798",
+   "src_lang": "en",
+   "body_orig": "«Kick off RSD Black Friday with CORTIS! 🔥 ‘GREENGREEN_playextended (Vinyl RSD ver.)’ is out now! 🔗 https://recordstoreday.com/stores #CORTIS #...» (CORTIS en X).",
+   "auto": true
+  },
+  {
    "type": "video",
    "group": "enhypen",
    "group_name": "ENHYPEN",
@@ -336,6 +417,20 @@
    "url": "https://www.youtube.com/watch?v=MyZ3f4pP5-Y"
   },
   {
+   "type": "official",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Anuncio oficial de SEVENTEEN: comeback",
+   "body": "«Consejos para salir con hombres #Respuesta correcta #EP2 ▶️ https://youtube.com/shorts/8zuuQW5-W0g 🎬 LANZAMIENTO: Todos los jueves 8PM (KST) 👉 AL AIRE: Weverse, Hulu (Japón), viernes...» (SEVENTEEN en X).",
+   "title_en": "Official SEVENTEEN news: comeback",
+   "body_en": "«Tips for dating men #Correct answer #EP2 ▶️ https://youtube.com/shorts/8zuuQW5-W0g 🎬 RELEASE : Every Thursday 8PM (KST) 👉 ON-AIR : Weverse, Hulu (Japan), friDa...» (SEVENTEEN en X).",
+   "when": "2026-11-27T11:00:17Z",
+   "url": "https://x.com/pledis_17/status/2126269878701314235",
+   "src_lang": "ko",
+   "body_orig": "«남찍사 꿀팁 #정답행 #EP2 ▶️ https://youtube.com/shorts/8zuuQW5-W0g 🎬 RELEASE : Every Thursday 8PM (KST) 👉 ON-AIR : Weverse, Hulu(Japan), friDa...» (SEVENTEEN en X).",
+   "auto": true
+  },
+  {
    "type": "video",
    "group": "seventeen",
    "group_name": "SEVENTEEN",
@@ -378,6 +473,20 @@
    "body_en": "🌬️💨🪽 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL (YouTube)",
    "when": "2026-11-27T09:00:04Z",
    "url": "https://www.youtube.com/watch?v=CLQ8pHtsp6M"
+  },
+  {
+   "type": "official",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Anuncio oficial de ATEEZ: gira",
+   "body": "«[📢] 2027 ATEEZ WORLD TOUR ZERO A TODOS EN EUROPA 🏴‍☠️ Información del Tour: https://ateezlive.com 🔗 Información del Evento: https://bit.ly/4AR1jpJ 🔗 Línea...» (ATEEZ en X).",
+   "title_en": "Official ATEEZ news: tour",
+   "body_en": "«[📢] 2027 ATEEZ WORLD TOUR ZERO TO ALL IN EUROPE 🏴‍☠️ Tour Information: https://ateezlive.com 🔗 Event Information: https://bit.ly/4AR1jpJ 🔗 Line...» (ATEEZ en X).",
+   "when": "2026-11-27T09:00:00Z",
+   "url": "https://x.com/ATEEZofficial/status/2126239608526586294",
+   "src_lang": "ko",
+   "body_orig": "«[📢] 2027 ATEEZ WORLD TOUR ZERO TO ALL IN EUROPE 🏴‍☠️ Tour Information : https://ateezlive.com 🔗 개최안내 : https://bit.ly/4AR1jpJ 🔗 선...» (ATEEZ en X).",
+   "auto": true
   },
   {
    "type": "official",
@@ -605,100 +714,6 @@
    "body_en": "Cuz I want #김연경 🫵#EN_IWantYou #kimyeonkoung #ENHYPEN (YouTube)",
    "when": "2026-11-26T11:06:53Z",
    "url": "https://www.youtube.com/watch?v=-t12mgK7WbY"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "랜덤 여행 (RANDOM Trip) #1｜[SKZ CODE] Ep.106 (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "랜덤 여행 (RANDOM Trip) #1｜[SKZ CODE] Ep.106 (YouTube)",
-   "when": "2026-11-26T11:00:05Z",
-   "url": "https://www.youtube.com/watch?v=Fuln7IeZgZc"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "free snack? #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "free snack? #CORTIS #코르티스 (YouTube)",
-   "when": "2026-11-26T09:00:07Z",
-   "url": "https://www.youtube.com/watch?v=LW2NqxjICY8"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "진짜 미쳤나 보다 #정답행 #EP2 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "진짜 미쳤나 보다 #정답행 #EP2 (YouTube)",
-   "when": "2026-11-26T07:59:58Z",
-   "url": "https://www.youtube.com/watch?v=VtD5412Ekdo"
-  },
-  {
-   "type": "roster",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "📰 Wonwoo (SEVENTEEN) terminó el servicio militar",
-   "body": "Noticia (sin confirmar): «\"0102\" Evento sorpresa para celebrar la baja del servicio militar de Seventeen Wonwoo - Fan & Star | Artículo - El hecho »",
-   "title_en": "📰 Wonwoo (SEVENTEEN) finished military service",
-   "body_en": "Noticia (sin confirmar): «\"0102\" Surprise event to celebrate Seventeen Wonwoo's discharge from military service - Fan & Star | Article - The Fact »",
-   "when": "2026-11-26T07:02:48Z",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qMWc3U1RZVkJXSmxLZ3VSelJqNUFhTFJjU1JzbXBBaGE0Q3NvZE11M0pGdUxIckNZc0pUWHpUaTVpVm9FbV9YNHZJNXZtOWVfNjlCNXZFblNGUmxySW01SG9MQQ?oc=5",
-   "src_lang": "ko",
-   "body_orig": "Noticia (sin confirmar): «\"0102\" 세븐틴 원우 전역 축하 위한 깜짝 이벤트 - 팬앤스타 | 기사 - 더팩트»",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "조금만 자르랬자나 조금만! #TWICE #NAYEON #나연 #NA_sty #BABY_ANGEL (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "조금만 자르랬자나 조금만! #TWICE #NAYEON #나연 #NA_sty #BABY_ANGEL (YouTube)",
-   "when": "2026-11-26T07:00:11Z",
-   "url": "https://www.youtube.com/watch?v=tIqz9hywVjE"
-  },
-  {
-   "type": "official",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Anuncio oficial de LNGSHOT: comeback",
-   "body": "«[AVISO] Información sobre la sesión de autógrafos para fans con motivo del lanzamiento del EP [S.W.I.S.H.] de LNGSHOT (First Music) https://weverse.io/lngshot/notice/41354 #LNGSHOT #SWISH» (LNGSHOT en X).",
-   "title_en": "Official LNGSHOT news: comeback",
-   "body_en": "«[NOTICE] LNGSHOT EP [S.W.I.S.H.] Release Celebration Fan Signing Event Notice (First Music) https://weverse.io/lngshot/notice/41354 #LNGSHOT #SWISH» (LNGSHOT on X).",
-   "when": "2026-11-26T06:01:54Z",
-   "url": "https://x.com/LNGSHOT4sho/status/2125832399242375416",
-   "src_lang": "ko",
-   "body_orig": "«[NOTICE] LNGSHOT EP [S.W.I.S.H.] 발매 기념 팬사인회 안내 (퍼스트뮤직) https://weverse.io/lngshot/notice/41354 #LNGSHOT #SWISH» (LNGSHOT en X).",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "With BABY ANGEL #CHAERYEONG 👼🪽 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL #ITZY (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "With BABY ANGEL #CHAERYEONG 👼🪽 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL #ITZY (YouTube)",
-   "when": "2026-11-26T06:00:32Z",
-   "url": "https://www.youtube.com/watch?v=0soazIuTNwg"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "hey @bazzi, where u at?🌠how’d we do? #BeepBeep 🚗💨 #Bazzi #LNGSHOT #SWISH (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "hey @bazzi, where u at?🌠how’d we do? #BeepBeep 🚗💨 #Bazzi #LNGSHOT #SWISH (YouTube)",
-   "when": "2026-11-26T05:00:23Z",
-   "url": "https://www.youtube.com/watch?v=Yk3Q4d6TfTw"
   }
  ]
 }
