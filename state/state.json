@@ -2759,7 +2759,21 @@
   "official:ateez:comeback:2026-11-29|feed": "2026-11-29T02:33:28Z",
   "official:ateez:comeback:2026-11-29|ntfy": "2026-11-29T02:33:28Z",
   "official:ateez:comeback:2026-11-29|pub:radarkpop-ateez-music": "2026-11-29T02:33:28Z",
-  "official:ateez:comeback:2026-11-29|foro": "2026-11-29T02:33:28Z"
+  "official:ateez:comeback:2026-11-29|foro": "2026-11-29T02:33:28Z",
+  "news:fcabcf5d1338f31a|feed": "2026-11-29T11:03:40Z",
+  "news:fcabcf5d1338f31a|ntfy": "2026-11-29T11:03:40Z",
+  "news:fcabcf5d1338f31a|pub:radarkpop-ateez-news": "2026-11-29T11:03:40Z",
+  "news:fcabcf5d1338f31a|foro": "2026-11-29T11:03:40Z",
+  "news:adc0d0169bb396eb|feed": "2026-11-29T11:03:40Z",
+  "news:b86c3a98203f75d1|feed": "2026-11-29T11:03:40Z",
+  "news:19adc0fe2e1473e1|feed": "2026-11-29T11:03:40Z",
+  "news:fb8e2780b7489f07|feed": "2026-11-29T11:03:40Z",
+  "news:486d31a1cf39ebae|feed": "2026-11-29T11:03:40Z",
+  "news:d8490bd5bc559d05|feed": "2026-11-29T11:03:40Z",
+  "news:61d227a1a34d4e47|feed": "2026-11-29T11:03:40Z",
+  "news:a54d90cef042fd21|feed": "2026-11-29T11:03:40Z",
+  "news:c360291497770ee0|feed": "2026-11-29T11:03:40Z",
+  "news:a9fa9b413733bc84|feed": "2026-11-29T11:03:40Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3947,16 +3961,6 @@
   }
  },
  "news_seen": [
-  "ba6a816ae3d30632",
-  "ba71ef19905f987b",
-  "ba7eb0e313ca0a56",
-  "baab2ae5143b7e41",
-  "baf9542031aa987f",
-  "baffdb70106f1b7b",
-  "bb0e8b50bba268c4",
-  "bb17286b84c0b911",
-  "bb28959efdf88008",
-  "bb2c77d4cdc13d0d",
   "bb3c3a9767a8eb7f",
   "bb434866016962a9",
   "bb57c4641a1ef5ac",
@@ -3981,6 +3985,7 @@
   "bcfea4aa85be7a4d",
   "bd00707e69ee4ce4",
   "bd0afd78437c57c1",
+  "bd14329baed8e768",
   "bd33629bcebf630e",
   "bd3d35beabde84d4",
   "bd4e2c5e453df11f",
@@ -4051,6 +4056,7 @@
   "c3082bd6a7f34f5d",
   "c32ce9cd472e2adc",
   "c353c991b4669588",
+  "c360291497770ee0",
   "c367d4415a1ae8ed",
   "c369457d8aeb3cd9",
   "c386eea7c7324b32",
@@ -4175,6 +4181,7 @@
   "cd2aca0a58a19e55",
   "cd35cdba24fbd127",
   "cd37756912cad8fe",
+  "cd3992a194610c27",
   "cd3ac4fc95d3e5de",
   "cd57fd122d4e5e37",
   "cd8e159ef6d6c810",
@@ -4183,6 +4190,7 @@
   "cdcffd89759f760b",
   "cdd4e838c093bb89",
   "ce022f285215ae61",
+  "ce266273e7d1e9ac",
   "ce2fad664ceb2800",
   "ce3219c4c24782d6",
   "ce322fa6405e1bba",
@@ -4306,6 +4314,7 @@
   "d80bd76553e6ed2e",
   "d80e74e16f50f6fa",
   "d8194771eb44d908",
+  "d8490bd5bc559d05",
   "d84faca8e271b611",
   "d872ffa2183b9e41",
   "d884c6152f7a8a33",
@@ -4336,6 +4345,7 @@
   "daae34e37e365afb",
   "dad1e8bb8f901612",
   "dad4fd2478aa9ffd",
+  "dad8fdf664e0f11a",
   "db205e8ab3c06062",
   "db23c43df82fe22f",
   "db2a194f9821fce3",
@@ -4507,6 +4517,7 @@
   "eb1885ac5e4c922e",
   "eb28bba42f57cdd4",
   "eb33633ce9cafec5",
+  "eb34e916105e1322",
   "eb558a7f511fcba0",
   "eb669ec7e31c809e",
   "eb6a6a6b4b01e1c8",
@@ -4581,6 +4592,7 @@
   "f11ad5515978605e",
   "f13094d2fdd2217f",
   "f19c71e43b0811ba",
+  "f1b87be14b64a33e",
   "f1bccd2321c99369",
   "f1c96f2b12246041",
   "f1f17845f2b9d0a0",
@@ -4691,6 +4703,7 @@
   "fb5b69e204f8fb4a",
   "fb73ba04b413ae6f",
   "fb8056f4c7959797",
+  "fb8e2780b7489f07",
   "fba105bceafbd56e",
   "fbb2b6cf76b54310",
   "fbb39c622d8d0a14",
@@ -4702,6 +4715,7 @@
   "fc801bb7668ad54b",
   "fc951866a6422435",
   "fca102204bef1f4e",
+  "fcabcf5d1338f31a",
   "fcae419c7bb6b978",
   "fcc5d1953a5f1c97",
   "fcd4868f539b77e6",
@@ -4749,18 +4763,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "twice",
-   "w": [
-    "festival",
-    "jihyo",
-    "llegar",
-    "mar",
-    "podria",
-    "vina"
-   ],
-   "t": "2026-11-27T04:31:20Z"
-  },
   {
    "g": "bts",
    "w": [
@@ -4843,6 +4845,21 @@
     "pop"
    ],
    "t": "2026-11-29T02:33:21Z"
+  },
+  {
+   "g": "ateez",
+   "w": [
+    "all",
+    "ciudades",
+    "desde",
+    "europeas",
+    "gira",
+    "llevara",
+    "marzo",
+    "siete",
+    "zero"
+   ],
+   "t": "2026-11-29T11:03:34Z"
   }
  ],
  "discord_threads": {
