@@ -53,7 +53,7 @@
  ],
  "fails": 0,
  "last_discovery": "2026-11-25T02:34:27Z",
- "last_run": "2026-11-30T10:38:52Z",
+ "last_run": "2026-11-30T23:43:49Z",
  "pages": {
   "Arirang World Tour": {
    "fetched": "2026-11-25T11:46:15Z",
@@ -324,8 +324,8 @@
    "title": "Arirang World Tour"
   },
   "Cortis": {
-   "fetched": "2026-11-27T14:14:01Z",
-   "revid": 1388301613,
+   "fetched": "2026-11-30T23:43:49Z",
+   "revid": 1388909073,
    "rows": [],
    "title": "Cortis"
   },
@@ -342,8 +342,8 @@
    "title": "List of NewJeans live performances"
   },
   "Lngshot": {
-   "fetched": "2026-11-24T18:12:40Z",
-   "revid": 1387565609,
+   "fetched": "2026-11-30T23:43:49Z",
+   "revid": 1388907167,
    "rows": [],
    "title": "Lngshot"
   },

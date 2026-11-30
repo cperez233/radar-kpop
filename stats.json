@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-30T10:39:32Z",
+  "updated_at": "2026-11-30T23:44:34Z",
   "source": "kworb.net (Spotify), YouTube Data API",
   "groups": {
     "bts": {
       "listeners": 28444883,
       "listeners_peak": 46724346,
-      "streams": 51700003653,
+      "streams": 51722079671,
       "top_song": {
         "title": "Dynamite",
-        "streams": 2391397829,
+        "streams": 2391867751,
         "url": "https://open.spotify.com/track/5QDLhrAOJJdNAmCTJ8xMyW"
       },
       "yt_subs": 86600000
@@ -16,10 +16,10 @@
     "skz": {
       "listeners": 9989200,
       "listeners_peak": 14253317,
-      "streams": 16013365941,
+      "streams": 16021896362,
       "top_song": {
         "title": "God’s Menu",
-        "streams": 561546334,
+        "streams": 561725205,
         "url": "https://open.spotify.com/track/4XPXrcpyNr30Km6aPiflJy"
       },
       "yt_subs": 25800000
@@ -99,7 +99,7 @@
         "streams": 292926056,
         "url": "https://open.spotify.com/track/34YVCoqIm08nbsxFSPL0Uh"
       },
-      "yt_subs": 8090000
+      "yt_subs": 8100000
     },
     "ateez": {
       "listeners": 7983844,
@@ -110,7 +110,7 @@
         "streams": 204317402,
         "url": "https://open.spotify.com/track/5VGdz8LeTx2M8LHe9iUSQU"
       },
-      "yt_subs": 5970000
+      "yt_subs": 5980000
     }
   }
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T10:39:42Z",
+ "updated_at": "2026-11-30T23:44:45Z",
  "groups": {
   "lngshot": [
    {
@@ -91,6 +91,13 @@
   ],
   "enhypen": [
    {
+    "title": "[공지] 2026ENniversary 콘텐츠 지연 안내 안녕하세요. 빌리프랩입니다. 금일 23시 30분 공개 예정이었던 2026 ENniversary ‘EN-VILLAGE RETREAT’ 콘텐츠가 업...",
+    "url": "https://x.com/ENHYPEN/status/2127408721387241768",
+    "post": "https://x.com/ENHYPEN/status/2127408721387241768",
+    "when": "2026-11-30T14:25:39Z",
+    "weverse": false
+   },
+   {
     "title": "[공지] <HOLIDAY HOUSE> 2027 SEASON’S GREETINGS POP-UP 안내 (+ENG/JPN/CHN) 📍개최 도시 SEOUL · KAOHSIU...",
     "url": "https://weverse.io/enhypen/notice/41438",
     "post": "https://x.com/ENHYPEN/status/2126194360706630061",
@@ -123,13 +130,6 @@
     "url": "https://weverse.io/enhypen/notice/41345",
     "post": "https://x.com/ENHYPEN/status/2125590328073970015",
     "when": "2026-11-25T14:00:00Z",
-    "weverse": true
-   },
-   {
-    "title": "[공지] 엔하이픈 ‘THE SIN : PARALLEL WORLD’ 공개방송 참여방법 및 주의사항 안내 (+ENG/JPN/CHN)",
-    "url": "https://weverse.io/enhypen/notice/41333",
-    "post": "https://x.com/ENHYPEN/status/2125514853833969981",
-    "when": "2026-11-25T09:00:05Z",
     "weverse": true
    }
   ],
