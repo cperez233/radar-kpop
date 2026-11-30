@@ -2795,7 +2795,35 @@
   "news:53ab525bb385fd12|feed": "2026-11-29T19:20:16Z",
   "news:b13726ba442a5025|feed": "2026-11-29T19:20:16Z",
   "news:3073d5fe4d4ffa8c|feed": "2026-11-29T19:20:16Z",
-  "news:72a5c3b96d148a46|feed": "2026-11-29T19:20:16Z"
+  "news:72a5c3b96d148a46|feed": "2026-11-29T19:20:16Z",
+  "official:twice:tour:2026-11-30|feed": "2026-11-30T01:34:09Z",
+  "official:twice:tour:2026-11-30|ntfy": "2026-11-30T01:34:09Z",
+  "official:twice:tour:2026-11-30|pub:radarkpop-twice-shows": "2026-11-30T01:34:09Z",
+  "official:twice:tour:2026-11-30|foro": "2026-11-30T01:34:09Z",
+  "official:twice:comeback:2026-11-30|feed": "2026-11-30T01:34:09Z",
+  "official:twice:comeback:2026-11-30|ntfy": "2026-11-30T01:34:09Z",
+  "official:twice:comeback:2026-11-30|pub:radarkpop-twice-music": "2026-11-30T01:34:09Z",
+  "official:twice:comeback:2026-11-30|foro": "2026-11-30T01:34:09Z",
+  "official:lngshot:comeback:2026-11-30|feed": "2026-11-30T01:34:09Z",
+  "official:lngshot:comeback:2026-11-30|ntfy": "2026-11-30T01:34:09Z",
+  "official:lngshot:comeback:2026-11-30|pub:radarkpop-lngshot-music": "2026-11-30T01:34:09Z",
+  "official:lngshot:comeback:2026-11-30|foro": "2026-11-30T01:34:09Z",
+  "official:seventeen:comeback:2026-11-30|feed": "2026-11-30T01:34:09Z",
+  "official:seventeen:comeback:2026-11-30|ntfy": "2026-11-30T01:34:09Z",
+  "official:seventeen:comeback:2026-11-30|pub:radarkpop-seventeen-music": "2026-11-30T01:34:09Z",
+  "official:seventeen:comeback:2026-11-30|foro": "2026-11-30T01:34:09Z",
+  "official:enhypen:comeback:2026-11-30|feed": "2026-11-30T01:34:09Z",
+  "official:enhypen:comeback:2026-11-30|ntfy": "2026-11-30T01:34:09Z",
+  "official:enhypen:comeback:2026-11-30|pub:radarkpop-enhypen-music": "2026-11-30T01:34:09Z",
+  "official:enhypen:comeback:2026-11-30|foro": "2026-11-30T01:34:09Z",
+  "official:cortis:comeback:2026-11-30|feed": "2026-11-30T01:34:09Z",
+  "official:cortis:comeback:2026-11-30|ntfy": "2026-11-30T01:34:09Z",
+  "official:cortis:comeback:2026-11-30|pub:radarkpop-cortis-music": "2026-11-30T01:34:09Z",
+  "official:cortis:comeback:2026-11-30|foro": "2026-11-30T01:34:09Z",
+  "official:ateez:tour:2026-11-30|feed": "2026-11-30T01:34:09Z",
+  "official:ateez:tour:2026-11-30|ntfy": "2026-11-30T01:34:09Z",
+  "official:ateez:tour:2026-11-30|pub:radarkpop-ateez-shows": "2026-11-30T01:34:09Z",
+  "official:ateez:tour:2026-11-30|foro": "2026-11-30T01:34:09Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4785,18 +4813,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "enhypen",
-   "w": [
-    "2027",
-    "cool",
-    "encabezara",
-    "festival",
-    "mad",
-    "madrid"
-   ],
-   "t": "2026-11-27T22:48:27Z"
-  },
   {
    "g": "skz",
    "w": [
