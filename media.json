@@ -1,7 +1,88 @@
 {
- "updated_at": "2026-11-30T01:32:29Z",
+ "updated_at": "2026-11-30T10:39:14Z",
  "sample": false,
  "items": [
+  {
+   "type": "video",
+   "group": "twice",
+   "title": "Yes, I am MOMO.",
+   "date": "2026-11-30",
+   "published": "2026-11-30T09:00:12Z",
+   "url": "https://www.youtube.com/watch?v=nkZYnPZXy8E",
+   "image": "https://i.ytimg.com/vi/nkZYnPZXy8E/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "title": "SHiVER ❄️🥶 #TWICE #트와이스 #NAYEON #나연 #NA_sty #SHiVER",
+   "date": "2026-11-30",
+   "published": "2026-11-30T04:30:12Z",
+   "url": "https://www.youtube.com/watch?v=XDytP-FWWQ4",
+   "image": "https://i.ytimg.com/vi/XDytP-FWWQ4/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "title": "NAYEON “BABY ANGEL” Choreography Video (Fix ver.)",
+   "date": "2026-11-30",
+   "published": "2026-11-30T04:00:03Z",
+   "url": "https://www.youtube.com/watch?v=0kodoz6rR4Q",
+   "image": "https://i.ytimg.com/vi/0kodoz6rR4Q/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "title": "now THAT’S a challenge🪑 #OHYUL #LNGSHOT #Bananas #SWISH",
+   "date": "2026-11-30",
+   "published": "2026-11-30T09:00:26Z",
+   "url": "https://www.youtube.com/watch?v=Cp9iHU3VHIQ",
+   "image": "https://i.ytimg.com/vi/Cp9iHU3VHIQ/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "title": "Where you at #BESTie #Hyeyeon 📞 #BeepBeep #LNGSHOT #SWISH",
+   "date": "2026-11-30",
+   "published": "2026-11-30T03:00:08Z",
+   "url": "https://www.youtube.com/watch?v=uIttmFBWT78",
+   "image": "https://i.ytimg.com/vi/uIttmFBWT78/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "title": "⏰ #SUNOO #ENHYPEN",
+   "date": "2026-11-30",
+   "published": "2026-11-30T10:04:06Z",
+   "url": "https://www.youtube.com/watch?v=PhMjyU3-0vg",
+   "image": "https://i.ytimg.com/vi/PhMjyU3-0vg/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "title": "Cuz I want #OHYUL 🫵#EN_IWantYou #LNGSHOT #JAY #ENHYPEN",
+   "date": "2026-11-30",
+   "published": "2026-11-30T07:39:37Z",
+   "url": "https://www.youtube.com/watch?v=0ikj-EJjSIQ",
+   "image": "https://i.ytimg.com/vi/0ikj-EJjSIQ/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "title": "Happy 6th ENniversary 💕 #ENHYPEN6thAnniversary #ENHYPEN #엔하이픈",
+   "date": "2026-11-30",
+   "published": "2026-11-30T07:03:01Z",
+   "url": "https://www.youtube.com/watch?v=crfMPIc0EeQ",
+   "image": "https://i.ytimg.com/vi/crfMPIc0EeQ/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "ateez",
+   "title": "ATEEZ(에이티즈) log_logbook#241",
+   "date": "2026-11-30",
+   "published": "2026-11-30T10:00:02Z",
+   "url": "https://www.youtube.com/watch?v=UgtYsmUqds4",
+   "image": "https://i.ytimg.com/vi/UgtYsmUqds4/hqdefault.jpg"
+  },
   {
    "type": "video",
    "group": "skz",
@@ -22,15 +103,6 @@
   },
   {
    "type": "video",
-   "group": "twice",
-   "title": "Silhouette Tight #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-   "date": "2026-11-29",
-   "published": "2026-11-29T05:00:10Z",
-   "url": "https://www.youtube.com/watch?v=gDsJBLRiNoQ",
-   "image": "https://i.ytimg.com/vi/gDsJBLRiNoQ/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "lngshot",
    "title": "#Bananas moves, #Masterpiece energy, #BeepBeep exit🍌🖼️🚗 #LNGSHOT #SWISH",
    "date": "2026-11-29",
@@ -40,57 +112,12 @@
   },
   {
    "type": "video",
-   "group": "lngshot",
-   "title": "Where you at @AMPERSANDONE 📞 #BeepBeep #AMPERSANDONE #JIHO #MACKIAH #LNGSHOT #SWISH",
-   "date": "2026-11-29",
-   "published": "2026-11-29T09:00:38Z",
-   "url": "https://www.youtube.com/watch?v=3znQ7WI1idA",
-   "image": "https://i.ytimg.com/vi/3znQ7WI1idA/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "title": "루이 친구와 함께 #Masterpiece 를 불러 보아요~🎶 #LNGSHOT #LOUIS #SWISH",
-   "date": "2026-11-29",
-   "published": "2026-11-29T03:00:20Z",
-   "url": "https://www.youtube.com/watch?v=QLhBs4leDOY",
-   "image": "https://i.ytimg.com/vi/QLhBs4leDOY/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "seventeen",
    "title": "I wish you had… #JxJ #정한X조슈아 #DREAMSCAPE",
    "date": "2026-11-29",
    "published": "2026-11-29T12:00:36Z",
    "url": "https://www.youtube.com/watch?v=xSFqtpPc9bY",
    "image": "https://i.ytimg.com/vi/xSFqtpPc9bY/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "title": "‘ILY Season’ Special Clip | 2026 ENniversary - ENHYPEN (엔하이픈)",
-   "date": "2026-11-29",
-   "published": "2026-11-29T14:30:03Z",
-   "url": "https://www.youtube.com/watch?v=tArhx5T8Nlw",
-   "image": "https://i.ytimg.com/vi/tArhx5T8Nlw/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "title": "Cuz I want #YEONJUN 🫵 #EN_IWantYou #TXT #JAY #ENHYPEN @TXT_bighit",
-   "date": "2026-11-29",
-   "published": "2026-11-29T13:35:37Z",
-   "url": "https://www.youtube.com/watch?v=66OQ45ZJNIo",
-   "image": "https://i.ytimg.com/vi/66OQ45ZJNIo/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "title": "엔하이픈 ♡ 엔진, 함께 채울 네 컷의 프레임 | 포토이즘 비하인드 | 2026 ENniversary - ENHYPEN (엔하이픈)",
-   "date": "2026-11-29",
-   "published": "2026-11-29T12:00:01Z",
-   "url": "https://www.youtube.com/watch?v=A8WRIJqbtsw",
-   "image": "https://i.ytimg.com/vi/A8WRIJqbtsw/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -130,24 +157,6 @@
   },
   {
    "type": "video",
-   "group": "twice",
-   "title": "Dreamy vacation, can go wherever 🚗 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BOY",
-   "date": "2026-11-28",
-   "published": "2026-11-28T06:00:30Z",
-   "url": "https://www.youtube.com/watch?v=MF54zGKLkdo",
-   "image": "https://i.ytimg.com/vi/MF54zGKLkdo/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "title": "ANGEL on STAGE🪽 #TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL",
-   "date": "2026-11-28",
-   "published": "2026-11-28T05:00:31Z",
-   "url": "https://www.youtube.com/watch?v=VUE6TecrscU",
-   "image": "https://i.ytimg.com/vi/VUE6TecrscU/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "seventeen",
    "title": "[하니랑 슈아랑] EP.2 DREAMPLATE🍳 | 요리 (HANISHUA EP.2 DREAMPLATE🍳 | Cooking)",
    "date": "2026-11-28",
@@ -181,15 +190,6 @@
    "published": "2026-11-27T12:00:03Z",
    "url": "https://www.youtube.com/watch?v=XKZE9w3ISzQ",
    "image": "https://i.ytimg.com/vi/XKZE9w3ISzQ/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "title": "나나 님과 해, 쩌는 짓 😎 #Shorts",
-   "date": "2026-11-27",
-   "published": "2026-11-27T11:00:20Z",
-   "url": "https://www.youtube.com/watch?v=MyZ3f4pP5-Y",
-   "image": "https://i.ytimg.com/vi/MyZ3f4pP5-Y/hqdefault.jpg"
   },
   {
    "type": "music",
@@ -238,7 +238,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-11-30T01"
+   "ytm_try": "2026-11-30T10"
   },
   {
    "type": "music",
@@ -256,7 +256,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/da/cc/badacc4d-875c-edcd-5004-39e477c9baa9/mzaf_6290537565215650350.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-11-30T01",
+   "ytm_try": "2026-11-30T10",
    "sp_try": "2026-11-30"
   },
   {
@@ -276,7 +276,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ee/a1/0feea18a-66e3-5364-919e-f56685c0d2d2/mzaf_2926928018918726965.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-11-30T01"
+   "ytm_try": "2026-11-30T10"
   },
   {
    "type": "music",
@@ -305,7 +305,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-11-30T01"
+   "ytm_try": "2026-11-30T10"
   },
   {
    "type": "music",
@@ -323,7 +323,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c9/79/6ac97982-749a-b44d-dbd4-25a4bad8d1a1/mzaf_130015778819592854.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-11-30T01",
+   "ytm_try": "2026-11-30T10",
    "sp_try": "2026-11-30"
   },
   {
@@ -363,7 +363,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/d3/66/4ad366a5-1b13-fee7-e385-4a6c8c77996f/mzaf_1978777015782423847.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-11-30T01"
+   "ytm_try": "2026-11-30T10"
   },
   {
    "type": "music",
@@ -402,7 +402,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-11-30T01"
+   "ytm_try": "2026-11-30T10"
   },
   {
    "type": "video",
@@ -594,7 +594,7 @@
    "url": "https://music.apple.com/us/album/twice-best-album-best-2015-2025-japanese-ver/6803033398",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/25/63/d4256363-1db3-8798-504b-17a90e7d463b/1200214831288.jpg/300x300bb.jpg",
    "ytm_v": 6,
-   "ytm_try": "2026-11-30T01",
+   "ytm_try": "2026-11-30T10",
    "sp_try": "2026-11-30"
   },
   {
@@ -1297,7 +1297,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/6e/b6/ca6eb65d-1886-b446-6d6c-e5af212f44f6/mzaf_6521200481313476122.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-11-30T01"
+   "ytm_try": "2026-11-30T10"
   },
   {
    "type": "music",
