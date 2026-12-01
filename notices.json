@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T23:44:45Z",
+ "updated_at": "2026-12-01T12:21:31Z",
  "groups": {
   "lngshot": [
    {
@@ -47,6 +47,13 @@
   ],
   "seventeen": [
    {
+    "title": "[NOTICE] 세븐틴 호시 건강 상태 및 의병전역 안내 (+ENG/JPN/CHN)",
+    "url": "https://weverse.io/seventeen/notice/41471",
+    "post": "https://x.com/pledis_17/status/2127568403783455004",
+    "when": "2026-12-01T01:00:10Z",
+    "weverse": true
+   },
+   {
     "title": "[NEWS] 잠시 후 9시 10분! MBC <신인감독 김연경2>에 이 출연합니다.",
     "url": "https://x.com/pledis_17/status/2127007163771973661",
     "post": "https://x.com/pledis_17/status/2127007163771973661",
@@ -80,13 +87,6 @@
     "post": "https://x.com/pledis_17/status/2124744771688346034",
     "when": "2026-11-23T06:00:04Z",
     "weverse": true
-   },
-   {
-    "title": "[NEWS] 잠시 후 9시 10분! MBC <신인감독 김연경2>에 이 출연합니다.",
-    "url": "https://x.com/pledis_17/status/2124470448251613207",
-    "post": "https://x.com/pledis_17/status/2124470448251613207",
-    "when": "2026-11-22T11:50:00Z",
-    "weverse": false
    }
   ],
   "enhypen": [
