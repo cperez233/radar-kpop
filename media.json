@@ -1,7 +1,88 @@
 {
- "updated_at": "2026-12-01T12:20:58Z",
+ "updated_at": "2026-12-02T11:10:13Z",
  "sample": false,
  "items": [
+  {
+   "type": "video",
+   "group": "skz",
+   "title": "𝑳𝒐𝒗𝒆 𝑳𝑶𝒗𝒆 𝑳𝑶𝑽𝒆 𝑳𝑶𝑽𝑬 #StrayKids #스트레이키즈 #필릭스 #Felix #승민 #Seungmin #YouMakeStrayKidsStay",
+   "date": "2026-12-02",
+   "published": "2026-12-02T10:59:58Z",
+   "url": "https://www.youtube.com/watch?v=4hEPNQi95rk",
+   "image": "https://i.ytimg.com/vi/4hEPNQi95rk/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "title": "Just One 10 MINUTES #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+   "date": "2026-12-02",
+   "published": "2026-12-02T09:30:24Z",
+   "url": "https://www.youtube.com/watch?v=DbAC3jxQx-c",
+   "image": "https://i.ytimg.com/vi/DbAC3jxQx-c/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "title": "Yes, I am MOMO.",
+   "date": "2026-12-02",
+   "published": "2026-12-02T09:00:05Z",
+   "url": "https://www.youtube.com/watch?v=ricJ4x-bxNQ",
+   "image": "https://i.ytimg.com/vi/ricJ4x-bxNQ/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "title": "Where you at @BabyDONTCry.official 📞 #BeepBeep #BabyDONTCry #Yihyun #LNGSHOT #SWISH",
+   "date": "2026-12-02",
+   "published": "2026-12-02T09:00:15Z",
+   "url": "https://www.youtube.com/watch?v=Z1eCWV9BjV0",
+   "image": "https://i.ytimg.com/vi/Z1eCWV9BjV0/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "title": "Huss Huss Huss🏃 because I go #BeepBeep #LNGSHOT #LOUIS #SWISH",
+   "date": "2026-12-02",
+   "published": "2026-12-02T06:00:33Z",
+   "url": "https://www.youtube.com/watch?v=agWsILIbXJY",
+   "image": "https://i.ytimg.com/vi/agWsILIbXJY/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "title": "[KUUTE MANTE] ONLY 500 ON EARTH 🌍",
+   "date": "2026-12-02",
+   "published": "2026-12-02T08:29:25Z",
+   "url": "https://www.youtube.com/watch?v=jUbVmmc-B8c",
+   "image": "https://i.ytimg.com/vi/jUbVmmc-B8c/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "title": "[KUUTE MANTE] WE GAVE YOU LIFE 👽👽",
+   "date": "2026-12-02",
+   "published": "2026-12-02T08:00:19Z",
+   "url": "https://www.youtube.com/watch?v=YiJmvCkR9Wc",
+   "image": "https://i.ytimg.com/vi/YiJmvCkR9Wc/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "title": "[KUUTE MANTE] INTERVIEW EP.02",
+   "date": "2026-12-02",
+   "published": "2026-12-02T08:00:05Z",
+   "url": "https://www.youtube.com/watch?v=Ou-kyt8DN9Y",
+   "image": "https://i.ytimg.com/vi/Ou-kyt8DN9Y/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "title": "fortnite default dance #CORTIS #코르티스",
+   "date": "2026-12-02",
+   "published": "2026-12-02T04:00:02Z",
+   "url": "https://www.youtube.com/watch?v=nqkq4gNmEgA",
+   "image": "https://i.ytimg.com/vi/nqkq4gNmEgA/hqdefault.jpg"
+  },
   {
    "type": "video",
    "group": "bts",
@@ -31,15 +112,6 @@
   },
   {
    "type": "video",
-   "group": "skz",
-   "title": "Seungmin \"FOR.EVER\" | [Stray Kids : SKZ-PLAYER]",
-   "date": "2026-12-01",
-   "published": "2026-12-01T09:00:01Z",
-   "url": "https://www.youtube.com/watch?v=iaFyJacajwY",
-   "image": "https://i.ytimg.com/vi/iaFyJacajwY/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "twice",
    "title": "🩷👑 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
    "date": "2026-12-01",
@@ -49,75 +121,30 @@
   },
   {
    "type": "video",
-   "group": "twice",
-   "title": "Yes, I am MOMO! 🍑 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
-   "date": "2026-12-01",
-   "published": "2026-12-01T09:00:06Z",
-   "url": "https://www.youtube.com/watch?v=1cYX5V8u7O0",
-   "image": "https://i.ytimg.com/vi/1cYX5V8u7O0/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "title": "NAYEON “BABY ANGEL” Choreography Video (Moving ver.)",
-   "date": "2026-12-01",
-   "published": "2026-12-01T08:00:04Z",
-   "url": "https://www.youtube.com/watch?v=FuDWnIctPb0",
-   "image": "https://i.ytimg.com/vi/FuDWnIctPb0/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "lngshot",
-   "title": "#BeepBeep, 지나가겠습니다🪼🪼🪼🪼 #LNGSHOT #SWISH",
+   "title": "something about 2AM just hits different🕑 #LNGSHOT #BeepBeep #Next2U #NeverLetGo",
    "date": "2026-12-01",
-   "published": "2026-12-01T09:00:06Z",
-   "url": "https://www.youtube.com/watch?v=1k5enGXkybk",
-   "image": "https://i.ytimg.com/vi/1k5enGXkybk/hqdefault.jpg"
+   "published": "2026-12-01T17:00:11Z",
+   "url": "https://www.youtube.com/watch?v=MAnSQT0WBX4",
+   "image": "https://i.ytimg.com/vi/MAnSQT0WBX4/hqdefault.jpg"
   },
   {
    "type": "video",
-   "group": "lngshot",
-   "title": "흥 흥 흥 흥 #LNGSHOT #SWISH",
+   "group": "enhypen",
+   "title": "TOKYO, 愛してるよ❤️ #ENHYPEN #EN_WORLDTOUR_BLOODSAGA #BLOODSAGA_IN_TOKYO",
    "date": "2026-12-01",
-   "published": "2026-12-01T06:00:12Z",
-   "url": "https://www.youtube.com/watch?v=XsEdNaai1Xg",
-   "image": "https://i.ytimg.com/vi/XsEdNaai1Xg/hqdefault.jpg"
+   "published": "2026-12-01T14:30:20Z",
+   "url": "https://www.youtube.com/watch?v=_HsG4k52cYI",
+   "image": "https://i.ytimg.com/vi/_HsG4k52cYI/hqdefault.jpg"
   },
   {
    "type": "video",
-   "group": "lngshot",
-   "title": "Cause you’re a #Masterpiece✌️♥️ #LNGSHOT #SWISH",
+   "group": "cortis",
+   "title": "that difference #CORTIS #코르티스",
    "date": "2026-12-01",
-   "published": "2026-12-01T03:00:29Z",
-   "url": "https://www.youtube.com/watch?v=iHTwmD6rq3g",
-   "image": "https://i.ytimg.com/vi/iHTwmD6rq3g/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "title": "도겸과 정한 〈정답 없는 여행〉 EP.3 Official Clip",
-   "date": "2026-12-01",
-   "published": "2026-12-01T10:59:55Z",
-   "url": "https://www.youtube.com/watch?v=sxz40rz-YG4",
-   "image": "https://i.ytimg.com/vi/sxz40rz-YG4/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "title": "#12oclock with #RyosukeYamada🕛 #JxJ #정한X조슈아",
-   "date": "2026-12-01",
-   "published": "2026-12-01T10:00:12Z",
-   "url": "https://www.youtube.com/watch?v=Cw-s3n4oNsE",
-   "image": "https://i.ytimg.com/vi/Cw-s3n4oNsE/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "title": "[KUUTE MANTE] CAREFUL💭 VS HYPED⚡️",
-   "date": "2026-12-01",
-   "published": "2026-12-01T08:00:36Z",
-   "url": "https://www.youtube.com/watch?v=nWOZ-LF0Mec",
-   "image": "https://i.ytimg.com/vi/nWOZ-LF0Mec/hqdefault.jpg"
+   "published": "2026-12-01T15:00:19Z",
+   "url": "https://www.youtube.com/watch?v=5fWmQINFvj8",
+   "image": "https://i.ytimg.com/vi/5fWmQINFvj8/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -127,24 +154,6 @@
    "published": "2026-12-01T11:59:56Z",
    "url": "https://www.youtube.com/watch?v=rNE8N2-4ero",
    "image": "https://i.ytimg.com/vi/rNE8N2-4ero/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "title": "that's REDRED with #MILK #CORTIS #코르티스 #CORTIS_REDRED",
-   "date": "2026-12-01",
-   "published": "2026-12-01T09:00:07Z",
-   "url": "https://www.youtube.com/watch?v=9-YMqS7wLL8",
-   "image": "https://i.ytimg.com/vi/9-YMqS7wLL8/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "title": "이런 게 있더라고 #CORTIS #코르티스 #COER #코어 #COER_1ST_ANNIVERSARY",
-   "date": "2026-12-01",
-   "published": "2026-12-01T03:00:32Z",
-   "url": "https://www.youtube.com/watch?v=HuLVFEm95rs",
-   "image": "https://i.ytimg.com/vi/HuLVFEm95rs/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -181,15 +190,6 @@
    "published": "2026-11-30T10:04:06Z",
    "url": "https://www.youtube.com/watch?v=PhMjyU3-0vg",
    "image": "https://i.ytimg.com/vi/PhMjyU3-0vg/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "title": "Cuz I want #OHYUL 🫵#EN_IWantYou #LNGSHOT #JAY #ENHYPEN",
-   "date": "2026-11-30",
-   "published": "2026-11-30T07:39:37Z",
-   "url": "https://www.youtube.com/watch?v=0ikj-EJjSIQ",
-   "image": "https://i.ytimg.com/vi/0ikj-EJjSIQ/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -265,7 +265,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-01T12"
+   "ytm_try": "2026-12-02T11"
   },
   {
    "type": "music",
@@ -283,8 +283,8 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/da/cc/badacc4d-875c-edcd-5004-39e477c9baa9/mzaf_6290537565215650350.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-01T12",
-   "sp_try": "2026-12-01"
+   "ytm_try": "2026-12-02T11",
+   "sp_try": "2026-12-02"
   },
   {
    "type": "music",
@@ -303,7 +303,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ee/a1/0feea18a-66e3-5364-919e-f56685c0d2d2/mzaf_2926928018918726965.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-01T12"
+   "ytm_try": "2026-12-02T11"
   },
   {
    "type": "music",
@@ -332,7 +332,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-01T12"
+   "ytm_try": "2026-12-02T11"
   },
   {
    "type": "music",
@@ -350,8 +350,8 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c9/79/6ac97982-749a-b44d-dbd4-25a4bad8d1a1/mzaf_130015778819592854.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-01T12",
-   "sp_try": "2026-12-01"
+   "ytm_try": "2026-12-02T11",
+   "sp_try": "2026-12-02"
   },
   {
    "type": "music",
@@ -390,7 +390,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/d3/66/4ad366a5-1b13-fee7-e385-4a6c8c77996f/mzaf_1978777015782423847.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-01T12"
+   "ytm_try": "2026-12-02T11"
   },
   {
    "type": "music",
@@ -429,7 +429,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-01T12"
+   "ytm_try": "2026-12-02T11"
   },
   {
    "type": "video",
@@ -594,8 +594,8 @@
    "url": "https://music.apple.com/us/album/twice-best-album-best-2015-2025-japanese-ver/6803033398",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/25/63/d4256363-1db3-8798-504b-17a90e7d463b/1200214831288.jpg/300x300bb.jpg",
    "ytm_v": 6,
-   "ytm_try": "2026-12-01T12",
-   "sp_try": "2026-12-01"
+   "ytm_try": "2026-12-02T11",
+   "sp_try": "2026-12-02"
   },
   {
    "type": "music",
@@ -1048,7 +1048,7 @@
     }
    ],
    "ytm_try": "2026-10-17T19",
-   "sp_try": "2026-12-01"
+   "sp_try": "2026-12-02"
   },
   {
    "type": "music",
@@ -1297,7 +1297,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/6e/b6/ca6eb65d-1886-b446-6d6c-e5af212f44f6/mzaf_6521200481313476122.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-01T12"
+   "ytm_try": "2026-12-02T11"
   },
   {
    "type": "music",

@@ -52,8 +52,8 @@
   "Stray Kids 2026-12-09 Seúl: cae dentro de la gira y Wikipedia no la lista (¿se canceló?)"
  ],
  "fails": 0,
- "last_discovery": "2026-11-25T02:34:27Z",
- "last_run": "2026-12-01T12:20:30Z",
+ "last_discovery": "2026-12-02T11:09:25Z",
+ "last_run": "2026-12-02T11:09:25Z",
  "pages": {
   "Arirang World Tour": {
    "fetched": "2026-11-25T11:46:15Z",
@@ -730,7 +730,11 @@
    "title": "Run It World Tour"
   }
  },
- "pending": {},
+ "pending": {
+  "blackpink": [
+   "Blackpink Arena Tour 2018"
+  ]
+ },
  "rejected": {
   "2017 BTS Live Trilogy Episode III: The Wings Tour": "2026-11-25T02:34:27Z",
   "5-Star Dome Tour": "2026-11-18T20:36:29Z",
@@ -743,7 +747,7 @@
   "Follow Tour": "2026-11-25T21:28:09Z",
   "Haru Japan Tour": "2026-11-19T02:01:42Z",
   "Ideal Cut Tour": "2026-11-19T02:01:42Z",
-  "In Your Area World Tour": "2026-11-17T21:47:43Z",
+  "In Your Area World Tour": "2026-12-02T11:09:25Z",
   "Love Yourself World Tour": "2026-11-25T02:34:27Z",
   "Maniac World Tour": "2026-11-19T02:01:42Z",
   "Map of the Soul Tour": "2026-11-18T20:36:29Z",
@@ -755,10 +759,10 @@
   "SVT Japan Arena Tour": "2026-11-25T02:34:27Z",
   "The Most Beautiful Moment in Life On Stage Tour": "2026-11-25T11:46:15Z",
   "The Red Bullet Tour": "2026-11-18T12:10:40Z",
-  "The Wings Tour": "2026-11-18T03:29:46Z",
-  "This Is For World Tour": "2026-11-17T21:47:43Z",
+  "The Wings Tour": "2026-12-02T11:09:25Z",
+  "This Is For World Tour": "2026-12-02T11:09:25Z",
   "Twice 4th World Tour III": "2026-11-19T02:01:42Z",
   "Twicelights World Tour": "2026-11-19T10:25:18Z",
-  "Warning Tour": "2026-11-18T03:29:46Z"
+  "Warning Tour": "2026-12-02T11:09:25Z"
  }
 }
