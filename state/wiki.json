@@ -53,39 +53,12 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-02T11:09:25Z",
- "last_run": "2026-12-02T11:09:25Z",
+ "last_run": "2026-12-03T13:30:43Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-11-25T11:46:15Z",
-   "revid": 1387724801,
+   "fetched": "2026-12-03T13:30:43Z",
+   "revid": 1389250859,
    "rows": [
-    {
-     "cancelled": false,
-     "city": "São Paulo",
-     "city_link": "São Paulo",
-     "country": "Brazil",
-     "date": "2026-10-28",
-     "venue": "Estádio MorumBIS",
-     "venue_link": "Estádio MorumBIS"
-    },
-    {
-     "cancelled": false,
-     "city": "São Paulo",
-     "city_link": "São Paulo",
-     "country": "Brazil",
-     "date": "2026-10-30",
-     "venue": "Estádio MorumBIS",
-     "venue_link": "Estádio MorumBIS"
-    },
-    {
-     "cancelled": false,
-     "city": "São Paulo",
-     "city_link": "São Paulo",
-     "country": "Brazil",
-     "date": "2026-10-31",
-     "venue": "Estádio MorumBIS",
-     "venue_link": "Estádio MorumBIS"
-    },
     {
      "cancelled": false,
      "city": "Kaohsiung",
@@ -730,17 +703,13 @@
    "title": "Run It World Tour"
   }
  },
- "pending": {
-  "blackpink": [
-   "Blackpink Arena Tour 2018"
-  ]
- },
+ "pending": {},
  "rejected": {
   "2017 BTS Live Trilogy Episode III: The Wings Tour": "2026-11-25T02:34:27Z",
   "5-Star Dome Tour": "2026-11-18T20:36:29Z",
   "BTS World Tour: Love Yourself": "2026-11-25T11:46:15Z",
   "Be The Sun World Tour": "2026-11-25T21:28:09Z",
-  "Blackpink Arena Tour 2018": "2026-11-18T03:29:46Z",
+  "Blackpink Arena Tour 2018": "2026-12-03T13:30:43Z",
   "Born Pink World Tour": "2026-11-18T12:10:40Z",
   "Diamond Edge World Tour": "2026-11-25T11:46:15Z",
   "Dominate World Tour": "2026-11-18T12:10:40Z",

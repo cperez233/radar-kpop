@@ -1,7 +1,14 @@
 {
- "updated_at": "2026-12-01T12:21:31Z",
+ "updated_at": "2026-12-03T13:32:03Z",
  "groups": {
   "lngshot": [
+   {
+    "title": "[NOTICE] LNGSHOT EP [S.W.I.S.H.] 발매 기념 팬사인회 안내 (뮤브)",
+    "url": "https://weverse.io/lngshot/notice/41584",
+    "post": "https://x.com/LNGSHOT4sho/status/2128384274135191584",
+    "when": "2026-12-03T07:02:09Z",
+    "weverse": true
+   },
    {
     "title": "[NOTICE] LNGSHOT EP [S.W.I.S.H.] 발매 기념 팬사인회 안내 (뮤직플랜트)",
     "url": "https://weverse.io/lngshot/notice/41469",
@@ -36,16 +43,16 @@
     "post": "https://x.com/LNGSHOT4sho/status/2125832399242375416",
     "when": "2026-11-26T06:01:54Z",
     "weverse": true
-   },
-   {
-    "title": "[NOTICE] LNGSHOT 261127 KBS2 뮤직뱅크 참여 안내 (본방송)",
-    "url": "https://weverse.io/lngshot/notice/41351",
-    "post": "https://x.com/LNGSHOT4sho/status/2125597804022403439",
-    "when": "2026-11-25T14:29:42Z",
-    "weverse": true
    }
   ],
   "seventeen": [
+   {
+    "title": "[NEWS] Thank you @amazonmusicjp for the support! JEONGHAN’s ‘My Memory (Japanese Ver.)’ is now featured on the streets of Shibuya! 🏙️ Listen",
+    "url": "https://x.com/pledis_17/status/2128421488042631402",
+    "post": "https://x.com/pledis_17/status/2128421488042631402",
+    "when": "2026-12-03T09:30:01Z",
+    "weverse": false
+   },
    {
     "title": "[NOTICE] 세븐틴 호시 건강 상태 및 의병전역 안내 (+ENG/JPN/CHN)",
     "url": "https://weverse.io/seventeen/notice/41471",
@@ -80,16 +87,23 @@
     "post": "https://x.com/pledis_17/status/2125122242770297274",
     "when": "2026-11-24T07:00:00Z",
     "weverse": true
-   },
-   {
-    "title": "[NOTICE] JEONGHAN X JOSHUA JOURNEY INTO [DREAMING] - HONG KONG 공연 예매 안내 (+ENG/JPN/CHN)",
-    "url": "https://weverse.io/seventeen/notice/40397",
-    "post": "https://x.com/pledis_17/status/2124744771688346034",
-    "when": "2026-11-23T06:00:04Z",
-    "weverse": true
    }
   ],
   "enhypen": [
+   {
+    "title": "[공지] 261205 MBC 음악중심 참여 신청 안내 (+ENG/JPN/CHN)",
+    "url": "https://weverse.io/enhypen/notice/41589",
+    "post": "https://x.com/ENHYPEN/status/2128425258147328274",
+    "when": "2026-12-03T09:45:00Z",
+    "weverse": true
+   },
+   {
+    "title": "[공지] 261204 KBS 뮤직뱅크 참여 신청 안내 (+ENG/JPN/CHN)",
+    "url": "https://weverse.io/enhypen/notice/41547",
+    "post": "https://x.com/ENHYPEN/status/2128111951221760045",
+    "when": "2026-12-02T13:00:02Z",
+    "weverse": true
+   },
    {
     "title": "[공지] 2026ENniversary 콘텐츠 지연 안내 안녕하세요. 빌리프랩입니다. 금일 23시 30분 공개 예정이었던 2026 ENniversary ‘EN-VILLAGE RETREAT’ 콘텐츠가 업...",
     "url": "https://x.com/ENHYPEN/status/2127408721387241768",
@@ -116,20 +130,6 @@
     "url": "https://weverse.io/enhypen/notice/41399",
     "post": "https://x.com/ENHYPEN/status/2125884772471935239",
     "when": "2026-11-26T09:30:01Z",
-    "weverse": true
-   },
-   {
-    "title": "ENHYPEN 2027 SEASON'S GREETINGS 출시 안내 🗓️PRE-ORDER : 2026.11.27ㅣFriㅣKST 🗓️RELEASE : 2026.12.0...",
-    "url": "https://weverse.io/enhypen/notice/41303",
-    "post": "https://x.com/ENHYPEN/status/2125786674513031406",
-    "when": "2026-11-26T03:00:13Z",
-    "weverse": true
-   },
-   {
-    "title": "[공지] 261127 KBS 뮤직뱅크 참여 신청 안내 (+ENG/JPN/CHN)",
-    "url": "https://weverse.io/enhypen/notice/41345",
-    "post": "https://x.com/ENHYPEN/status/2125590328073970015",
-    "when": "2026-11-25T14:00:00Z",
     "weverse": true
    }
   ],

@@ -1,20 +1,59 @@
 {
-  "updated_at": "2026-12-02T11:10:34Z",
+  "updated_at": "2026-12-03T13:31:51Z",
   "source": "rsshub",
   "sample": false,
   "items": [
     {
-      "id": "x-2127772274015322308",
+      "id": "x-2128399677293003221",
+      "group": "ateez",
+      "group_name": "ATEEZ",
+      "city": "Incheon",
+      "country": "Corea del Sur",
+      "lat": 37.4563,
+      "lon": 126.7052,
+      "text": "[📷] 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON ‘종호 (JONGHO)’ 2027. 01. 22 (FRI) - 01. 24 (SUN) 📍NAVER ARENA at INSPIRE #ATEEZ #에이티즈 #JONGHO #종호 #Zero_To_All",
+      "url": "https://x.com/ATEEZofficial/status/2128399677293003221",
+      "account": "ATEEZofficial",
+      "when": "2026-12-03T08:03:21Z"
+    },
+    {
+      "id": "x-2128365406809403544",
+      "group": "twice",
+      "group_name": "TWICE",
+      "city": "Singapur",
+      "country": "Singapur",
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "text": "트와이스 다현, '포차 랩소디 인 싱가포르' 출연 확정 DAHYUN (TWICE) to Appear on ‘Pocha Rhapsody in Singapore’ 🔗 #TWICE #트와이스 #DAHYUN #다현",
+      "url": "https://x.com/JYPETWICE/status/2128365406809403544",
+      "account": "JYPETWICE",
+      "when": "2026-12-03T05:47:10Z"
+    },
+    {
+      "id": "x-2128323129982550465",
+      "group": "skz",
+      "group_name": "Stray Kids",
+      "city": "Singapur",
+      "country": "Singapur",
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "text": "Stray Kids(스트레이 키즈) 리노, '포차랩소디 인 싱가포르' 출연 #StrayKids #스트레이키즈 #리노 #LeeKnow #포차랩소디_인_싱가포르 #YouMakeStrayKidsStay",
+      "url": "https://x.com/Stray_Kids/status/2128323129982550465",
+      "account": "Stray_Kids",
+      "when": "2026-12-03T02:59:11Z"
+    },
+    {
+      "id": "x-2128103400013520997",
       "group": "enhypen",
       "group_name": "ENHYPEN",
       "city": "Tokio",
       "country": "Japón",
       "lat": 35.6762,
       "lon": 139.6503,
-      "text": "TOKYO, 愛してるよ❤️ #ENHYPEN #EN_WORLDTOUR_BLOODSAGA #BLOODSAGA_IN_TOKYO",
-      "url": "https://x.com/ENHYPEN/status/2127772274015322308",
+      "text": "Prada has created custom looks for Prada Ambassadors ENHYPEN on the occasion of the \"BLOOD SAGA\" concert at Tokyo Dome in Tokyo. #PradaPeople #Prada",
+      "url": "https://x.com/ENHYPEN/status/2128103400013520997",
       "account": "ENHYPEN",
-      "when": "2026-12-01T14:30:16Z"
+      "when": "2026-12-02T12:26:03Z"
     },
     {
       "id": "x-2127675591109620106",
@@ -272,19 +311,6 @@
       "url": "https://x.com/ATEEZofficial/status/2118297293082317069",
       "account": "ATEEZofficial",
       "when": "2026-11-05T11:00:05Z"
-    },
-    {
-      "id": "x-2117542317183635475",
-      "group": "ateez",
-      "group_name": "ATEEZ",
-      "city": "Incheon",
-      "country": "Corea del Sur",
-      "lat": 37.4563,
-      "lon": 126.7052,
-      "text": "[📢] 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN INCHEON 오픈 안내 자세한 내용은 TOKTOQ을 통해 확인하실 수 있습니다❗ 🔗 오픈 안내 🔗 NOL #ATEEZ #에이티즈 #Zero_To_All",
-      "url": "https://x.com/ATEEZofficial/status/2117542317183635475",
-      "account": "ATEEZofficial",
-      "when": "2026-11-03T09:00:05Z"
     }
   ]
 }
