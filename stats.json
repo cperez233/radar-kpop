@@ -1,47 +1,47 @@
 {
-  "updated_at": "2026-12-03T13:31:51Z",
+  "updated_at": "2026-12-04T08:25:35Z",
   "source": "kworb.net (Spotify), YouTube Data API",
   "groups": {
     "bts": {
-      "listeners": 28344504,
+      "listeners": 28461239,
       "listeners_peak": 46724346,
-      "streams": 51773645234,
+      "streams": 51801686589,
       "top_song": {
         "title": "Dynamite",
-        "streams": 2392897901,
+        "streams": 2393449219,
         "url": "https://open.spotify.com/track/5QDLhrAOJJdNAmCTJ8xMyW"
       },
       "yt_subs": 86600000
     },
     "skz": {
-      "listeners": 10059341,
+      "listeners": 10103141,
       "listeners_peak": 14253317,
-      "streams": 16040707011,
+      "streams": 16050064452,
       "top_song": {
         "title": "God’s Menu",
-        "streams": 562104714,
+        "streams": 562303548,
         "url": "https://open.spotify.com/track/4XPXrcpyNr30Km6aPiflJy"
       },
       "yt_subs": 25800000
     },
     "twice": {
-      "listeners": 13789107,
+      "listeners": 13817140,
       "listeners_peak": 27003979,
-      "streams": 13140175990,
+      "streams": 13143987869,
       "top_song": {
         "title": "What is Love?",
-        "streams": 724431989,
+        "streams": 724801025,
         "url": "https://open.spotify.com/track/3zhbXKFjUDw40pTYyCgt1Y"
       },
       "yt_subs": 19600000
     },
     "blackpink": {
-      "listeners": 17597204,
+      "listeners": 17609934,
       "listeners_peak": 35310315,
-      "streams": 16871938802,
+      "streams": 16875704797,
       "top_song": {
         "title": "How You Like That",
-        "streams": 1309390544,
+        "streams": 1309596619,
         "url": "https://open.spotify.com/track/4SFknyjLcyTLJFPKD2m96o"
       },
       "yt_subs": 102000000
@@ -53,7 +53,7 @@
         "streams": 127049340,
         "url": "https://open.spotify.com/track/46V2ciN6F5bxjQWityNhkY"
       },
-      "listeners": 4992766,
+      "listeners": 5023630,
       "listeners_peak": 6085028,
       "yt_subs": 2270000
     },
@@ -64,34 +64,34 @@
         "streams": 331664032,
         "url": "https://open.spotify.com/track/3ZpfXyQgcqdSA1TGNc7Ret"
       },
-      "listeners": 4459322,
+      "listeners": 4474599,
       "listeners_peak": 9240435,
       "yt_subs": 18200000
     },
     "enhypen": {
-      "listeners": 9943350,
+      "listeners": 9987251,
       "listeners_peak": 11080262,
-      "streams": 8196517897,
+      "streams": 8202277408,
       "top_song": {
         "title": "Bite Me",
-        "streams": 553551299,
+        "streams": 553820549,
         "url": "https://open.spotify.com/track/7mpdNiaQvygj2rHoxkzMfa"
       },
       "yt_subs": 14900000
     },
     "newjeans": {
-      "listeners": 13497994,
+      "listeners": 13546271,
       "listeners_peak": 26786050,
-      "streams": 8072039755,
+      "streams": 8079326832,
       "top_song": {
         "title": "OMG",
-        "streams": 999762736,
+        "streams": 1000433634,
         "url": "https://open.spotify.com/track/65FftemJ1DbbZ45DUfHJXE"
       },
       "yt_subs": 8740000
     },
     "cortis": {
-      "listeners": 11094741,
+      "listeners": 11173871,
       "listeners_peak": 12947465,
       "streams": 1588517878,
       "top_song": {
@@ -99,15 +99,15 @@
         "streams": 297073854,
         "url": "https://open.spotify.com/track/34YVCoqIm08nbsxFSPL0Uh"
       },
-      "yt_subs": 8140000
+      "yt_subs": 8150000
     },
     "ateez": {
       "listeners": 8004674,
       "listeners_peak": 8006663,
-      "streams": 4408471818,
+      "streams": 4416080485,
       "top_song": {
         "title": "BOUNCY - K-HOT CHILLI PEPPERS",
-        "streams": 204543518,
+        "streams": 204788147,
         "url": "https://open.spotify.com/track/5VGdz8LeTx2M8LHe9iUSQU"
       },
       "yt_subs": 5990000
