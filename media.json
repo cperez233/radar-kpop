@@ -1,7 +1,49 @@
 {
- "updated_at": "2026-12-04T08:24:58Z",
+ "updated_at": "2026-12-04T17:18:57Z",
  "sample": false,
  "items": [
+  {
+   "type": "music",
+   "group": "ateez",
+   "title": "Doomsday (From \"MARVEL Rivals: Galactic Tunes Vol. 3\")",
+   "kind": "Album",
+   "date": "2026-12-04",
+   "url": "https://music.apple.com/us/album/doomsday-from-marvel-rivals-galactic-tunes-vol-3-single/6838912766",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/a1/2d/13a12d21-37e8-fdac-a1e6-9dc77cf061d4/26UM1IM46446.rgb.jpg/300x300bb.jpg",
+   "ytm_v": 6,
+   "tracks": [
+    {
+     "n": "Doomsday",
+     "ms": 195000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/3b/fc/a93bfc77-6857-596d-ac5e-857dea042e8d/mzaf_8020792636490319923.plus.aac.p.m4a"
+    },
+    {
+     "n": "Doomsday (Instrumental)",
+     "ms": 195000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/64/5e/d9645eaa-a9a6-96cc-96e6-34ba3fa8e250/mzaf_3699861929949260841.plus.aac.p.m4a"
+    }
+   ],
+   "ytm_try": "2026-12-04T17",
+   "spotify": "https://open.spotify.com/album/4Jwhfk6wfFj48ceVxSlj0M"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "title": "Seungmin “FOR.EVER” MAKING FILM",
+   "date": "2026-12-04",
+   "published": "2026-12-04T11:00:02Z",
+   "url": "https://www.youtube.com/watch?v=vUqqozgpFf8",
+   "image": "https://i.ytimg.com/vi/vUqqozgpFf8/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "title": "𝗪𝗲 𝘄𝗲𝗿𝗲 𝗹𝗶𝗸𝗲 𝗕𝗮𝗯𝘆 👶 #StrayKids #스트레이키즈 #YouMakeStrayKidsStay",
+   "date": "2026-12-04",
+   "published": "2026-12-04T10:01:32Z",
+   "url": "https://www.youtube.com/watch?v=9fPTQwvRnW0",
+   "image": "https://i.ytimg.com/vi/9fPTQwvRnW0/hqdefault.jpg"
+  },
   {
    "type": "video",
    "group": "skz",
@@ -10,6 +52,33 @@
    "published": "2026-12-04T04:59:18Z",
    "url": "https://www.youtube.com/watch?v=sejLlGkhIXg",
    "image": "https://i.ytimg.com/vi/sejLlGkhIXg/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "title": "Favorite Outfit?🩷 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
+   "date": "2026-12-04",
+   "published": "2026-12-04T10:00:19Z",
+   "url": "https://www.youtube.com/watch?v=s-AkWtjrVD8",
+   "image": "https://i.ytimg.com/vi/s-AkWtjrVD8/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "title": "THAT #WOOJIN part, iykyk🫶 #LNGSHOT #BeepBeep #SWISH",
+   "date": "2026-12-04",
+   "published": "2026-12-04T13:00:30Z",
+   "url": "https://www.youtube.com/watch?v=LzbsNmrqS-4",
+   "image": "https://i.ytimg.com/vi/LzbsNmrqS-4/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "title": "LNGSHOT - 'Beep Beep' MV Behind the Scenes",
+   "date": "2026-12-04",
+   "published": "2026-12-04T09:00:03Z",
+   "url": "https://www.youtube.com/watch?v=zBqzcB_Msiw",
+   "image": "https://i.ytimg.com/vi/zBqzcB_Msiw/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -22,12 +91,48 @@
   },
   {
    "type": "video",
-   "group": "lngshot",
-   "title": "Where you at @KIIRASofficial 📞 #BeepBeep #KIIRAS #Kurumi #LNGSHOT #SWISH",
+   "group": "seventeen",
+   "title": "제주 바람 많을 때 실내 여행 코스 추천 #정답행 #EP3",
    "date": "2026-12-04",
-   "published": "2026-12-04T03:00:27Z",
-   "url": "https://www.youtube.com/watch?v=z3VHMLJ0Sp4",
-   "image": "https://i.ytimg.com/vi/z3VHMLJ0Sp4/hqdefault.jpg"
+   "published": "2026-12-04T11:00:02Z",
+   "url": "https://www.youtube.com/watch?v=0JyduJ1lxYA",
+   "image": "https://i.ytimg.com/vi/0JyduJ1lxYA/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "title": "👁️_👁️ #JUNGWON #ENHYPEN",
+   "date": "2026-12-04",
+   "published": "2026-12-04T13:09:15Z",
+   "url": "https://www.youtube.com/watch?v=3CMdAh0jD6Q",
+   "image": "https://i.ytimg.com/vi/3CMdAh0jD6Q/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "title": "Cuz I want #딘딘 🫵#EN_IWantYou #JAY #SUNOO #ENHYPEN",
+   "date": "2026-12-04",
+   "published": "2026-12-04T11:48:00Z",
+   "url": "https://www.youtube.com/watch?v=NwTuwfWDZdU",
+   "image": "https://i.ytimg.com/vi/NwTuwfWDZdU/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "ateez",
+   "title": "Yeah we go 🆙 w/ 츄 님 #Shorts",
+   "date": "2026-12-04",
+   "published": "2026-12-04T13:00:26Z",
+   "url": "https://www.youtube.com/watch?v=7b9rt6A1o7w",
+   "image": "https://i.ytimg.com/vi/7b9rt6A1o7w/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "ateez",
+   "title": "ATEEZ(에이티즈) log_logbook#242",
+   "date": "2026-12-04",
+   "published": "2026-12-04T10:00:02Z",
+   "url": "https://www.youtube.com/watch?v=Gs4ffdwf6pc",
+   "image": "https://i.ytimg.com/vi/Gs4ffdwf6pc/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -40,39 +145,12 @@
   },
   {
    "type": "video",
-   "group": "skz",
-   "title": "최적의 여행 메이트✈️ #StrayKids #스트레이키즈 #SKZCODE #랜덤여행 #YouMakeStrayKidsStay",
-   "date": "2026-12-03",
-   "published": "2026-12-03T11:30:54Z",
-   "url": "https://www.youtube.com/watch?v=cWvjLjC_F1A",
-   "image": "https://i.ytimg.com/vi/cWvjLjC_F1A/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "title": "랜덤 여행 (RANDOM Trip) #2｜[SKZ CODE] Ep.107",
-   "date": "2026-12-03",
-   "published": "2026-12-03T11:00:24Z",
-   "url": "https://www.youtube.com/watch?v=m92-Fly4vMU",
-   "image": "https://i.ytimg.com/vi/m92-Fly4vMU/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "twice",
    "title": "👰‍♀️🖤  #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
    "date": "2026-12-03",
    "published": "2026-12-03T05:00:05Z",
    "url": "https://www.youtube.com/watch?v=XWWEhtiEdco",
    "image": "https://i.ytimg.com/vi/XWWEhtiEdco/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "title": "2AM, WHERE YOU AT SHOTTIES?👀🚗 Show us 2AM in your city with #BeepBeep playing🎥 샷티들의 새벽 2시는 어때?",
-   "date": "2026-12-03",
-   "published": "2026-12-03T13:00:31Z",
-   "url": "https://www.youtube.com/watch?v=wj5qtZ4DgJA",
-   "image": "https://i.ytimg.com/vi/wj5qtZ4DgJA/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -103,24 +181,6 @@
   },
   {
    "type": "video",
-   "group": "enhypen",
-   "title": "엔진!! 우리가 박박심이야!!! #ENHYPEN",
-   "date": "2026-12-03",
-   "published": "2026-12-03T09:34:26Z",
-   "url": "https://www.youtube.com/watch?v=3GtbN4Aa6GQ",
-   "image": "https://i.ytimg.com/vi/3GtbN4Aa6GQ/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "title": "아니 내가 성훈이라니까 🥲 #SUNGHOON #NI_KI #ENHYPEN",
-   "date": "2026-12-03",
-   "published": "2026-12-03T08:34:42Z",
-   "url": "https://www.youtube.com/watch?v=mjQhO7fwCac",
-   "image": "https://i.ytimg.com/vi/mjQhO7fwCac/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "cortis",
    "title": "when the elevator doors open #CORTIS #코르티스",
    "date": "2026-12-03",
@@ -139,39 +199,12 @@
   },
   {
    "type": "video",
-   "group": "ateez",
-   "title": "오율 님과 해, 쩌는 짓 😎 #Shorts",
-   "date": "2026-12-03",
-   "published": "2026-12-03T13:30:25Z",
-   "url": "https://www.youtube.com/watch?v=m8JBjyk1K-U",
-   "image": "https://i.ytimg.com/vi/m8JBjyk1K-U/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "twice",
    "title": "Just One 10 MINUTES #TWICE #트와이스 #MOMO #모모 #YesIamMOMO",
    "date": "2026-12-02",
    "published": "2026-12-02T09:30:24Z",
    "url": "https://www.youtube.com/watch?v=DbAC3jxQx-c",
    "image": "https://i.ytimg.com/vi/DbAC3jxQx-c/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "title": "Yes, I am MOMO.",
-   "date": "2026-12-02",
-   "published": "2026-12-02T09:00:05Z",
-   "url": "https://www.youtube.com/watch?v=ricJ4x-bxNQ",
-   "image": "https://i.ytimg.com/vi/ricJ4x-bxNQ/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "title": "[버노니 뭐하니?] 요리 학원에서 떡갈비 만들었습니다.",
-   "date": "2026-12-02",
-   "published": "2026-12-02T12:59:58Z",
-   "url": "https://www.youtube.com/watch?v=DlgSybV__10",
-   "image": "https://i.ytimg.com/vi/DlgSybV__10/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -208,15 +241,6 @@
    "published": "2026-11-30T11:00:15Z",
    "url": "https://www.youtube.com/watch?v=8DYe7IqHK2E",
    "image": "https://i.ytimg.com/vi/8DYe7IqHK2E/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "title": "No hands #Shorts",
-   "date": "2026-11-30",
-   "published": "2026-11-30T11:00:02Z",
-   "url": "https://www.youtube.com/watch?v=FSkWupqalY4",
-   "image": "https://i.ytimg.com/vi/FSkWupqalY4/hqdefault.jpg"
   },
   {
    "type": "music",
@@ -265,7 +289,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-04T08"
+   "ytm_try": "2026-12-04T17"
   },
   {
    "type": "music",
@@ -283,7 +307,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/da/cc/badacc4d-875c-edcd-5004-39e477c9baa9/mzaf_6290537565215650350.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-04T08",
+   "ytm_try": "2026-12-04T17",
    "sp_try": "2026-12-04"
   },
   {
@@ -303,7 +327,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ee/a1/0feea18a-66e3-5364-919e-f56685c0d2d2/mzaf_2926928018918726965.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-04T08"
+   "ytm_try": "2026-12-04T17"
   },
   {
    "type": "music",
@@ -332,7 +356,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-04T08"
+   "ytm_try": "2026-12-04T17"
   },
   {
    "type": "music",
@@ -350,47 +374,8 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c9/79/6ac97982-749a-b44d-dbd4-25a4bad8d1a1/mzaf_130015778819592854.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-04T08",
+   "ytm_try": "2026-12-04T17",
    "sp_try": "2026-12-04"
-  },
-  {
-   "type": "music",
-   "group": "ateez",
-   "title": "GOLDEN HOUR : Part.6",
-   "kind": "Album",
-   "date": "2026-11-13",
-   "url": "https://music.apple.com/us/album/golden-hour-part-6-ep/6819932396",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/4c/8e/1d4c8e84-ac53-90ed-1dbe-615fdef5b8f1/196874852668.jpg/300x300bb.jpg",
-   "ytm_v": 6,
-   "spotify": "https://open.spotify.com/album/5UKj0Dge5ik5jw3JVjoxof",
-   "tracks": [
-    {
-     "n": "ANEMIA",
-     "ms": 176308,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/80/ff/fa80ff4a-da92-c506-b3c4-79c57ee4fd39/mzaf_9671784306708532549.plus.aac.p.m4a"
-    },
-    {
-     "n": "Drip",
-     "ms": 181791,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/ed/7c/3ced7c5b-e640-5036-6aa9-32a6c91215e7/mzaf_3998516705617440073.plus.aac.p.m4a"
-    },
-    {
-     "n": "UP",
-     "ms": 206320,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/e8/d8/10e8d881-1b0b-e096-8d05-8796a3382164/mzaf_14090660317812497319.plus.aac.p.m4a"
-    },
-    {
-     "n": "FAITH",
-     "ms": 208614,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/df/cb/0adfcbea-1d22-8578-f3b4-e799d15b90b0/mzaf_5625868099998870025.plus.aac.p.m4a"
-    },
-    {
-     "n": "Hollow Victory",
-     "ms": 195028,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/d3/66/4ad366a5-1b13-fee7-e385-4a6c8c77996f/mzaf_1978777015782423847.plus.aac.p.m4a"
-    }
-   ],
-   "ytm_try": "2026-12-04T08"
   },
   {
    "type": "music",
@@ -429,7 +414,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-04T08"
+   "ytm_try": "2026-12-04T17"
   },
   {
    "type": "video",
@@ -594,7 +579,7 @@
    "url": "https://music.apple.com/us/album/twice-best-album-best-2015-2025-japanese-ver/6803033398",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/25/63/d4256363-1db3-8798-504b-17a90e7d463b/1200214831288.jpg/300x300bb.jpg",
    "ytm_v": 6,
-   "ytm_try": "2026-12-04T08",
+   "ytm_try": "2026-12-04T17",
    "sp_try": "2026-12-04"
   },
   {
@@ -1297,7 +1282,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/6e/b6/ca6eb65d-1886-b446-6d6c-e5af212f44f6/mzaf_6521200481313476122.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-04T08"
+   "ytm_try": "2026-12-04T17"
   },
   {
    "type": "music",

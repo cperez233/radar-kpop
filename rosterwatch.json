@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T08:32:55Z",
- "news_at": "2026-12-04T08:32:55Z",
+ "updated_at": "2026-12-04T17:26:58Z",
+ "news_at": "2026-12-04T17:26:58Z",
  "items": [
   {
    "group": "newjeans",
@@ -9,6 +9,15 @@
    "official": false,
    "title": "뉴진스 민지, 식물숍서 포착된 근황..어도어 복귀 여부는 여전히 미궁 [Oh!쎈 이슈] - OSEN",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlUkVQZkJtSUFKWTZWVTRBcGNselNaTU1obEtlUHlsUGZfMUQ4elY2UGZibTNFSUg0c3hPZ0FBRFlRNllJblE4Y19nd2VsOVJRbzN3?oc=5",
+   "when": "2026-12-04T00:34:00Z"
+  },
+  {
+   "group": "newjeans",
+   "member": "minji",
+   "kind": "return",
+   "official": false,
+   "title": "뉴진스 민지, 식물숍서 포착된 근황..어도어 복귀 여부는 여전히 미궁 [Oh!쎈 이슈] - Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFFNTkV6WDNjcjZEX09RaTZwNDJGajNjZlVoQUd2T3Z6eEpTZjRremhrWkg4dEhVRWx3dFUtVHRRbEE4LU5DOUl0S0JBMDkzX0FBZHd6UkNacTk1R01BRC1HZnJNQkNiaWczWUh0TU1wTDRHNC1vRWZIZ2xDOVpJNzJGYzZMd2NzT3h3MFF3MXNMVFRKX1BSYnBhNXRKS19Ydi1zcE9tTdIBpwFBVV95cUxPWFFNTkV6WDNjcjZEX09RaTZwNDJGajNjZlVoQUd2T3Z6eEpTZjRremhrWkg4dEhVRWx3dFUtVHRRbEE4LU5DOUl0S0JBMDkzX0FBZHd6UkNacTk1R01BRC1HZnJNQkNiaWczWUh0TU1wTDRHNC1vRWZIZ2xDOVpJNzJGYzZMd2NzT3h3MFF3MXNMVFRKX1BSYnBhNXRKS19Ydi1zcE9tTQ?oc=5",
    "when": "2026-12-04T00:34:00Z"
   },
   {
@@ -451,6 +460,15 @@
    "title": "SEVENTEEN's Hoshi medically discharged from military service - ABS-CBN",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZDhtcXVLOXE1c0xtVHdQR2dsYmZla3Z5NUJKdTR2bzRONEhjYm5DU21NZ2hodElQM0lzdUo4TkRoN3RKVGFuMjU4M2w2Qk4zX2tUM01Cel9abnlRT29CM1czS2VUR3Y3a0stNEFPRzRZM2JNSE5TLTB4UXM3ZWRkWHBnTjNYYWpGanRqTmtsNFNQaEgycFFlRW9YZHdjR2hzcEVsdFZtMW5naEt3aHJobTc2X1VIZHUyTXZyQ01VRjZVbnNWWnc?oc=5",
    "when": "2026-12-01T03:10:00Z"
+  },
+  {
+   "group": "seventeen",
+   "member": "hoshi",
+   "kind": "discharge",
+   "official": false,
+   "title": "Seventeen's Hoshi discharged from military due to injury - Yonhap News Agency",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoVWF0LThabjZQSXp0Xzl4QXN2Ql9yUjA3TjZyMkpZaURzcXV3S0ZJM2s1dm1HNzktMlpoLXQ4cEY1eEtFTkhuSTBDeXZRel9JekdSQ2RkWkhoZw?oc=5",
+   "when": "2026-12-01T03:02:36Z"
   },
   {
    "group": "seventeen",

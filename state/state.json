@@ -1,38 +1,5 @@
 {
  "sent": {
-  "news:6878484edabcd248|ntfy": "2026-10-20T10:16:25Z",
-  "news:6878484edabcd248|pub:radarkpop-bts-news": "2026-10-20T10:16:25Z",
-  "news:6878484edabcd248|foro": "2026-10-20T10:16:25Z",
-  "news:b0bea9e7f5f79574|ntfy": "2026-10-20T11:46:05Z",
-  "news:b0bea9e7f5f79574|pub:radarkpop-bts-news": "2026-10-20T11:46:05Z",
-  "news:b0bea9e7f5f79574|foro": "2026-10-20T11:46:05Z",
-  "news:e4b9a4b815d44b14|ntfy": "2026-10-20T12:01:13Z",
-  "news:e4b9a4b815d44b14|pub:radarkpop-bts-news": "2026-10-20T12:01:13Z",
-  "news:e4b9a4b815d44b14|foro": "2026-10-20T12:01:13Z",
-  "news:0e8ae0cc68e39e8f|ntfy": "2026-10-20T13:46:21Z",
-  "news:0e8ae0cc68e39e8f|pub:radarkpop-bts-news": "2026-10-20T13:46:21Z",
-  "news:0e8ae0cc68e39e8f|foro": "2026-10-20T13:46:21Z",
-  "rel:lngshot:2026-10-21|ntfy": "2026-10-20T15:01:15Z",
-  "rel:lngshot:2026-10-21|pub:radarkpop-lngshot-music": "2026-10-20T15:01:15Z",
-  "rel:lngshot:2026-10-21|foro": "2026-10-20T15:01:15Z",
-  "news:ac8cf14c82a94d2a|ntfy": "2026-10-20T15:01:15Z",
-  "news:ac8cf14c82a94d2a|pub:radarkpop-bts-news": "2026-10-20T15:01:15Z",
-  "news:ac8cf14c82a94d2a|foro": "2026-10-20T15:01:15Z",
-  "news:d49f1592d287c649|ntfy": "2026-10-20T15:16:27Z",
-  "news:d49f1592d287c649|pub:radarkpop-bts-news": "2026-10-20T15:16:27Z",
-  "news:d49f1592d287c649|foro": "2026-10-20T15:16:27Z",
-  "news:cac9e2c2834d016f|ntfy": "2026-10-20T15:32:08Z",
-  "news:cac9e2c2834d016f|pub:radarkpop-skz-news": "2026-10-20T15:32:08Z",
-  "news:cac9e2c2834d016f|foro": "2026-10-20T15:32:08Z",
-  "news:728d621e4b1def68|ntfy": "2026-10-20T16:31:32Z",
-  "news:728d621e4b1def68|pub:radarkpop-bts-news": "2026-10-20T16:31:32Z",
-  "news:728d621e4b1def68|foro": "2026-10-20T16:31:32Z",
-  "news:7d320530a3e3907c|ntfy": "2026-10-20T17:01:26Z",
-  "news:7d320530a3e3907c|pub:radarkpop-bts-news": "2026-10-20T17:01:26Z",
-  "news:7d320530a3e3907c|foro": "2026-10-20T17:01:26Z",
-  "live:lng-20261020-paris|ntfy": "2026-10-20T17:16:27Z",
-  "live:lng-20261020-paris|pub:radarkpop-lngshot-shows": "2026-10-20T17:16:27Z",
-  "live:lng-20261020-paris|foro": "2026-10-20T17:16:27Z",
   "news:80a3836bf4693a1b|ntfy": "2026-10-20T18:16:32Z",
   "news:80a3836bf4693a1b|pub:radarkpop-bts-news": "2026-10-20T18:16:32Z",
   "news:80a3836bf4693a1b|foro": "2026-10-20T18:16:32Z",
@@ -2966,7 +2933,25 @@
   "news:72496a368bb91349|feed": "2026-12-04T08:35:22Z",
   "news:99e20650c2ef6258|feed": "2026-12-04T08:35:22Z",
   "news:395b1636ba88a1c7|feed": "2026-12-04T08:35:22Z",
-  "news:c75bdd1d1cc385bf|feed": "2026-12-04T08:35:22Z"
+  "news:c75bdd1d1cc385bf|feed": "2026-12-04T08:35:22Z",
+  "roster:https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFFNTkV6WDNjcjZEX09RaTZwNDJGajNjZlVoQUd2T3Z6eEpTZjRremhrWkg4dEhVRWx3dFUtVHRRbEE4LU5DOUl0S0JBMDkzX0FBZHd6UkNacTk1R01BRC1HZnJNQkNiaWczWUh0TU1wTDRHNC1vRWZIZ2xDOVpJNzJGYzZMd2NzT3h3MFF3MXNMVFRKX1BSYnBhNXRKS19Ydi1zcE9tTdIBpwFBVV95cUxPWFFNTkV6WDNjcjZEX09RaTZwNDJGajNjZlVoQUd2T3Z6eEpTZjRremhrWkg4dEhVRWx3dFUtVHRRbEE4LU5DOUl0S0JBMDkzX0FBZHd6UkNacTk1R01BRC1HZnJNQkNiaWczWUh0TU1wTDRHNC1vRWZIZ2xDOVpJNzJGYzZMd2NzT3h3MFF3MXNMVFRKX1BSYnBhNXRKS19Ydi1zcE9tTQ?oc=5|feed": "2026-12-04T17:29:52Z",
+  "roster:https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFFNTkV6WDNjcjZEX09RaTZwNDJGajNjZlVoQUd2T3Z6eEpTZjRremhrWkg4dEhVRWx3dFUtVHRRbEE4LU5DOUl0S0JBMDkzX0FBZHd6UkNacTk1R01BRC1HZnJNQkNiaWczWUh0TU1wTDRHNC1vRWZIZ2xDOVpJNzJGYzZMd2NzT3h3MFF3MXNMVFRKX1BSYnBhNXRKS19Ydi1zcE9tTdIBpwFBVV95cUxPWFFNTkV6WDNjcjZEX09RaTZwNDJGajNjZlVoQUd2T3Z6eEpTZjRremhrWkg4dEhVRWx3dFUtVHRRbEE4LU5DOUl0S0JBMDkzX0FBZHd6UkNacTk1R01BRC1HZnJNQkNiaWczWUh0TU1wTDRHNC1vRWZIZ2xDOVpJNzJGYzZMd2NzT3h3MFF3MXNMVFRKX1BSYnBhNXRKS19Ydi1zcE9tTQ?oc=5|ntfy": "2026-12-04T17:29:52Z",
+  "roster:https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFFNTkV6WDNjcjZEX09RaTZwNDJGajNjZlVoQUd2T3Z6eEpTZjRremhrWkg4dEhVRWx3dFUtVHRRbEE4LU5DOUl0S0JBMDkzX0FBZHd6UkNacTk1R01BRC1HZnJNQkNiaWczWUh0TU1wTDRHNC1vRWZIZ2xDOVpJNzJGYzZMd2NzT3h3MFF3MXNMVFRKX1BSYnBhNXRKS19Ydi1zcE9tTdIBpwFBVV95cUxPWFFNTkV6WDNjcjZEX09RaTZwNDJGajNjZlVoQUd2T3Z6eEpTZjRremhrWkg4dEhVRWx3dFUtVHRRbEE4LU5DOUl0S0JBMDkzX0FBZHd6UkNacTk1R01BRC1HZnJNQkNiaWczWUh0TU1wTDRHNC1vRWZIZ2xDOVpJNzJGYzZMd2NzT3h3MFF3MXNMVFRKX1BSYnBhNXRKS19Ydi1zcE9tTQ?oc=5|pub:radarkpop-newjeans-members": "2026-12-04T17:29:52Z",
+  "roster:https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFFNTkV6WDNjcjZEX09RaTZwNDJGajNjZlVoQUd2T3Z6eEpTZjRremhrWkg4dEhVRWx3dFUtVHRRbEE4LU5DOUl0S0JBMDkzX0FBZHd6UkNacTk1R01BRC1HZnJNQkNiaWczWUh0TU1wTDRHNC1vRWZIZ2xDOVpJNzJGYzZMd2NzT3h3MFF3MXNMVFRKX1BSYnBhNXRKS19Ydi1zcE9tTdIBpwFBVV95cUxPWFFNTkV6WDNjcjZEX09RaTZwNDJGajNjZlVoQUd2T3Z6eEpTZjRremhrWkg4dEhVRWx3dFUtVHRRbEE4LU5DOUl0S0JBMDkzX0FBZHd6UkNacTk1R01BRC1HZnJNQkNiaWczWUh0TU1wTDRHNC1vRWZIZ2xDOVpJNzJGYzZMd2NzT3h3MFF3MXNMVFRKX1BSYnBhNXRKS19Ydi1zcE9tTQ?oc=5|foro": "2026-12-04T17:29:52Z",
+  "news:6420e266add9cd85|feed": "2026-12-04T17:29:52Z",
+  "news:6420e266add9cd85|ntfy": "2026-12-04T17:29:52Z",
+  "news:6420e266add9cd85|pub:radarkpop-skz-news": "2026-12-04T17:29:52Z",
+  "news:6420e266add9cd85|foro": "2026-12-04T17:29:52Z",
+  "news:545a5e4888c4bf20|feed": "2026-12-04T17:29:52Z",
+  "news:572c3b053bc7e8a5|feed": "2026-12-04T17:29:52Z",
+  "news:359f0fbcf2826a8a|feed": "2026-12-04T17:29:52Z",
+  "news:050b7b1c97b68b37|feed": "2026-12-04T17:29:52Z",
+  "news:17f36f9d51ed1f9a|feed": "2026-12-04T17:29:52Z",
+  "news:5e58a4d33a07889a|feed": "2026-12-04T17:29:52Z",
+  "news:a1f03cf8e356bd35|feed": "2026-12-04T17:29:52Z",
+  "news:d7ef273e79858cbc|feed": "2026-12-04T17:29:52Z",
+  "news:c649425d7ee08bf6|feed": "2026-12-04T17:29:52Z",
+  "news:07c9db9153d3129b|feed": "2026-12-04T17:29:52Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4161,8 +4146,6 @@
   }
  },
  "news_seen": [
-  "c0b52674a00c1e5b",
-  "c0c4e1759718d931",
   "c0c589f7ef316fb2",
   "c0d3a9006cd779bf",
   "c0d700744e964244",
@@ -4228,6 +4211,7 @@
   "c6413dde12774574",
   "c643b56965722404",
   "c645379a823bc667",
+  "c649425d7ee08bf6",
   "c64d81c5f87c5a28",
   "c654671faaad0cd8",
   "c666c81e6c71d851",
@@ -4472,6 +4456,7 @@
   "d7d675a5f3e67d14",
   "d7d7d39efa0051dc",
   "d7dc6b23d3a748de",
+  "d7ef273e79858cbc",
   "d80bd76553e6ed2e",
   "d80e74e16f50f6fa",
   "d8194771eb44d908",
@@ -4966,55 +4951,6 @@
   {
    "g": "bts",
    "w": [
-    "apoyo",
-    "bienvenido",
-    "brindan",
-    "concierto",
-    "extraordinario",
-    "fans",
-    "tailandia"
-   ],
-   "t": "2026-12-02T11:12:13Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "antes",
-    "entrevista",
-    "espanoles",
-    "esta",
-    "fans",
-    "gira",
-    "mundial",
-    "nivel",
-    "otro",
-    "pasion",
-    "tienen"
-   ],
-   "t": "2026-12-02T11:12:13Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "bang",
-    "chan",
-    "changbin",
-    "felix",
-    "foto",
-    "hyunjin",
-    "know",
-    "lee",
-    "live",
-    "seungmin",
-    "tour",
-    "viewing",
-    "world"
-   ],
-   "t": "2026-12-02T11:12:13Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "btss",
     "concert",
     "dramatic",
@@ -5068,6 +5004,42 @@
     "vuelve"
    ],
    "t": "2026-12-04T08:33:15Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "antes",
+    "entrevista",
+    "espanoles",
+    "esta",
+    "fans",
+    "gira",
+    "mundial",
+    "nivel",
+    "otro",
+    "pasion",
+    "tienen"
+   ],
+   "t": "2026-12-04T17:27:19Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "bang",
+    "chan",
+    "changbin",
+    "felix",
+    "foto",
+    "hyunjin",
+    "know",
+    "lee",
+    "live",
+    "seungmin",
+    "tour",
+    "viewing",
+    "world"
+   ],
+   "t": "2026-12-04T17:27:19Z"
   }
  ],
  "discord_threads": {
