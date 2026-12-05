@@ -1,23 +1,5 @@
 {
  "sent": {
-  "news:e0188d1ce76adebb|ntfy": "2026-10-21T01:46:12Z",
-  "news:e0188d1ce76adebb|pub:radarkpop-bts-news": "2026-10-21T01:46:12Z",
-  "news:e0188d1ce76adebb|foro": "2026-10-21T01:46:12Z",
-  "news:a8296edbdf91be24|ntfy": "2026-10-21T01:46:12Z",
-  "news:a8296edbdf91be24|pub:radarkpop-bts-news": "2026-10-21T01:46:12Z",
-  "news:a8296edbdf91be24|foro": "2026-10-21T01:46:12Z",
-  "news:71d97b6777e8bb42|ntfy": "2026-10-21T01:46:12Z",
-  "news:71d97b6777e8bb42|pub:radarkpop-bts-news": "2026-10-21T01:46:12Z",
-  "news:71d97b6777e8bb42|foro": "2026-10-21T01:46:12Z",
-  "news:7477017d035659d2|ntfy": "2026-10-21T04:01:07Z",
-  "news:7477017d035659d2|pub:radarkpop-bts-news": "2026-10-21T04:01:07Z",
-  "news:7477017d035659d2|foro": "2026-10-21T04:01:07Z",
-  "official:ateez:comeback:2026-10-21|ntfy": "2026-10-21T04:01:07Z",
-  "official:ateez:comeback:2026-10-21|pub:radarkpop-ateez-music": "2026-10-21T04:01:07Z",
-  "official:ateez:comeback:2026-10-21|foro": "2026-10-21T04:01:07Z",
-  "official:lngshot:comeback:2026-10-21|ntfy": "2026-10-21T05:16:29Z",
-  "official:lngshot:comeback:2026-10-21|pub:radarkpop-lngshot-music": "2026-10-21T05:16:29Z",
-  "official:lngshot:comeback:2026-10-21|foro": "2026-10-21T05:16:29Z",
   "news:cc0d1c687b9a1288|ntfy": "2026-10-21T09:31:45Z",
   "news:cc0d1c687b9a1288|pub:radarkpop-bts-news": "2026-10-21T09:31:45Z",
   "news:cc0d1c687b9a1288|foro": "2026-10-21T09:31:45Z",
@@ -2939,7 +2921,11 @@
   "news:88ad251d82fb45cb|feed": "2026-12-05T00:15:08Z",
   "news:88ad251d82fb45cb|ntfy": "2026-12-05T00:15:08Z",
   "news:88ad251d82fb45cb|pub:radarkpop-bts-news": "2026-12-05T00:15:08Z",
-  "news:88ad251d82fb45cb|foro": "2026-12-05T00:15:08Z"
+  "news:88ad251d82fb45cb|foro": "2026-12-05T00:15:08Z",
+  "news:d5b0a739260e564f|feed": "2026-12-05T08:03:13Z",
+  "news:0ea6d315c6398e75|feed": "2026-12-05T08:03:13Z",
+  "news:ba78a6084869dc1e|feed": "2026-12-05T08:03:13Z",
+  "news:0b1eea1f62b30d57|feed": "2026-12-05T08:03:13Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4134,7 +4120,6 @@
   }
  },
  "news_seen": [
-  "c0d3a9006cd779bf",
   "c0d700744e964244",
   "c0df94c302d3e8bf",
   "c0e6a0a404b4032c",
@@ -4418,6 +4403,7 @@
   "d5a8d221dec54936",
   "d5a96446e327f726",
   "d5ab59e47686a583",
+  "d5b0a739260e564f",
   "d5d909bcb42c5877",
   "d5e9f8e16ae44802",
   "d5eb52345f44c7f1",

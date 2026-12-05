@@ -1,6 +1,50 @@
 {
- "updated_at": "2026-12-05T00:12:54Z",
+ "updated_at": "2026-12-05T08:01:05Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Nuevo video: TWICE",
+   "body": "I Love you Baby🩷 #TWICE #트와이스 # MOMO #모모 #YesIamMOMO (YouTube)",
+   "title_en": "New video: TWICE",
+   "body_en": "I Love you Baby🩷 #TWICE #트와이스 # MOMO #모모 #YesIamMOMO (YouTube)",
+   "when": "2026-12-05T05:00:28Z",
+   "url": "https://www.youtube.com/watch?v=ZVC7MrIHYDs"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "[EPISODE] 굿데이 커피 TVC 비하인드 - ENHYPEN (엔하이픈) (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "[EPISODE] 굿데이 커피 TVC 비하인드 - ENHYPEN (엔하이픈) (YouTube)",
+   "when": "2026-12-05T04:50:04Z",
+   "url": "https://www.youtube.com/watch?v=GOpw5fEZHww"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "Where you at @ChillLit 📞 #BeepBeep#ChillLit #LNGSHOT #SWISH (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "Where you at @ChillLit 📞 #BeepBeep#ChillLit #LNGSHOT #SWISH (YouTube)",
+   "when": "2026-12-05T03:00:01Z",
+   "url": "https://www.youtube.com/watch?v=QFV-u5ZRd_w"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "I Want You를 체포하겠어 #SUNOO #IROHA #ENHYPEN #ILLIT @ILLIT_official (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "I Want You를 체포하겠어 #SUNOO #IROHA #ENHYPEN #ILLIT @ILLIT_official (YouTube)",
+   "when": "2026-12-05T02:59:55Z",
+   "url": "https://www.youtube.com/watch?v=XkJ474UJvso"
+  },
   {
    "type": "stop_today",
    "group": "skz",
@@ -666,53 +710,6 @@
    "url": "https://x.com/JYPETWICE/status/2128051549385748899",
    "src_lang": "ko",
    "body_orig": "«Yes, I am MOMO. ❤YouTube: https://youtu.be/ricJ4x-bxNQ ✨PRE-ORDER 26.12.04 FRI 14:00 (KST) ~ #TWICE #트와이스 #MOMO #모모 #YesIamMOMO» (TWICE en X).",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[KUUTE MANTE] ONLY 500 ON EARTH 🌍 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[KUUTE MANTE] ONLY 500 ON EARTH 🌍 (YouTube)",
-   "when": "2026-12-02T08:29:25Z",
-   "url": "https://www.youtube.com/watch?v=jUbVmmc-B8c"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[KUUTE MANTE] WE GAVE YOU LIFE 👽👽 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[KUUTE MANTE] WE GAVE YOU LIFE 👽👽 (YouTube)",
-   "when": "2026-12-02T08:00:19Z",
-   "url": "https://www.youtube.com/watch?v=YiJmvCkR9Wc"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[KUUTE MANTE] INTERVIEW EP.02 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[KUUTE MANTE] INTERVIEW EP.02 (YouTube)",
-   "when": "2026-12-02T08:00:05Z",
-   "url": "https://www.youtube.com/watch?v=Ou-kyt8DN9Y"
-  },
-  {
-   "type": "tour",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Gira: Stray Kids",
-   "body": "Entrevista a Stray Kids antes de su gira mundial: \"Los fans españoles tienen una pasión que está a otro nivel\" - LOS40 (Google Noticias)",
-   "title_en": "Tour: Stray Kids",
-   "body_en": "Interview with Stray Kids before their world tour: \"Spanish fans have a passion that is on another level\" - LOS40 (Google News)",
-   "when": "2026-12-02T07:26:50Z",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNFhndVdyNGh3dkFmeVYzYWxZZUtob3l5RzJrMFZ5OENHQ1U3aUNIc2xST05uLTlodDJGekU1QzV3enJmOGt6WWYtZUVuMGNqd1F5S0FXMVBlZ0RsM2pmalhISlZDaWh1MS1CSXpXZVExdXZDV29BTncwUGJqWS1Lb3loODB5WExaNlFZZ0pmcV9lSWZkRThjYXZOWkNJbWJzRG85WE5ubWNzUEcxNzlESzNMWmlDYldvUFJOUDc5eG9YTlRRMmhmdVBkRUhRZnVVOWRKX0gzQWw3eDNwZjROWdIB9AFBVV95cUxPWFRtRC1CcHVZd1pEZEhLQ0RGQ2taWGFRb0FmMnZHdTUwVXF4SkNTUHdTd1ZtUjBEaFMwLTNlVVJsV1BoWjdPS2R3cFlXM1hEOVFQdlRJTXpxTmlyVk0tMFVGblA4LTBoTVlYR0p1UTZUMlZKenJOa3BoQ1ItOHJBR0dSaExLU2pWRV9yWkNHbUJUTHRFVVNxQzM0ZEJUdE5uVF9Hd0Y3ME41MThGdFNWWlhYUHMzSk0wODVLUFpGN21vZ3ZaMUdLNGFmT1ExQlZkdEdFRlJ0ZTVZRTc5aF9zTlB3UW9sX1RWRHdCUWVOdVJfQ3M3?oc=5",
-   "src_lang": "es",
-   "body_orig": "Entrevista a Stray Kids antes de su gira mundial: \"Los fans españoles tienen una pasión que está a otro nivel\" - LOS40 (Google Noticias)",
    "auto": true
   }
  ]
