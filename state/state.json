@@ -1,27 +1,5 @@
 {
  "sent": {
-  "news:cc0d1c687b9a1288|ntfy": "2026-10-21T09:31:45Z",
-  "news:cc0d1c687b9a1288|pub:radarkpop-bts-news": "2026-10-21T09:31:45Z",
-  "news:cc0d1c687b9a1288|foro": "2026-10-21T09:31:45Z",
-  "news:9cab47c0a6485c2f|ntfy": "2026-10-21T09:46:01Z",
-  "news:9cab47c0a6485c2f|pub:radarkpop-twice-news": "2026-10-21T09:46:01Z",
-  "news:9cab47c0a6485c2f|foro": "2026-10-21T09:46:01Z",
-  "today:bts:bts-20261021-laplata|ntfy": "2026-10-21T11:01:06Z",
-  "today:bts:bts-20261021-laplata|pub:radarkpop-bts-shows": "2026-10-21T11:01:06Z",
-  "today:bts:bts-20261021-laplata|pub:radarkpop-pais-argentina": "2026-10-21T11:01:06Z",
-  "today:bts:bts-20261021-laplata|foro": "2026-10-21T11:01:06Z",
-  "news:6a689b26ae14861c|ntfy": "2026-10-21T14:46:08Z",
-  "news:6a689b26ae14861c|pub:radarkpop-bts-news": "2026-10-21T14:46:08Z",
-  "news:6a689b26ae14861c|foro": "2026-10-21T14:46:08Z",
-  "news:a67dac0fda656f02|ntfy": "2026-10-21T16:01:18Z",
-  "news:a67dac0fda656f02|pub:radarkpop-bts-news": "2026-10-21T16:01:18Z",
-  "news:a67dac0fda656f02|foro": "2026-10-21T16:01:18Z",
-  "news:fc10f93377600adf|ntfy": "2026-10-21T16:01:18Z",
-  "news:fc10f93377600adf|pub:radarkpop-bts-news": "2026-10-21T16:01:18Z",
-  "news:fc10f93377600adf|foro": "2026-10-21T16:01:18Z",
-  "news:00f28efe33262e67|ntfy": "2026-10-21T16:16:29Z",
-  "news:00f28efe33262e67|pub:radarkpop-twice-news": "2026-10-21T16:16:29Z",
-  "news:00f28efe33262e67|foro": "2026-10-21T16:16:29Z",
   "news:24a617be9bc8f7e0|ntfy": "2026-10-21T18:01:11Z",
   "news:24a617be9bc8f7e0|pub:radarkpop-bts-news": "2026-10-21T18:01:11Z",
   "news:24a617be9bc8f7e0|foro": "2026-10-21T18:01:11Z",
@@ -2925,7 +2903,25 @@
   "news:d5b0a739260e564f|feed": "2026-12-05T08:03:13Z",
   "news:0ea6d315c6398e75|feed": "2026-12-05T08:03:13Z",
   "news:ba78a6084869dc1e|feed": "2026-12-05T08:03:13Z",
-  "news:0b1eea1f62b30d57|feed": "2026-12-05T08:03:13Z"
+  "news:0b1eea1f62b30d57|feed": "2026-12-05T08:03:13Z",
+  "next:skz:skz-20261205-hongkong|feed": "2026-12-05T17:07:00Z",
+  "next:skz:skz-20261205-hongkong|ntfy": "2026-12-05T17:07:00Z",
+  "next:skz:skz-20261205-hongkong|pub:radarkpop-skz-shows": "2026-12-05T17:07:00Z",
+  "next:skz:skz-20261205-hongkong|foro": "2026-12-05T17:07:00Z",
+  "news:caddcb138171dd35|feed": "2026-12-05T17:07:00Z",
+  "news:caddcb138171dd35|ntfy": "2026-12-05T17:07:00Z",
+  "news:caddcb138171dd35|pub:radarkpop-bts-news": "2026-12-05T17:07:00Z",
+  "news:caddcb138171dd35|foro": "2026-12-05T17:07:00Z",
+  "news:5ade77dc5b2753c8|feed": "2026-12-05T17:07:00Z",
+  "news:e3a9960c0a73bfa9|feed": "2026-12-05T17:07:00Z",
+  "news:d503201ab9b7f6ad|feed": "2026-12-05T17:07:00Z",
+  "news:6821153c88fd374c|feed": "2026-12-05T17:07:00Z",
+  "news:8a6d72616b832cb5|feed": "2026-12-05T17:07:00Z",
+  "news:342d19661ec7cf13|feed": "2026-12-05T17:07:00Z",
+  "news:c33096c0dc984fee|feed": "2026-12-05T17:07:00Z",
+  "news:0a2bd5b80e7bcacf|feed": "2026-12-05T17:07:00Z",
+  "news:6d2aeaaffde06775|feed": "2026-12-05T17:07:00Z",
+  "news:dd1c3edfd43e1531|feed": "2026-12-05T17:07:00Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4120,11 +4116,6 @@
   }
  },
  "news_seen": [
-  "c0d700744e964244",
-  "c0df94c302d3e8bf",
-  "c0e6a0a404b4032c",
-  "c10c12dc97364372",
-  "c11bdc41d8d78bb0",
   "c127aba58cbbb6f3",
   "c154cc962b0c4d5a",
   "c1c6d59e7f7d06db",
@@ -4145,6 +4136,7 @@
   "c306ebe37e57f7ee",
   "c3082bd6a7f34f5d",
   "c32ce9cd472e2adc",
+  "c33096c0dc984fee",
   "c353c991b4669588",
   "c360291497770ee0",
   "c367d4415a1ae8ed",
@@ -4248,6 +4240,7 @@
   "cac9e2c2834d016f",
   "cad24e12ef042879",
   "cadd9a30442e962e",
+  "caddcb138171dd35",
   "cae313cf1ee24edd",
   "cafc6f43412fcfb2",
   "cb0f18c18551703f",
@@ -4390,6 +4383,7 @@
   "d4c9df50f3292907",
   "d4e3dab0279b83d7",
   "d502eaaf7489e2a4",
+  "d503201ab9b7f6ad",
   "d51186be8bd0a24e",
   "d51d111894eafbdc",
   "d524c5817dcc3be7",
@@ -4492,6 +4486,7 @@
   "dcfd65826c0280b9",
   "dd144002a3d61960",
   "dd1804d1321582aa",
+  "dd1c3edfd43e1531",
   "dd1e6fc7495ab248",
   "dd229a2ff26cf08e",
   "dd323a64c13793af",
@@ -4580,6 +4575,7 @@
   "e3688e9eeb4c31d3",
   "e3a39d2d8541709d",
   "e3a96396bff9771b",
+  "e3a9960c0a73bfa9",
   "e3c8ffdfdd5eb953",
   "e3e5fc804ec1b725",
   "e3e8317b729c1cab",
@@ -4923,49 +4919,6 @@
  ],
  "news_topics": [
   {
-   "g": "bts",
-   "w": [
-    "btss",
-    "concert",
-    "dramatic",
-    "jimin",
-    "major",
-    "recent",
-    "shock",
-    "sparks",
-    "transformation",
-    "visual"
-   ],
-   "t": "2026-12-03T13:33:24Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "arirang",
-    "asistencia",
-    "gira",
-    "records",
-    "rompe"
-   ],
-   "t": "2026-12-03T13:33:24Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "arirang",
-    "billon",
-    "entradas",
-    "gira",
-    "ingresos",
-    "millones",
-    "roza",
-    "tras",
-    "vender",
-    "wones"
-   ],
-   "t": "2026-12-03T13:33:24Z"
-  },
-  {
    "g": "enhypen",
    "w": [
     "gira",
@@ -5026,6 +4979,20 @@
     "rompe"
    ],
    "t": "2026-12-05T00:12:54Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "archiva",
+    "campin",
+    "concierto",
+    "contraloria",
+    "estado",
+    "grama",
+    "indagacion",
+    "tras"
+   ],
+   "t": "2026-12-05T17:05:11Z"
   }
  ],
  "discord_threads": {
