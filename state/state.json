@@ -1,26 +1,5 @@
 {
  "sent": {
-  "news:80a3836bf4693a1b|ntfy": "2026-10-20T18:16:32Z",
-  "news:80a3836bf4693a1b|pub:radarkpop-bts-news": "2026-10-20T18:16:32Z",
-  "news:80a3836bf4693a1b|foro": "2026-10-20T18:16:32Z",
-  "news:5b7d5b3f3eb26b60|ntfy": "2026-10-20T19:32:52Z",
-  "news:5b7d5b3f3eb26b60|pub:radarkpop-bts-news": "2026-10-20T19:32:52Z",
-  "news:5b7d5b3f3eb26b60|foro": "2026-10-20T19:32:52Z",
-  "news:8d9e84be204de8d5|ntfy": "2026-10-20T19:46:05Z",
-  "news:8d9e84be204de8d5|pub:radarkpop-bts-news": "2026-10-20T19:46:05Z",
-  "news:8d9e84be204de8d5|foro": "2026-10-20T19:46:05Z",
-  "news:54030e68e8bdb670|ntfy": "2026-10-20T19:46:05Z",
-  "news:54030e68e8bdb670|pub:radarkpop-bts-news": "2026-10-20T19:46:05Z",
-  "news:54030e68e8bdb670|foro": "2026-10-20T19:46:05Z",
-  "news:a4964ea533083526|ntfy": "2026-10-20T19:46:05Z",
-  "news:a4964ea533083526|pub:radarkpop-bts-news": "2026-10-20T19:46:05Z",
-  "news:a4964ea533083526|foro": "2026-10-20T19:46:05Z",
-  "news:7e0322db7b70439a|ntfy": "2026-10-20T20:46:07Z",
-  "news:7e0322db7b70439a|pub:radarkpop-bts-news": "2026-10-20T20:46:07Z",
-  "news:7e0322db7b70439a|foro": "2026-10-20T20:46:07Z",
-  "next:lngshot:lng-20261020-paris|ntfy": "2026-10-20T22:01:11Z",
-  "next:lngshot:lng-20261020-paris|pub:radarkpop-lngshot-shows": "2026-10-20T22:01:11Z",
-  "next:lngshot:lng-20261020-paris|foro": "2026-10-20T22:01:11Z",
   "news:e0188d1ce76adebb|ntfy": "2026-10-21T01:46:12Z",
   "news:e0188d1ce76adebb|pub:radarkpop-bts-news": "2026-10-21T01:46:12Z",
   "news:e0188d1ce76adebb|foro": "2026-10-21T01:46:12Z",
@@ -2951,7 +2930,16 @@
   "news:a1f03cf8e356bd35|feed": "2026-12-04T17:29:52Z",
   "news:d7ef273e79858cbc|feed": "2026-12-04T17:29:52Z",
   "news:c649425d7ee08bf6|feed": "2026-12-04T17:29:52Z",
-  "news:07c9db9153d3129b|feed": "2026-12-04T17:29:52Z"
+  "news:07c9db9153d3129b|feed": "2026-12-04T17:29:52Z",
+  "today:skz:skz-20261205-hongkong|feed": "2026-12-05T00:15:08Z",
+  "today:skz:skz-20261205-hongkong|ntfy": "2026-12-05T00:15:08Z",
+  "today:skz:skz-20261205-hongkong|pub:radarkpop-skz-shows": "2026-12-05T00:15:08Z",
+  "today:skz:skz-20261205-hongkong|pub:radarkpop-pais-china": "2026-12-05T00:15:08Z",
+  "today:skz:skz-20261205-hongkong|foro": "2026-12-05T00:15:08Z",
+  "news:88ad251d82fb45cb|feed": "2026-12-05T00:15:08Z",
+  "news:88ad251d82fb45cb|ntfy": "2026-12-05T00:15:08Z",
+  "news:88ad251d82fb45cb|pub:radarkpop-bts-news": "2026-12-05T00:15:08Z",
+  "news:88ad251d82fb45cb|foro": "2026-12-05T00:15:08Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4146,7 +4134,6 @@
   }
  },
  "news_seen": [
-  "c0c589f7ef316fb2",
   "c0d3a9006cd779bf",
   "c0d700744e964244",
   "c0df94c302d3e8bf",
@@ -4651,6 +4638,7 @@
   "e798c915c0e174f7",
   "e79ab03f1bd48ae5",
   "e7b44a3b30266ad4",
+  "e7cc0d1d7c57fd56",
   "e7f469a5d2bd3b1e",
   "e8010fd96c4da292",
   "e820ef418c4ff216",
@@ -5040,6 +5028,18 @@
     "world"
    ],
    "t": "2026-12-04T17:27:19Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "asistencia",
+    "gira",
+    "mundial",
+    "octubre",
+    "record",
+    "rompe"
+   ],
+   "t": "2026-12-05T00:12:54Z"
   }
  ],
  "discord_threads": {
