@@ -1,27 +1,5 @@
 {
  "sent": {
-  "news:f58973149f33e36c|ntfy": "2026-10-22T05:01:43Z",
-  "news:f58973149f33e36c|pub:radarkpop-bts-news": "2026-10-22T05:01:43Z",
-  "news:f58973149f33e36c|foro": "2026-10-22T05:01:43Z",
-  "today:lngshot:lng-20261022-esch|ntfy": "2026-10-22T06:01:19Z",
-  "today:lngshot:lng-20261022-esch|pub:radarkpop-lngshot-shows": "2026-10-22T06:01:19Z",
-  "today:lngshot:lng-20261022-esch|pub:radarkpop-pais-luxemburgo": "2026-10-22T06:01:19Z",
-  "today:lngshot:lng-20261022-esch|foro": "2026-10-22T06:01:19Z",
-  "official:lngshot:comeback:2026-10-22|ntfy": "2026-10-22T09:01:13Z",
-  "official:lngshot:comeback:2026-10-22|pub:radarkpop-lngshot-music": "2026-10-22T09:01:13Z",
-  "official:lngshot:comeback:2026-10-22|foro": "2026-10-22T09:01:13Z",
-  "news:f4c8a2d71f1935ca|ntfy": "2026-10-22T09:31:41Z",
-  "news:f4c8a2d71f1935ca|pub:radarkpop-bts-news": "2026-10-22T09:31:41Z",
-  "news:f4c8a2d71f1935ca|foro": "2026-10-22T09:31:41Z",
-  "news:30f70de44d96a3a7|ntfy": "2026-10-22T09:46:09Z",
-  "news:30f70de44d96a3a7|pub:radarkpop-bts-news": "2026-10-22T09:46:09Z",
-  "news:30f70de44d96a3a7|foro": "2026-10-22T09:46:09Z",
-  "news:3b73485cffa081f6|ntfy": "2026-10-22T10:46:03Z",
-  "news:3b73485cffa081f6|pub:radarkpop-bts-news": "2026-10-22T10:46:03Z",
-  "news:3b73485cffa081f6|foro": "2026-10-22T10:46:03Z",
-  "official:seventeen:tour:2026-10-22|ntfy": "2026-10-22T13:01:13Z",
-  "official:seventeen:tour:2026-10-22|pub:radarkpop-seventeen-shows": "2026-10-22T13:01:13Z",
-  "official:seventeen:tour:2026-10-22|foro": "2026-10-22T13:01:13Z",
   "news:059eb8da25233e90|ntfy": "2026-10-22T13:46:15Z",
   "news:059eb8da25233e90|pub:radarkpop-bts-news": "2026-10-22T13:46:15Z",
   "news:059eb8da25233e90|foro": "2026-10-22T13:46:15Z",
@@ -2891,7 +2869,18 @@
   "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuZENVWUxoRTBJM0JTWG90dlZ6b0haUE52TmdXSm95WlUxOU9TOFA4alhIOVJuM1NzNU1hZGFQS2lrNi1QRzRXaUFzcXp2ZzE1RkxsZw?oc=5|ntfy": "2026-12-06T04:08:26Z",
   "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuZENVWUxoRTBJM0JTWG90dlZ6b0haUE52TmdXSm95WlUxOU9TOFA4alhIOVJuM1NzNU1hZGFQS2lrNi1QRzRXaUFzcXp2ZzE1RkxsZw?oc=5|pub:radarkpop-newjeans-members": "2026-12-06T04:08:26Z",
   "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuZENVWUxoRTBJM0JTWG90dlZ6b0haUE52TmdXSm95WlUxOU9TOFA4alhIOVJuM1NzNU1hZGFQS2lrNi1QRzRXaUFzcXp2ZzE1RkxsZw?oc=5|foro": "2026-12-06T04:08:26Z",
-  "news:a7e12bd9f6c31c76|feed": "2026-12-06T04:08:26Z"
+  "news:a7e12bd9f6c31c76|feed": "2026-12-06T04:08:26Z",
+  "live:bts-20261206-bangkok|feed": "2026-12-06T13:25:49Z",
+  "live:bts-20261206-bangkok|ntfy": "2026-12-06T13:25:49Z",
+  "live:bts-20261206-bangkok|pub:radarkpop-bts-shows": "2026-12-06T13:25:49Z",
+  "live:bts-20261206-bangkok|foro": "2026-12-06T13:25:49Z",
+  "news:577a73ac24cb5a45|feed": "2026-12-06T13:25:49Z",
+  "news:073d8fcf3f88b0da|feed": "2026-12-06T13:25:49Z",
+  "news:fb97e0af3130bd8d|feed": "2026-12-06T13:25:49Z",
+  "news:a1c5dc25f0cda90e|feed": "2026-12-06T13:25:49Z",
+  "news:57f79a9b610294fe|feed": "2026-12-06T13:25:49Z",
+  "news:7ac0cb0a6be884fa|feed": "2026-12-06T13:25:49Z",
+  "news:50bc32bd65f40da6|feed": "2026-12-06T13:25:49Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4086,7 +4075,6 @@
   }
  },
  "news_seen": [
-  "c127aba58cbbb6f3",
   "c154cc962b0c4d5a",
   "c1c6d59e7f7d06db",
   "c203f9eda8404a2c",
@@ -4825,6 +4813,7 @@
   "fb73ba04b413ae6f",
   "fb8056f4c7959797",
   "fb8e2780b7489f07",
+  "fb97e0af3130bd8d",
   "fba105bceafbd56e",
   "fbb2b6cf76b54310",
   "fbb39c622d8d0a14",
@@ -4889,20 +4878,6 @@
  ],
  "news_topics": [
   {
-   "g": "enhypen",
-   "w": [
-    "gira",
-    "lujo",
-    "mundial",
-    "pop",
-    "prada",
-    "vampiros",
-    "vestir",
-    "vuelve"
-   ],
-   "t": "2026-12-04T08:33:15Z"
-  },
-  {
    "g": "skz",
    "w": [
     "antes",
@@ -4963,6 +4938,20 @@
     "tras"
    ],
    "t": "2026-12-05T17:05:11Z"
+  },
+  {
+   "g": "enhypen",
+   "w": [
+    "gira",
+    "lujo",
+    "mundial",
+    "pop",
+    "prada",
+    "vampiros",
+    "vestir",
+    "vuelve"
+   ],
+   "t": "2026-12-06T13:23:17Z"
   }
  ],
  "discord_threads": {
