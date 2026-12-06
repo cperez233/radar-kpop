@@ -1,6 +1,67 @@
 {
- "updated_at": "2026-12-06T13:23:17Z",
+ "updated_at": "2026-12-06T21:29:59Z",
  "alerts": [
+  {
+   "type": "next_stop",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "BTS sigue a Kuala Lumpur",
+   "body": "Cerró en Bangkok. Siguiente parada: Kuala Lumpur, Malasia (12 dic, 13 dic), a unos 1.196 km.",
+   "title_en": "BTS moves on to Kuala Lumpur",
+   "body_en": "Wrapped up in Bangkok. Next stop: Kuala Lumpur, Malaysia (Dec 12, Dec 13), about 1,196 km away.",
+   "when": "2026-12-06T21:29:59Z",
+   "url": null
+  },
+  {
+   "type": "comeback",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "💿 Hoy sale «ENHYPEN 2027 SEASON'S GREETINGS» de ENHYPEN",
+   "body": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
+   "title_en": "💿 ENHYPEN's «ENHYPEN 2027 SEASON'S GREETINGS» is out today",
+   "body_en": "You can now listen to it! (or in a few hours, depending on your time zone)",
+   "when": "2026-12-06T21:29:59Z",
+   "url": "https://x.com/ENHYPEN/status/2126330202795933804",
+   "src_lang": "es",
+   "body_orig": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "Sin rivalidades en el K-pop: Lisa de BLACKPINK asiste al concierto de BTS en Tailandia - Excélsior (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "No rivalries in K-pop: BLACKPINK's Lisa attends the BTS concert in Thailand - Excélsior (Google News)",
+   "when": "2026-12-06T19:34:01Z",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT0pPUnRpOVVWbGVtMzc0cUlxcEV2NDRfRlBpX1VabXZXUzN5MDZZTEs0czZFa250NDd4bzZUT05KdmlHZmFSLWF5SW1MRmM0dDByMlB6d1RlZS1PazQ5SmpoRUU4VDI3UHo2azl2aEVjRkx1bFJNS0JxQ2psOUFiZTdjYjhhNkNSNDJMMERrb2lVcVdSLUlZYVE0UWV4NWM1RERWb0dkS2EzOW9NRHfSAbMBQVVfeXFMTVBzc1RKdHAzZUpDWlppclkwU3pkNEVDeEpIcTNTTTJHMXVGcVBnUWxYMkxpMHUwYUtaczcwWlBEX3p4UF9IS3liSmJKMmJRbFJ6cWNCdldJa3FUaWdiTW1yeTlPRjhGTVJMRTZUN1h5NXpWWVpTN0lVQy1lQ3lsLXVNVEh1T3BwcWdRYml1TmM3LUhBU1YtY1Jzd2FuYlpycWxsdlg3d1BCSFY3MktSMHhURlU?oc=5",
+   "src_lang": "es",
+   "body_orig": "Sin rivalidades en el K-pop: Lisa de BLACKPINK asiste al concierto de BTS en Tailandia - Excélsior (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "아니 우리 이렇게 하기로 했잖아✌️💦 #LNGSHOT #Bananas #AAA2026 (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "아니 우리 이렇게 하기로 했잖아✌️💦 #LNGSHOT #Bananas #AAA2026 (YouTube)",
+   "when": "2026-12-06T15:30:20Z",
+   "url": "https://www.youtube.com/watch?v=bO_fhVb0Y10"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "준비됐어? ride on the highway with us🏆💨 #LNGSHOT #MOYA #AAA2026 (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "준비됐어? ride on the highway with us🏆💨 #LNGSHOT #MOYA #AAA2026 (YouTube)",
+   "when": "2026-12-06T14:50:36Z",
+   "url": "https://www.youtube.com/watch?v=hCcsUeFSGZs"
+  },
   {
    "type": "live",
    "group": "bts",
@@ -288,6 +349,20 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNmdYd0lDZXZXRHZOV2xfYjIweXRKVENKQWFWN2lKaWpkOWJxY0pZcXBDMHNHajFPN3MyQ1gwMnNtcVlKaEQ5VHowRXZCLUtfM3F4RHlpS1V6MGJfelhVbmhSUjBscmhlVnE3YkU4ekZtMDBWZHltZmROdUh0VDk3M19RUFpGOWxhTnZjeXVHR1VvYU0zOGRjTVMwaHhfMjYwcVZmdEFVdndPSG1QT1JISDJQZXdtTjJETnFlZUlTUmtaM2dwQ1pnWG93RmJaRlNtV0Qw0gHgAUFVX3lxTE9TeG1aUktER3g2WVFfYjFVdmRGWVBPSzFQOFcteUFQVTQzSkhna1BKM1NnZzdXUWhhcXdmYThGTjlWMy1KbHBPeEJGeER1Q3VjMUNBNmNWOHQwTS1TeXRUaUdEOHk4LTFNQXdhSEFuZ2stMkEyd2dWczl1QVJzbnBuSEFNTkkzdkFTRGo2TXRLNzJkdnRCdlJNWjRGeC1aSEdtQmZYcDRMbnBRVF9QXzFraGZyZ2RsTFQtSGhWamY1VDBsNExpNk41ZlpfdENHZG1KNXZWMWdidWphNEhRNERr?oc=5",
    "src_lang": "es",
    "body_orig": "Contraloría archiva indagación por el estado de la grama de El Campín tras concierto de BTS - Blu Radio (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "roster",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "📰 Hoshi (SEVENTEEN) terminó el servicio militar",
+   "body": "Noticia (sin confirmar): «[Artista de AI Entertainment] Nam Kyung-joo, de 1 año y 6 meses de prisión en el primer juicio por cargos de agresión sexual a una estudiante hasta la baja de Seventeen Hoshi como ejército de voluntarios - Newspim»",
+   "title_en": "📰 Hoshi (SEVENTEEN) finished military service",
+   "body_en": "Noticia (sin confirmar): «[AI Entertainment Artist] Nam Kyung-joo, from 1 year and 6 months in prison in the first trial on charges of sexual assault of a student to Seventeen Hoshi's discharge as a volunteer army - Newspim»",
+   "when": "2026-12-04T20:24:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wRGVwb2tCMGNnMjd1dmJIc2hhejNBMnlUUExpM1FwaVFIUVM4RktYbVotRXF1V3FaWU1yRzBVdkJndUpLZHNjS182dTN1TV9kSWJJVHRhWFlyM1hl?oc=5",
+   "src_lang": "ko",
+   "body_orig": "Noticia (sin confirmar): «[AI연예가] 남경주, 제자 성폭행 혐의 1심 징역 1년 6개월부터 세븐틴 호시 의병 전역까지 - 뉴스핌»",
    "auto": true
   },
   {
@@ -621,75 +696,6 @@
    "body_en": "2AM, WHERE YOU AT SHOTTIES?👀🚗 Show us 2AM in your city with #BeepBeep playing🎥 샷티들의 새벽 2시는 어때? (YouTube)",
    "when": "2026-12-03T13:00:31Z",
    "url": "https://www.youtube.com/watch?v=wj5qtZ4DgJA"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "최적의 여행 메이트✈️ #StrayKids #스트레이키즈 #SKZCODE #랜덤여행 #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "최적의 여행 메이트✈️ #StrayKids #스트레이키즈 #SKZCODE #랜덤여행 #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-03T11:30:54Z",
-   "url": "https://www.youtube.com/watch?v=cWvjLjC_F1A"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "랜덤 여행 (RANDOM Trip) #2｜[SKZ CODE] Ep.107 (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "랜덤 여행 (RANDOM Trip) #2｜[SKZ CODE] Ep.107 (YouTube)",
-   "when": "2026-12-03T11:00:24Z",
-   "url": "https://www.youtube.com/watch?v=m92-Fly4vMU"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "when the elevator doors open #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "when the elevator doors open #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-03T11:00:14Z",
-   "url": "https://www.youtube.com/watch?v=ub7zTU-vblA"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "Jimin, de BTS, causa un gran revuelo con su espectacular cambio de imagen en un concierto reciente (Koreaboo)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS’s Jimin Sparks Major Shock With Dramatic Visual Transformation At Recent Concert (Koreaboo)",
-   "when": "2026-12-03T10:25:42Z",
-   "url": "https://www.koreaboo.com/news/bts-jimin-shocking-visual-transformation-show/",
-   "src_lang": "en",
-   "body_orig": "BTS’s Jimin Sparks Major Shock With Dramatic Visual Transformation At Recent Concert (Koreaboo)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "Where you at @ATEEZofficial 📞 #BeepBeep#ATEEZ #HONGJOONG #LNGSHOT #SWISH (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "Where you at @ATEEZofficial 📞 #BeepBeep#ATEEZ #HONGJOONG #LNGSHOT #SWISH (YouTube)",
-   "when": "2026-12-03T10:00:24Z",
-   "url": "https://www.youtube.com/watch?v=Dvb9P3NTFzo"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "[평행세계 박박심] 현실에서 345즈인 우리가 이세계에선 박박심⁉️ - ENHYPEN (엔하이픈) (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "[평행세계 박박심] 현실에서 345즈인 우리가 이세계에선 박박심⁉️ - ENHYPEN (엔하이픈) (YouTube)",
-   "when": "2026-12-03T10:00:02Z",
-   "url": "https://www.youtube.com/watch?v=AURdfraSVEY"
   }
  ]
 }
