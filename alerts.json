@@ -1,6 +1,17 @@
 {
- "updated_at": "2026-12-05T17:05:11Z",
+ "updated_at": "2026-12-06T04:06:18Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "𝒋𝒖𝒔𝒕 𝒃𝒆𝒂𝒕 𝒊𝒕 𝒃𝒆𝒂𝒕 𝒊𝒕🎩 #LNGSHOT #AAA2026 (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "𝒋𝒖𝒔𝒕 𝒃𝒆𝒂𝒕 𝒊𝒕 𝒃𝒆𝒂𝒕 𝒊𝒕🎩 #LNGSHOT #AAA2026 (YouTube)",
+   "when": "2026-12-06T03:00:36Z",
+   "url": "https://www.youtube.com/watch?v=MTWeMTi32h8"
+  },
   {
    "type": "next_stop",
    "group": "skz",
@@ -324,6 +335,17 @@
    "url": "https://www.youtube.com/watch?v=wgGHyZEDSPc"
   },
   {
+   "type": "roster",
+   "group": "newjeans",
+   "group_name": "NewJeans",
+   "title": "📰 Minji (NewJeans) vuelve al grupo",
+   "body": "Noticia (sin confirmar): «'활동 중단' 뉴진스 민지, 복귀 소식은 아직인데…성수동 이어 화원서 포착 - 텐아시아»",
+   "title_en": "📰 Minji (NewJeans) is back in the group",
+   "body_en": "News (unconfirmed): \"'활동 중단' 뉴진스 민지, 복귀 소식은 아직인데…성수동 이어 화원서 포착 - 텐아시아\"",
+   "when": "2026-12-04T06:23:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00V195ZGFncTh2ZlFVZTFPajYwOWRBMnFJS24ybTluMnh6WlItXzlCNFFmMHAwTS03OUx0RDZoUVZEUVlJeHlFYmtUWUN5RjF6YjBBSUJHdWpwRXc?oc=5"
+  },
+  {
    "type": "video",
    "group": "lngshot",
    "group_name": "LNGSHOT",
@@ -369,6 +391,17 @@
    "body_en": "Where you at @KIIRASofficial 📞 #BeepBeep #KIIRAS #Kurumi #LNGSHOT #SWISH (YouTube)",
    "when": "2026-12-04T03:00:27Z",
    "url": "https://www.youtube.com/watch?v=z3VHMLJ0Sp4"
+  },
+  {
+   "type": "roster",
+   "group": "newjeans",
+   "group_name": "NewJeans",
+   "title": "📰 Minji (NewJeans) vuelve al grupo",
+   "body": "Noticia (sin confirmar): «뉴진스 민지, 식물숍서 포착된 근황..어도어 복귀 여부는 여전히 미궁 [Oh!쎈 이슈] - OSEN»",
+   "title_en": "📰 Minji (NewJeans) is back in the group",
+   "body_en": "News (unconfirmed): \"뉴진스 민지, 식물숍서 포착된 근황..어도어 복귀 여부는 여전히 미궁 [Oh!쎈 이슈] - OSEN\"",
+   "when": "2026-12-04T00:34:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuZENVWUxoRTBJM0JTWG90dlZ6b0haUE52TmdXSm95WlUxOU9TOFA4alhIOVJuM1NzNU1hZGFQS2lrNi1QRzRXaUFzcXp2ZzE1RkxsZw?oc=5"
   },
   {
    "type": "roster",
@@ -660,42 +693,6 @@
    "body_en": "ちょっとダンスでも(งツ)ว #LNGSHOT #SWISH #OHYUL #RYUL (YouTube)",
    "when": "2026-12-03T06:00:10Z",
    "url": "https://www.youtube.com/watch?v=LBWStvPRNz4"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "👰‍♀️🖤 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "👰‍♀️🖤 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO (YouTube)",
-   "when": "2026-12-03T05:00:05Z",
-   "url": "https://www.youtube.com/watch?v=XWWEhtiEdco"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "that's REDRED with #SnowMan #RyotaMiyadate #CORTIS #코르티스 #CORTIS_REDRED (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "that's REDRED with #SnowMan #RyotaMiyadate #CORTIS #코르티스 #CORTIS_REDRED (YouTube)",
-   "when": "2026-12-03T03:02:31Z",
-   "url": "https://www.youtube.com/watch?v=x39AkFTQuSE"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS rompe récords de asistencia con su gira Arirang - INFO7 (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS breaks attendance records with their Arirang tour - INFO7 (Google News)",
-   "when": "2026-12-02T17:40:00Z",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQekRpVW12elJHTFFrODNrRlNxNExZR2ZueXJWSVk1Y3F2R19xbkhVSWdWUTFhMnU3VE10YjlxX0lxd2JPTHVnVnJKQV9LdWpJaDluYm00T1JiRGtfZ1FFYUFnYXlmMy1HTVNodHJVbEZrZ1B0ajMxQVJETnpvMi1iVzdMZmRNTlJKSHhUamkzVFgxUHVIWjNV?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS rompe récords de asistencia con su gira Arirang - INFO7 (Google Noticias)",
-   "auto": true
   }
  ]
 }

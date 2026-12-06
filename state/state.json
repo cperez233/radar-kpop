@@ -1,20 +1,5 @@
 {
  "sent": {
-  "news:a8cc82c0ccbdff91|ntfy": "2026-10-22T00:01:44Z",
-  "news:a8cc82c0ccbdff91|pub:radarkpop-bts-news": "2026-10-22T00:01:44Z",
-  "news:a8cc82c0ccbdff91|foro": "2026-10-22T00:01:44Z",
-  "news:8ecb84c60e098f4a|ntfy": "2026-10-22T01:31:36Z",
-  "news:8ecb84c60e098f4a|pub:radarkpop-bts-news": "2026-10-22T01:31:36Z",
-  "news:8ecb84c60e098f4a|foro": "2026-10-22T01:31:36Z",
-  "news:80368606f7c7d64e|ntfy": "2026-10-22T01:46:12Z",
-  "news:80368606f7c7d64e|pub:radarkpop-bts-news": "2026-10-22T01:46:12Z",
-  "news:80368606f7c7d64e|foro": "2026-10-22T01:46:12Z",
-  "news:19a1d6148db400ca|ntfy": "2026-10-22T01:57:25Z",
-  "news:19a1d6148db400ca|pub:radarkpop-bts-news": "2026-10-22T01:57:25Z",
-  "news:19a1d6148db400ca|foro": "2026-10-22T01:57:25Z",
-  "news:ab624af630b4206d|ntfy": "2026-10-22T03:31:39Z",
-  "news:ab624af630b4206d|pub:radarkpop-bts-news": "2026-10-22T03:31:39Z",
-  "news:ab624af630b4206d|foro": "2026-10-22T03:31:39Z",
   "news:f58973149f33e36c|ntfy": "2026-10-22T05:01:43Z",
   "news:f58973149f33e36c|pub:radarkpop-bts-news": "2026-10-22T05:01:43Z",
   "news:f58973149f33e36c|foro": "2026-10-22T05:01:43Z",
@@ -2897,7 +2882,16 @@
   "news:c33096c0dc984fee|feed": "2026-12-05T17:07:00Z",
   "news:0a2bd5b80e7bcacf|feed": "2026-12-05T17:07:00Z",
   "news:6d2aeaaffde06775|feed": "2026-12-05T17:07:00Z",
-  "news:dd1c3edfd43e1531|feed": "2026-12-05T17:07:00Z"
+  "news:dd1c3edfd43e1531|feed": "2026-12-05T17:07:00Z",
+  "roster:https://news.google.com/rss/articles/CBMiW0FVX3lxTE00V195ZGFncTh2ZlFVZTFPajYwOWRBMnFJS24ybTluMnh6WlItXzlCNFFmMHAwTS03OUx0RDZoUVZEUVlJeHlFYmtUWUN5RjF6YjBBSUJHdWpwRXc?oc=5|feed": "2026-12-06T04:08:26Z",
+  "roster:https://news.google.com/rss/articles/CBMiW0FVX3lxTE00V195ZGFncTh2ZlFVZTFPajYwOWRBMnFJS24ybTluMnh6WlItXzlCNFFmMHAwTS03OUx0RDZoUVZEUVlJeHlFYmtUWUN5RjF6YjBBSUJHdWpwRXc?oc=5|ntfy": "2026-12-06T04:08:26Z",
+  "roster:https://news.google.com/rss/articles/CBMiW0FVX3lxTE00V195ZGFncTh2ZlFVZTFPajYwOWRBMnFJS24ybTluMnh6WlItXzlCNFFmMHAwTS03OUx0RDZoUVZEUVlJeHlFYmtUWUN5RjF6YjBBSUJHdWpwRXc?oc=5|pub:radarkpop-newjeans-members": "2026-12-06T04:08:26Z",
+  "roster:https://news.google.com/rss/articles/CBMiW0FVX3lxTE00V195ZGFncTh2ZlFVZTFPajYwOWRBMnFJS24ybTluMnh6WlItXzlCNFFmMHAwTS03OUx0RDZoUVZEUVlJeHlFYmtUWUN5RjF6YjBBSUJHdWpwRXc?oc=5|foro": "2026-12-06T04:08:26Z",
+  "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuZENVWUxoRTBJM0JTWG90dlZ6b0haUE52TmdXSm95WlUxOU9TOFA4alhIOVJuM1NzNU1hZGFQS2lrNi1QRzRXaUFzcXp2ZzE1RkxsZw?oc=5|feed": "2026-12-06T04:08:26Z",
+  "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuZENVWUxoRTBJM0JTWG90dlZ6b0haUE52TmdXSm95WlUxOU9TOFA4alhIOVJuM1NzNU1hZGFQS2lrNi1QRzRXaUFzcXp2ZzE1RkxsZw?oc=5|ntfy": "2026-12-06T04:08:26Z",
+  "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuZENVWUxoRTBJM0JTWG90dlZ6b0haUE52TmdXSm95WlUxOU9TOFA4alhIOVJuM1NzNU1hZGFQS2lrNi1QRzRXaUFzcXp2ZzE1RkxsZw?oc=5|pub:radarkpop-newjeans-members": "2026-12-06T04:08:26Z",
+  "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuZENVWUxoRTBJM0JTWG90dlZ6b0haUE52TmdXSm95WlUxOU9TOFA4alhIOVJuM1NzNU1hZGFQS2lrNi1QRzRXaUFzcXp2ZzE1RkxsZw?oc=5|foro": "2026-12-06T04:08:26Z",
+  "news:a7e12bd9f6c31c76|feed": "2026-12-06T04:08:26Z"
  },
  "snapshot": {
   "bts-20261009-lima": {

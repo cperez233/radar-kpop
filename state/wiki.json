@@ -46,14 +46,11 @@
   "Stray Kids 2027-05-22: la web dice Santa Clara (San Francisco) y Wikipedia dice Santa Clara",
   "Stray Kids 2027-07-10: la web dice Múnich y Wikipedia dice Paris",
   "Stray Kids 2027-07-18: la web dice París y Wikipedia dice Munich",
-  "Stray Kids 2027-07-28: la web dice Múnich y Wikipedia dice Arnhem",
-  "Stray Kids 2026-12-07 Seúl: cae dentro de la gira y Wikipedia no la lista (¿se canceló?)",
-  "Stray Kids 2026-12-08 Seúl: cae dentro de la gira y Wikipedia no la lista (¿se canceló?)",
-  "Stray Kids 2026-12-09 Seúl: cae dentro de la gira y Wikipedia no la lista (¿se canceló?)"
+  "Stray Kids 2027-07-28: la web dice Múnich y Wikipedia dice Arnhem"
  ],
  "fails": 0,
  "last_discovery": "2026-12-02T11:09:25Z",
- "last_run": "2026-12-05T23:00:32Z",
+ "last_run": "2026-12-06T03:58:28Z",
  "pages": {
   "Arirang World Tour": {
    "fetched": "2026-12-05T16:56:22Z",
