@@ -1,11 +1,5 @@
 {
  "sent": {
-  "next:lngshot:lng-20261022-esch|ntfy": "2026-10-22T22:01:12Z",
-  "next:lngshot:lng-20261022-esch|pub:radarkpop-lngshot-shows": "2026-10-22T22:01:12Z",
-  "next:lngshot:lng-20261022-esch|foro": "2026-10-22T22:01:12Z",
-  "news:4c646d85070da1ab|ntfy": "2026-10-23T00:12:53Z",
-  "news:4c646d85070da1ab|pub:radarkpop-skz-news": "2026-10-23T00:12:53Z",
-  "news:4c646d85070da1ab|foro": "2026-10-23T00:12:53Z",
   "official:ateez:comeback:2026-10-23|ntfy": "2026-10-23T03:01:12Z",
   "official:ateez:comeback:2026-10-23|pub:radarkpop-ateez-music": "2026-10-23T03:01:12Z",
   "official:ateez:comeback:2026-10-23|foro": "2026-10-23T03:01:12Z",
@@ -2871,7 +2865,17 @@
   "news:cc0d3f198580c461|pub:radarkpop-bts-news": "2026-12-06T21:31:49Z",
   "news:cc0d3f198580c461|foro": "2026-12-06T21:31:49Z",
   "news:be768b8626f34275|feed": "2026-12-06T21:31:49Z",
-  "news:c27e73aeaef38d6b|feed": "2026-12-06T21:31:49Z"
+  "news:c27e73aeaef38d6b|feed": "2026-12-06T21:31:49Z",
+  "today:skz:skz-auto-20261207-seul|feed": "2026-12-07T02:58:05Z",
+  "today:skz:skz-auto-20261207-seul|ntfy": "2026-12-07T02:58:05Z",
+  "today:skz:skz-auto-20261207-seul|pub:radarkpop-skz-shows": "2026-12-07T02:58:05Z",
+  "today:skz:skz-auto-20261207-seul|pub:radarkpop-pais-coreadelsur": "2026-12-07T02:58:05Z",
+  "today:skz:skz-auto-20261207-seul|foro": "2026-12-07T02:58:05Z",
+  "news:d3a6e5c994349ece|feed": "2026-12-07T02:58:05Z",
+  "news:d3a6e5c994349ece|ntfy": "2026-12-07T02:58:05Z",
+  "news:d3a6e5c994349ece|pub:radarkpop-bts-news": "2026-12-07T02:58:05Z",
+  "news:d3a6e5c994349ece|foro": "2026-12-07T02:58:05Z",
+  "news:534e87995f31935f|feed": "2026-12-07T02:58:05Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4066,8 +4070,6 @@
   }
  },
  "news_seen": [
-  "c203f9eda8404a2c",
-  "c20e9236d184a68e",
   "c233f103b025ddd3",
   "c24bc299f41ceb9a",
   "c26d7847cf4d0d71",
@@ -4318,6 +4320,7 @@
   "d3873f772f7630f7",
   "d38bfa1099411072",
   "d39e9dd8c41165c3",
+  "d3a6e5c994349ece",
   "d3d9ec0cf5da388f",
   "d404b11806ce3df8",
   "d4199b1922de2779",
@@ -4646,6 +4649,7 @@
   "ee07a3b3b51c993f",
   "ee13b80aefe9542c",
   "ee16ed74a93dfbcf",
+  "ee181a694d769165",
   "ee2addd6800696d7",
   "ee4c1f34cf41aa7c",
   "ee4ed23ae56e0885",
@@ -4871,18 +4875,6 @@
   {
    "g": "bts",
    "w": [
-    "asistencia",
-    "gira",
-    "mundial",
-    "octubre",
-    "record",
-    "rompe"
-   ],
-   "t": "2026-12-05T00:12:54Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "archiva",
     "campin",
     "concierto",
@@ -4921,6 +4913,20 @@
     "tailandia"
    ],
    "t": "2026-12-06T21:29:59Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "alojamiento",
+    "aumentan",
+    "busquedas",
+    "concierto",
+    "internacionales",
+    "reservas",
+    "singapur",
+    "vuelos"
+   ],
+   "t": "2026-12-07T02:55:57Z"
   }
  ],
  "discord_threads": {

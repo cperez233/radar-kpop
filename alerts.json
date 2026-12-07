@@ -1,6 +1,42 @@
 {
- "updated_at": "2026-12-06T21:29:59Z",
+ "updated_at": "2026-12-07T02:55:57Z",
  "alerts": [
+  {
+   "type": "stop_today",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Hoy Stray Kids abre en Seúl",
+   "body": "Gocheok Sky Dome, Seúl. Hora aproximada, confirma en la boletería.",
+   "title_en": "Today Stray Kids opens in Seoul",
+   "body_en": "Gocheok Sky Dome, Seoul. Approximate time, check with the box office.",
+   "when": "2026-12-07T02:55:57Z",
+   "url": null
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "COER gave us the strength AAA 대상 2관왕 감사합니다 🏆🏆 #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "COER gave us the strength AAA 대상 2관왕 감사합니다 🏆🏆 #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-07T02:00:35Z",
+   "url": "https://www.youtube.com/watch?v=2AvmalhWaBQ"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS, concierto en Singapur... Las reservas de vuelos internacionales aumentan un 62 % y las búsquedas de alojamiento, un 63 % - Star News (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS, concierto en Singapur... Reservas de vuelos internacionales aumentan un 62% y búsquedas de alojamiento un 63% - Star News (Google News)",
+   "when": "2026-12-06T23:54:22Z",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MdmxvMnIySUk2YXJ2clI1QWh5U29CQmhCdjNnM2hJaDJ4SUZlc3RNNXBvMWt1VTUwR2xxZC1vWHNIakhVd0haLWEyU19vWnJRWGtsNzUwdmtDWEsyd1VNeGxqU0N1Mks2cFJETC1kYkRVOF9LbWRReg?oc=5",
+   "src_lang": "ko",
+   "body_orig": "BTS, concierto en Singapur... Reservas de vuelos internacionales aumentan un 62% y búsquedas de alojamiento un 63% - 스타뉴스 (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "next_stop",
    "group": "bts",
@@ -660,42 +696,6 @@
    "body_en": "Rajamangala National Stadium, Bangkok. Approximate time, the show may start a little earlier or later.",
    "when": "2026-12-03T13:33:24Z",
    "url": null
-  },
-  {
-   "type": "comeback",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "💿 Hoy sale «파라파라나 춰야겠다» de SEVENTEEN",
-   "body": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
-   "title_en": "💿 SEVENTEEN's «파라파라나 춰야겠다» is out today",
-   "body_en": "You can listen to it now! (Or in a few hours, depending on your time zone.)",
-   "when": "2026-12-03T13:33:24Z",
-   "url": "https://x.com/pledis_17/status/2128398985362817502",
-   "src_lang": "es",
-   "body_orig": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "오율 님과 해, 쩌는 짓 😎 #Shorts (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "오율 님과 해, 쩌는 짓 😎 #Shorts (YouTube)",
-   "when": "2026-12-03T13:30:25Z",
-   "url": "https://www.youtube.com/watch?v=m8JBjyk1K-U"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "2AM, WHERE YOU AT SHOTTIES?👀🚗 Show us 2AM in your city with #BeepBeep playing🎥 샷티들의 새벽 2시는 어때? (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "2AM, WHERE YOU AT SHOTTIES?👀🚗 Show us 2AM in your city with #BeepBeep playing🎥 샷티들의 새벽 2시는 어때? (YouTube)",
-   "when": "2026-12-03T13:00:31Z",
-   "url": "https://www.youtube.com/watch?v=wj5qtZ4DgJA"
   }
  ]
 }
