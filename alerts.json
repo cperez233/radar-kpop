@@ -1,6 +1,42 @@
 {
- "updated_at": "2026-12-07T13:05:35Z",
+ "updated_at": "2026-12-08T03:03:12Z",
  "alerts": [
+  {
+   "type": "birthday",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "🎂 Hoy cumple Sunghoon (ENHYPEN)",
+   "body": "Cumple 24 años. ¡생일 축하해, Sunghoon!",
+   "title_en": "🎂 It's Sunghoon's birthday (ENHYPEN)",
+   "body_en": "Turning 24. Happy birthday, Sunghoon! 생일 축하해!",
+   "when": "2026-12-08T03:03:12Z",
+   "url": null
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "LNGSHOT - ‘Beep Beep’ Dance Practice Video (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "LNGSHOT - ‘Beep Beep’ Dance Practice Video (YouTube)",
+   "when": "2026-12-07T17:00:04Z",
+   "url": "https://www.youtube.com/watch?v=mEPzXk9vUb8"
+  },
+  {
+   "type": "tour",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Gira: Stray Kids",
+   "body": "Sala 88: Stray Kids llega con Run It Tour para cerrar el año - Radio Facundo Quiroga (Google Noticias)",
+   "title_en": "Tour: Stray Kids",
+   "body_en": "Sala 88: Stray Kids arrives with Run It Tour to close the year - Radio Facundo Quiroga (Google News)",
+   "when": "2026-12-07T16:16:08Z",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTnh1R2M0WTZTdlRLaldULVIyMHdZX2puczAyd0ZOTEpKangzUTZfMFZBQlBOQmlFSHkweEtWb2sxcXBsbXN4bU9OaVIxMFYtVXlQdi1DS3IzOGwwMl9rOXZ3NXhIa0lfZUFyTXJRZHNiUXJCbzE0UGRYdTFMRkhRWVBDYWNoeC1raHlMRWdjWHI?oc=5",
+   "src_lang": "es",
+   "body_orig": "Sala 88: Stray Kids llega con Run It Tour para cerrar el año - Radio Facundo Quiroga (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "weekly",
    "group": "radar",
@@ -11,6 +47,17 @@
    "body_en": "🎤 BTS in Kuala Lumpur (Dec 12, Dec 13)\n🎤 Stray Kids in Taipei (Dec 12)\n🎤 SEVENTEEN in Macau (Dec 11, Dec 12)\n🎂 Sunghoon (ENHYPEN) turns 24 on Dec 8\n🎂 Ni-ki (ENHYPEN) turns 21 on Dec 9",
    "when": "2026-12-07T13:05:35Z",
    "url": null
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "ENHYPEN (엔하이픈) 'I Want You' MV (for ENGENE) (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "ENHYPEN (엔하이픈) 'I Want You' MV (for ENGENE) (YouTube)",
+   "when": "2026-12-07T13:00:07Z",
+   "url": "https://www.youtube.com/watch?v=jo-cSFd8gQk"
   },
   {
    "type": "video",
@@ -55,6 +102,20 @@
    "body_en": "on my way, where you at?🫵 #LNGSHOT #BeepBeep #SWISH (YouTube)",
    "when": "2026-12-07T11:00:03Z",
    "url": "https://www.youtube.com/watch?v=GXOkyTGbKTk"
+  },
+  {
+   "type": "tour",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Gira: ATEEZ",
+   "body": "Ateez World Tour The Fellowship: Map The Treasure Seúl (Video 2020) - Fotos - IMDb (Google Noticias)",
+   "title_en": "Tour: ATEEZ",
+   "body_en": "Ateez World Tour The Fellowship: Map The Treasure Seoul (Video 2020) - Fotos - IMDb (Google Noticias)",
+   "when": "2026-12-07T10:29:38Z",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Cakhjb08tWGdBbUdhX1RTRUlWRWU1TDM5OXBuVVZTVllydU9jZ0VGMWVfbklQbExSMEx3ME84YlRBdHpwbDRmUy04UGpYZ3A4WkNfS1BSQnRwZnFqelBnR1NB?oc=5",
+   "src_lang": "en",
+   "body_orig": "Ateez World Tour The Fellowship: Map The Treasure Seoul (Video 2020) - Fotos - IMDb (Google Noticias)",
+   "auto": true
   },
   {
    "type": "video",
@@ -224,6 +285,20 @@
    "group": "bts",
    "group_name": "BTS",
    "title": "Gira: BTS",
+   "body": "Video: Lisa sorprende en concierto de BTS; así reaccionó el fandom ARMY - Ovaciones (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "Video: Lisa surprises at BTS concert; This is how the ARMY fandom reacted - Ovations (Google News)",
+   "when": "2026-12-06T21:05:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFNpckJBVFFLNkRCMFNFYmgyMXZleEVuQTJWZXFrZDBWSkNvM1VfQmlWUUlQLVgxRTVpc3U0Sl9lRnB3M1FmdWpPRGY4TWthbjJBSEZvZ29nbkc3WWZCQnJjeUNxZ2xIdjE3aFBoNW1ySjdwVWtRM2duN3BwSDI4eVh0UUIzbjBlamM3c3NBY2tFQi1USmJ6aVR3U0lTVndpaExQNlEyYWlScEo0TTFUdkN6N2piTm1m?oc=5",
+   "src_lang": "es",
+   "body_orig": "Video: Lisa sorprende en concierto de BTS; así reaccionó el fandom ARMY - Ovaciones (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
    "body": "Sin rivalidades en el K-pop: Lisa de BLACKPINK asiste al concierto de BTS en Tailandia - Excélsior (Google Noticias)",
    "title_en": "Tour: BTS",
    "body_en": "No rivalries in K-pop: BLACKPINK's Lisa attends the BTS concert in Thailand - Excélsior (Google News)",
@@ -231,6 +306,20 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT0pPUnRpOVVWbGVtMzc0cUlxcEV2NDRfRlBpX1VabXZXUzN5MDZZTEs0czZFa250NDd4bzZUT05KdmlHZmFSLWF5SW1MRmM0dDByMlB6d1RlZS1PazQ5SmpoRUU4VDI3UHo2azl2aEVjRkx1bFJNS0JxQ2psOUFiZTdjYjhhNkNSNDJMMERrb2lVcVdSLUlZYVE0UWV4NWM1RERWb0dkS2EzOW9NRHfSAbMBQVVfeXFMTVBzc1RKdHAzZUpDWlppclkwU3pkNEVDeEpIcTNTTTJHMXVGcVBnUWxYMkxpMHUwYUtaczcwWlBEX3p4UF9IS3liSmJKMmJRbFJ6cWNCdldJa3FUaWdiTW1yeTlPRjhGTVJMRTZUN1h5NXpWWVpTN0lVQy1lQ3lsLXVNVEh1T3BwcWdRYml1TmM3LUhBU1YtY1Jzd2FuYlpycWxsdlg3d1BCSFY3MktSMHhURlU?oc=5",
    "src_lang": "es",
    "body_orig": "Sin rivalidades en el K-pop: Lisa de BLACKPINK asiste al concierto de BTS en Tailandia - Excélsior (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "latam",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Latinoamérica: BTS",
+   "body": "Lisa asistió al concierto de BTS en Tailandia y una fotografía con Jungkook se vuelve viral - Publimetro México (Google Noticias)",
+   "title_en": "Latin America: BTS",
+   "body_en": "Lisa attended the BTS concert in Thailand and a photograph with Jungkook goes viral - Publimetro México (Google News)",
+   "when": "2026-12-06T19:10:50Z",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOUd2ZTJBXzVfdmt0eXdYRjU0bjZWVU0wdEh3UGxpMDRKR205cFhDVkl6UE5TYlRjaTNyLWJwbHBxeXQxNkxhSWNuTy0xcC1CVVJfbGQ5TTVZOEQxcnBmXzN2RzIxNko3a1IxREszRGVZQTJ5X0VXMUZxMWVVeHl1V2FfOHJWMHFTU0VlQWh0TFN2bUF0SHJzUWFnTHc4eTh3b1E1T3FVcWdQcGd1ZTlOOUtsYmVES3MyWDFMMnZ2U0xVUER5VWltOW1ablFhZHM?oc=5",
+   "src_lang": "es",
+   "body_orig": "Lisa asistió al concierto de BTS en Tailandia y una fotografía con Jungkook se vuelve viral - Publimetro México (Google Noticias)",
    "auto": true
   },
   {
@@ -601,83 +690,6 @@
    "body_en": "Cuz I want #딘딘 🫵#EN_IWantYou #JAY #SUNOO #ENHYPEN (YouTube)",
    "when": "2026-12-04T11:48:00Z",
    "url": "https://www.youtube.com/watch?v=NwTuwfWDZdU"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "Seungmin “FOR.EVER” MAKING FILM (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "Seungmin “FOR.EVER” MAKING FILM (YouTube)",
-   "when": "2026-12-04T11:00:02Z",
-   "url": "https://www.youtube.com/watch?v=vUqqozgpFf8"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "제주 바람 많을 때 실내 여행 코스 추천 #정답행 #EP3 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "제주 바람 많을 때 실내 여행 코스 추천 #정답행 #EP3 (YouTube)",
-   "when": "2026-12-04T11:00:02Z",
-   "url": "https://www.youtube.com/watch?v=0JyduJ1lxYA"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "𝗪𝗲 𝘄𝗲𝗿𝗲 𝗹𝗶𝗸𝗲 𝗕𝗮𝗯𝘆 👶 #StrayKids #스트레이키즈 #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "𝗪𝗲 𝘄𝗲𝗿𝗲 𝗹𝗶𝗸𝗲 𝗕𝗮𝗯𝘆 👶 #StrayKids #스트레이키즈 #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-04T10:01:32Z",
-   "url": "https://www.youtube.com/watch?v=9fPTQwvRnW0"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "Favorite Outfit?🩷 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "Favorite Outfit?🩷 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO (YouTube)",
-   "when": "2026-12-04T10:00:19Z",
-   "url": "https://www.youtube.com/watch?v=s-AkWtjrVD8"
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "ATEEZ(에이티즈) log_logbook#242 (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "ATEEZ(에이티즈) log_logbook#242 (YouTube)",
-   "when": "2026-12-04T10:00:02Z",
-   "url": "https://www.youtube.com/watch?v=Gs4ffdwf6pc"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "LNGSHOT - 'Beep Beep' MV Behind the Scenes (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "LNGSHOT - 'Beep Beep' MV Behind the Scenes (YouTube)",
-   "when": "2026-12-04T09:00:03Z",
-   "url": "https://www.youtube.com/watch?v=zBqzcB_Msiw"
-  },
-  {
-   "type": "birthday",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "🎂 Hoy cumple Jin (BTS)",
-   "body": "Cumple 34 años. ¡생일 축하해, Jin!",
-   "title_en": "🎂 It's Jin's birthday (BTS)",
-   "body_en": "Turning 34. Happy birthday, Jin! 생일 축하해!",
-   "when": "2026-12-04T08:33:15Z",
-   "url": null
   }
  ]
 }

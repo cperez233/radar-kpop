@@ -1,39 +1,5 @@
 {
  "sent": {
-  "news:1a3d0cbd1fc6606a|ntfy": "2026-10-23T14:55:16Z",
-  "news:1a3d0cbd1fc6606a|pub:radarkpop-blackpink-news": "2026-10-23T14:55:16Z",
-  "news:1a3d0cbd1fc6606a|foro": "2026-10-23T14:55:16Z",
-  "news:c5afc1f1fb804aa0|ntfy": "2026-10-23T15:01:14Z",
-  "news:c5afc1f1fb804aa0|pub:radarkpop-bts-news": "2026-10-23T15:01:14Z",
-  "news:c5afc1f1fb804aa0|foro": "2026-10-23T15:01:14Z",
-  "news:47c0f5a79d91c449|ntfy": "2026-10-23T15:46:06Z",
-  "news:47c0f5a79d91c449|pub:radarkpop-twice-news": "2026-10-23T15:46:06Z",
-  "news:47c0f5a79d91c449|foro": "2026-10-23T15:46:06Z",
-  "news:763df933e3b1bfe8|ntfy": "2026-10-23T16:01:19Z",
-  "news:763df933e3b1bfe8|pub:radarkpop-twice-news": "2026-10-23T16:01:19Z",
-  "news:763df933e3b1bfe8|foro": "2026-10-23T16:01:19Z",
-  "news:fea57120d0712dc9|ntfy": "2026-10-23T16:31:53Z",
-  "news:fea57120d0712dc9|pub:radarkpop-bts-news": "2026-10-23T16:31:53Z",
-  "news:fea57120d0712dc9|foro": "2026-10-23T16:31:53Z",
-  "news:bd93e4e8ea8dd312|ntfy": "2026-10-23T20:31:41Z",
-  "news:bd93e4e8ea8dd312|pub:radarkpop-bts-news": "2026-10-23T20:31:41Z",
-  "news:bd93e4e8ea8dd312|foro": "2026-10-23T20:31:41Z",
-  "live:bts-20261023-laplata|ntfy": "2026-10-23T22:19:43Z",
-  "live:bts-20261023-laplata|pub:radarkpop-bts-shows": "2026-10-23T22:19:43Z",
-  "live:bts-20261023-laplata|foro": "2026-10-23T22:19:43Z",
-  "news:1b6a6d6017c1cad9|ntfy": "2026-10-23T22:31:29Z",
-  "news:1b6a6d6017c1cad9|pub:radarkpop-bts-news": "2026-10-23T22:31:29Z",
-  "news:1b6a6d6017c1cad9|foro": "2026-10-23T22:31:29Z",
-  "today:skz:skz-20261024-fukuoka|ntfy": "2026-10-23T23:01:12Z",
-  "today:skz:skz-20261024-fukuoka|pub:radarkpop-skz-shows": "2026-10-23T23:01:12Z",
-  "today:skz:skz-20261024-fukuoka|pub:radarkpop-pais-japon": "2026-10-23T23:01:12Z",
-  "today:skz:skz-20261024-fukuoka|foro": "2026-10-23T23:01:12Z",
-  "news:7b2f87ff39161527|ntfy": "2026-10-23T23:46:07Z",
-  "news:7b2f87ff39161527|pub:radarkpop-bts-news": "2026-10-23T23:46:07Z",
-  "news:7b2f87ff39161527|foro": "2026-10-23T23:46:07Z",
-  "news:f25e10bb1d46dbbe|ntfy": "2026-10-24T02:31:33Z",
-  "news:f25e10bb1d46dbbe|pub:radarkpop-enhypen-news": "2026-10-24T02:31:33Z",
-  "news:f25e10bb1d46dbbe|foro": "2026-10-24T02:31:33Z",
   "news:363eb89e6846c9e0|ntfy": "2026-10-24T05:08:03Z",
   "news:363eb89e6846c9e0|pub:radarkpop-blackpink-news": "2026-10-24T05:08:03Z",
   "news:363eb89e6846c9e0|foro": "2026-10-24T05:08:03Z",
@@ -2877,7 +2843,29 @@
   "news:7ef629de403f55bd|feed": "2026-12-07T13:07:48Z",
   "news:75a6a52ba09ac973|feed": "2026-12-07T13:07:48Z",
   "news:f3a257401cc0bcf8|feed": "2026-12-07T13:07:48Z",
-  "news:39c7634fd775e4ce|feed": "2026-12-07T13:07:48Z"
+  "news:39c7634fd775e4ce|feed": "2026-12-07T13:07:48Z",
+  "bday:enhypen:sunghoon:2026|feed": "2026-12-08T03:05:25Z",
+  "bday:enhypen:sunghoon:2026|ntfy": "2026-12-08T03:05:25Z",
+  "bday:enhypen:sunghoon:2026|pub:radarkpop-enhypen-members": "2026-12-08T03:05:25Z",
+  "bday:enhypen:sunghoon:2026|foro": "2026-12-08T03:05:25Z",
+  "news:6078704c07f83626|feed": "2026-12-08T03:05:25Z",
+  "news:6078704c07f83626|ntfy": "2026-12-08T03:05:25Z",
+  "news:6078704c07f83626|pub:radarkpop-bts-news": "2026-12-08T03:05:25Z",
+  "news:6078704c07f83626|foro": "2026-12-08T03:05:25Z",
+  "news:ed0281b5f739a969|feed": "2026-12-08T03:05:25Z",
+  "news:ed0281b5f739a969|ntfy": "2026-12-08T03:05:25Z",
+  "news:ed0281b5f739a969|pub:radarkpop-bts-news": "2026-12-08T03:05:25Z",
+  "news:ed0281b5f739a969|foro": "2026-12-08T03:05:25Z",
+  "news:9bc67e3e10623b99|feed": "2026-12-08T03:05:25Z",
+  "news:9bc67e3e10623b99|ntfy": "2026-12-08T03:05:25Z",
+  "news:9bc67e3e10623b99|pub:radarkpop-skz-news": "2026-12-08T03:05:25Z",
+  "news:9bc67e3e10623b99|foro": "2026-12-08T03:05:25Z",
+  "news:f44fa7b519ef4c57|feed": "2026-12-08T03:05:25Z",
+  "news:f44fa7b519ef4c57|ntfy": "2026-12-08T03:05:25Z",
+  "news:f44fa7b519ef4c57|pub:radarkpop-ateez-news": "2026-12-08T03:05:25Z",
+  "news:f44fa7b519ef4c57|foro": "2026-12-08T03:05:25Z",
+  "news:4f995408f1b4630a|feed": "2026-12-08T03:05:25Z",
+  "news:6610891c8d30540d|feed": "2026-12-08T03:05:25Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4072,8 +4060,6 @@
   }
  },
  "news_seen": [
-  "c2929c5e60af67b9",
-  "c2ac9d79a3700193",
   "c2b01f63b3530ef7",
   "c2c464906b9464e5",
   "c2c5383920338125",
@@ -4629,6 +4615,7 @@
   "eccf09a95b9e5f7d",
   "ecd48dc055045b83",
   "eced83e1e9f79f6a",
+  "ed0281b5f739a969",
   "ed108b2379080406",
   "ed1147249bbe3a7b",
   "ed14d590283a4d80",
@@ -4719,6 +4706,7 @@
   "f3eb3c91608708ca",
   "f408ff5a62b30dea",
   "f428fd16baac4f6d",
+  "f44fa7b519ef4c57",
   "f450cd410a9c2689",
   "f460d4c1210d2e15",
   "f46d5fbeafb14247",
@@ -4875,20 +4863,6 @@
  ],
  "news_topics": [
   {
-   "g": "bts",
-   "w": [
-    "archiva",
-    "campin",
-    "concierto",
-    "contraloria",
-    "estado",
-    "grama",
-    "indagacion",
-    "tras"
-   ],
-   "t": "2026-12-05T17:05:11Z"
-  },
-  {
    "g": "enhypen",
    "w": [
     "gira",
@@ -4949,6 +4923,61 @@
     "son"
    ],
    "t": "2026-12-07T13:05:35Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "army",
+    "asi",
+    "concierto",
+    "fandom",
+    "lisa",
+    "reacciono",
+    "sorprende",
+    "video"
+   ],
+   "t": "2026-12-08T03:03:12Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "asistio",
+    "concierto",
+    "fotografia",
+    "jungkook",
+    "lisa",
+    "tailandia",
+    "viral",
+    "vuelve"
+   ],
+   "t": "2026-12-08T03:03:12Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "ano",
+    "cerrar",
+    "llega",
+    "run",
+    "sala",
+    "tour"
+   ],
+   "t": "2026-12-08T03:03:12Z"
+  },
+  {
+   "g": "ateez",
+   "w": [
+    "2020",
+    "fellowship",
+    "fotos",
+    "map",
+    "seoul",
+    "tour",
+    "treasure",
+    "video",
+    "world"
+   ],
+   "t": "2026-12-08T03:03:12Z"
   }
  ],
  "discord_threads": {
