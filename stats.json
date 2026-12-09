@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:55:23Z",
+  "updated_at": "2026-12-09T00:46:30Z",
   "source": "kworb.net (Spotify), YouTube Data API",
   "groups": {
     "bts": {
@@ -27,10 +27,10 @@
     "twice": {
       "listeners": 13923719,
       "listeners_peak": 27003979,
-      "streams": 13155260359,
+      "streams": 13158723634,
       "top_song": {
         "title": "What is Love?",
-        "streams": 725905124,
+        "streams": 726257003,
         "url": "https://open.spotify.com/track/3zhbXKFjUDw40pTYyCgt1Y"
       },
       "yt_subs": 19600000
@@ -38,10 +38,10 @@
     "blackpink": {
       "listeners": 17758187,
       "listeners_peak": 35310315,
-      "streams": 16887285544,
+      "streams": 16890931831,
       "top_song": {
         "title": "How You Like That",
-        "streams": 1310231624,
+        "streams": 1310432073,
         "url": "https://open.spotify.com/track/4SFknyjLcyTLJFPKD2m96o"
       },
       "yt_subs": 102000000
@@ -82,13 +82,13 @@
     "newjeans": {
       "listeners": 13711741,
       "listeners_peak": 26786050,
-      "streams": 8090367637,
+      "streams": 8093876020,
       "top_song": {
         "title": "OMG",
-        "streams": 1001406853,
+        "streams": 1001717190,
         "url": "https://open.spotify.com/track/65FftemJ1DbbZ45DUfHJXE"
       },
-      "yt_subs": 8740000
+      "yt_subs": 8750000
     },
     "cortis": {
       "listeners": 11566261,
@@ -99,18 +99,18 @@
         "streams": 301778706,
         "url": "https://open.spotify.com/track/34YVCoqIm08nbsxFSPL0Uh"
       },
-      "yt_subs": 8220000
+      "yt_subs": 8230000
     },
     "ateez": {
       "listeners": 8004674,
       "listeners_peak": 8006663,
-      "streams": 4423787524,
+      "streams": 4430425621,
       "top_song": {
         "title": "BOUNCY - K-HOT CHILLI PEPPERS",
-        "streams": 205039065,
+        "streams": 205259680,
         "url": "https://open.spotify.com/track/5VGdz8LeTx2M8LHe9iUSQU"
       },
-      "yt_subs": 6000000
+      "yt_subs": 6010000
     }
   }
 }

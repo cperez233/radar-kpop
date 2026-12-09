@@ -50,11 +50,11 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-02T11:09:25Z",
- "last_run": "2026-12-08T14:06:24Z",
+ "last_run": "2026-12-09T00:45:05Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-12-07T12:57:27Z",
-   "revid": 1390086123,
+   "fetched": "2026-12-09T00:45:05Z",
+   "revid": 1390289923,
    "rows": [
     {
      "cancelled": false,
@@ -312,8 +312,8 @@
    "title": "List of NewJeans live performances"
   },
   "Lngshot": {
-   "fetched": "2026-12-06T21:21:49Z",
-   "revid": 1389969435,
+   "fetched": "2026-12-09T00:45:05Z",
+   "revid": 1390325738,
    "rows": [],
    "title": "Lngshot"
   },

@@ -1,6 +1,84 @@
 {
- "updated_at": "2026-12-08T14:14:31Z",
+ "updated_at": "2026-12-09T00:54:12Z",
  "alerts": [
+  {
+   "type": "birthday",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "🎂 Hoy cumple Ni-ki (ENHYPEN)",
+   "body": "Cumple 21 años. ¡생일 축하해, Ni-ki!",
+   "title_en": "🎂 It's Ni-ki's birthday (ENHYPEN)",
+   "body_en": "Turning 21. Happy birthday, Ni-ki! 생일 축하해!",
+   "when": "2026-12-09T00:54:12Z",
+   "url": null
+  },
+  {
+   "type": "comeback",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "💿 Hoy sale «SEVENTEEN 2027 SEASON'S GREETINGS Components» de SEVENTEEN",
+   "body": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
+   "title_en": "💿 SEVENTEEN's «SEVENTEEN 2027 SEASON'S GREETINGS Components» is out today",
+   "body_en": "You can listen to it now! (Or in a few hours, depending on your time zone.)",
+   "when": "2026-12-09T00:54:12Z",
+   "url": "https://x.com/pledis_17/status/2128059094426927363",
+   "src_lang": "es",
+   "body_orig": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
+   "auto": true
+  },
+  {
+   "type": "comeback",
+   "group": "newjeans",
+   "group_name": "NewJeans",
+   "title": "Comeback: NewJeans",
+   "body": "[Oficial] ADOR: «¿El regreso de Minji de NewJeans como actriz? No hay ninguna obra con su participación confirmada» - 스타뉴스 (Google Noticias)",
+   "title_en": "Comeback: NewJeans",
+   "body_en": "[Official] ADOR: \"Is NewJeans' Minji making a comeback as an actress? No hay ninguna obra con su participación confirmada\" - Star News (Google News)",
+   "when": "2026-12-08T23:38:18Z",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ydDBQZjhQNE1UeUFIMXVBRkxNcHpsOUFCOC13SlZnNDZ6MW1ZbnR0NGlDN0RiNTJzZzdGVUgxeEIxV0lrNGw5bWdPNHpnLVh2MklMaHRHOFRGSVkwaXNFVFZ2WmJXb0lmN1BlZlJRMzNudzNFejZSbA?oc=5",
+   "src_lang": "ko",
+   "body_orig": "[Oficial] ADOR: \"¿El regreso de Minji de NewJeans como actriz? No hay ninguna obra con su participación confirmada\" - 스타뉴스 (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "La gira de 2026 de BTS bate el récord histórico de mayores ingresos brutos a finales de año en la historia de Billboard Boxscore (Soompi)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS’s 2026 Tour Breaks All-Time Record For Highest Year-End Gross In Billboard Boxscore History (Soompi)",
+   "when": "2026-12-08T20:55:00Z",
+   "url": "https://www.soompi.com/article/1895391wpp/btss-2026-tour-breaks-all-time-record-for-highest-year-end-gross-in-billboard-boxscore-history",
+   "src_lang": "en",
+   "body_orig": "BTS’s 2026 Tour Breaks All-Time Record For Highest Year-End Gross In Billboard Boxscore History (Soompi)",
+   "auto": true
+  },
+  {
+   "type": "comeback",
+   "group": "newjeans",
+   "group_name": "NewJeans",
+   "title": "Comeback: NewJeans",
+   "body": "NewJeans regresa como dúo en 2027 con nuevo álbum - Billboard (Google Noticias)",
+   "title_en": "Comeback: NewJeans",
+   "body_en": "NewJeans returns as a duo in 2027 with a new album - Billboard (Google News)",
+   "when": "2026-12-08T16:03:38Z",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMDNwUHRaelFTYW0xTV9JY1JQUGtPbHlBN0d5S21ZRXpZcEFNbWE0bGlMaFZUTmtROGgzV1ZVU08wRlFSYTc1RHhOV0s1Zl9PaThzcVBob2tpelBYbDNQQTJjVGRqN2U4M01vckY4cVRpYjVXd3pwMkxBWkVRanNBQ0lFVmF3Qk93TktnTTBNeGxuWnB5NURrTWFHLVVqMVRGRzRz?oc=5",
+   "src_lang": "es",
+   "body_orig": "NewJeans regresa como dúo en 2027 con nuevo álbum - Billboard (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "Birthday video behind🎉 #SUNGHOON #JAY #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "Birthday video behind🎉 #SUNGHOON #JAY #ENHYPEN (YouTube)",
+   "when": "2026-12-08T14:25:18Z",
+   "url": "https://www.youtube.com/watch?v=jNCkm5UA1e8"
+  },
   {
    "type": "video",
    "group": "enhypen",
@@ -494,6 +572,20 @@
    "auto": true
   },
   {
+   "type": "tour",
+   "group": "blackpink",
+   "group_name": "BLACKPINK",
+   "title": "Gira: BLACKPINK",
+   "body": "Lisa de BLACKPINK asiste al concierto de BTS en Bangkok... Un encuentro especial con Jungkook y J-Hope - Star News (Google Noticias)",
+   "title_en": "Tour: BLACKPINK",
+   "body_en": "Lisa of BLACKPINK attends BTS concert in Bangkok... a special meeting with Jungkook and J-Hope - Star News (Google News)",
+   "when": "2026-12-06T22:23:20Z",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wc2ZINVdjNXVpNExKdk54eUc0TU9DcUdPWXFNRGlkSVJyWXh2ZXZqbUdlTS1LNFFNQzZ1OUNhSjlUZFVzVmFPSjZMdzFhZlRIRDBSUGx1MklvZEQ1c3dsekdoeUJPSXpKNmdscW41T0RNTElBNF9J?oc=5",
+   "src_lang": "ko",
+   "body_orig": "Lisa de BLACKPINK asiste al concierto de BTS en Bangkok... encuentro especial con Jung-kook y J-Hope - 스타뉴스 (Google Noticias)",
+   "auto": true
+  },
+  {
    "type": "next_stop",
    "group": "bts",
    "group_name": "BTS",
@@ -625,83 +717,6 @@
    "body_en": "🪄✨✨ #RyosukeYamada #山田涼介 #RyosukeYamada_and_JEONGHAN #SEVENTEEN #JEONGHAN (YouTube)",
    "when": "2026-12-06T10:00:20Z",
    "url": "https://www.youtube.com/watch?v=p2yKzNQbAdY"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "👔 #SUNGHOON #SUNOO #ENHYPEN ​⁠@Prada (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "👔 #SUNGHOON #SUNOO #ENHYPEN ​⁠@Prada (YouTube)",
-   "when": "2026-12-06T05:06:44Z",
-   "url": "https://www.youtube.com/watch?v=wVpCETXiy84"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "huss huss huss #JAY #JAKE #ENHYPEN @Prada (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "huss huss huss #JAY #JAKE #ENHYPEN @Prada (YouTube)",
-   "when": "2026-12-06T05:03:19Z",
-   "url": "https://www.youtube.com/watch?v=aLZUAp6ujj8"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "Meanwhile, in my head..🗯️ #TWICE #트와이스 #MOMO #모모 #YesIamMOMO (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "Meanwhile, in my head..🗯️ #TWICE #트와이스 #MOMO #모모 #YesIamMOMO (YouTube)",
-   "when": "2026-12-06T05:00:10Z",
-   "url": "https://www.youtube.com/watch?v=FDXn6HwhkE4"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "so smooth #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "so smooth #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-06T04:00:37Z",
-   "url": "https://www.youtube.com/watch?v=xnFSXeMI_68"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "𝒋𝒖𝒔𝒕 𝒃𝒆𝒂𝒕 𝒊𝒕 𝒃𝒆𝒂𝒕 𝒊𝒕🎩 #LNGSHOT #AAA2026 (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "𝒋𝒖𝒔𝒕 𝒃𝒆𝒂𝒕 𝒊𝒕 𝒃𝒆𝒂𝒕 𝒊𝒕🎩 #LNGSHOT #AAA2026 (YouTube)",
-   "when": "2026-12-06T03:00:36Z",
-   "url": "https://www.youtube.com/watch?v=MTWeMTi32h8"
-  },
-  {
-   "type": "next_stop",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Stray Kids sigue a Seúl",
-   "body": "Cerró en Hong Kong. Siguiente parada: Seúl, Corea del Sur (7 dic, 8 dic, 9 dic), a unos 2.080 km.",
-   "title_en": "Stray Kids moves on to Seoul",
-   "body_en": "Wrapped up in Hong Kong. Next stop: Seoul, South Korea (Dec 7, Dec 8, Dec 9), about 2,080 km away.",
-   "when": "2026-12-05T17:05:11Z",
-   "url": null
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "우린 마이클 잭슨처럼 #Moonwalkin🕴 #LNGSHOT #AAA2026 (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "우린 마이클 잭슨처럼 #Moonwalkin🕴 #LNGSHOT #AAA2026 (YouTube)",
-   "when": "2026-12-05T15:00:14Z",
-   "url": "https://www.youtube.com/watch?v=qtc0SZyrk0Q"
   }
  ]
 }

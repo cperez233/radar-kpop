@@ -1,23 +1,5 @@
 {
  "sent": {
-  "bday:skz:leeknow:2026|ntfy": "2026-10-24T15:01:15Z",
-  "bday:skz:leeknow:2026|pub:radarkpop-skz-members": "2026-10-24T15:01:15Z",
-  "bday:skz:leeknow:2026|foro": "2026-10-24T15:01:15Z",
-  "news:abefc6be303eac9d|ntfy": "2026-10-24T16:31:35Z",
-  "news:abefc6be303eac9d|pub:radarkpop-bts-news": "2026-10-24T16:31:35Z",
-  "news:abefc6be303eac9d|foro": "2026-10-24T16:31:35Z",
-  "news:3307060a4adc9378|ntfy": "2026-10-24T16:46:07Z",
-  "news:3307060a4adc9378|pub:radarkpop-seventeen-news": "2026-10-24T16:46:07Z",
-  "news:3307060a4adc9378|foro": "2026-10-24T16:46:07Z",
-  "live:bts-20261024-laplata|ntfy": "2026-10-24T22:16:40Z",
-  "live:bts-20261024-laplata|pub:radarkpop-bts-shows": "2026-10-24T22:16:40Z",
-  "live:bts-20261024-laplata|foro": "2026-10-24T22:16:40Z",
-  "news:11b96b01ecfe7382|ntfy": "2026-10-25T00:46:01Z",
-  "news:11b96b01ecfe7382|pub:radarkpop-bts-news": "2026-10-25T00:46:01Z",
-  "news:11b96b01ecfe7382|foro": "2026-10-25T00:46:01Z",
-  "news:6d4dfe3fb74c5823|ntfy": "2026-10-25T00:46:01Z",
-  "news:6d4dfe3fb74c5823|pub:radarkpop-bts-news": "2026-10-25T00:46:01Z",
-  "news:6d4dfe3fb74c5823|foro": "2026-10-25T00:46:01Z",
   "next:bts:bts-20261024-laplata|ntfy": "2026-10-25T03:01:11Z",
   "next:bts:bts-20261024-laplata|pub:radarkpop-bts-shows": "2026-10-25T03:01:11Z",
   "next:bts:bts-20261024-laplata|foro": "2026-10-25T03:01:11Z",
@@ -2888,7 +2870,32 @@
   "news:eafe6f77fd9427b5|feed": "2026-12-08T14:17:01Z",
   "news:c0a595b73ca9e0be|feed": "2026-12-08T14:17:01Z",
   "news:3f7d917765f2986a|feed": "2026-12-08T14:17:01Z",
-  "news:fac794f3d222b864|feed": "2026-12-08T14:17:01Z"
+  "news:fac794f3d222b864|feed": "2026-12-08T14:17:01Z",
+  "bday:enhypen:niki:2026|feed": "2026-12-09T00:56:44Z",
+  "bday:enhypen:niki:2026|ntfy": "2026-12-09T00:56:44Z",
+  "bday:enhypen:niki:2026|pub:radarkpop-enhypen-members": "2026-12-09T00:56:44Z",
+  "bday:enhypen:niki:2026|foro": "2026-12-09T00:56:44Z",
+  "rel:seventeen:2026-12-09|feed": "2026-12-09T00:56:44Z",
+  "rel:seventeen:2026-12-09|ntfy": "2026-12-09T00:56:44Z",
+  "rel:seventeen:2026-12-09|pub:radarkpop-seventeen-music": "2026-12-09T00:56:44Z",
+  "rel:seventeen:2026-12-09|foro": "2026-12-09T00:56:44Z",
+  "news:8867df5d25ae2d9a|feed": "2026-12-09T00:56:44Z",
+  "news:8867df5d25ae2d9a|ntfy": "2026-12-09T00:56:44Z",
+  "news:8867df5d25ae2d9a|pub:radarkpop-bts-news": "2026-12-09T00:56:44Z",
+  "news:8867df5d25ae2d9a|foro": "2026-12-09T00:56:44Z",
+  "news:9eda17b92165c8e5|feed": "2026-12-09T00:56:44Z",
+  "news:9eda17b92165c8e5|ntfy": "2026-12-09T00:56:44Z",
+  "news:9eda17b92165c8e5|pub:radarkpop-blackpink-news": "2026-12-09T00:56:44Z",
+  "news:9eda17b92165c8e5|foro": "2026-12-09T00:56:44Z",
+  "news:14478cbc7f48df27|feed": "2026-12-09T00:56:44Z",
+  "news:14478cbc7f48df27|ntfy": "2026-12-09T00:56:44Z",
+  "news:14478cbc7f48df27|pub:radarkpop-newjeans-news": "2026-12-09T00:56:44Z",
+  "news:14478cbc7f48df27|foro": "2026-12-09T00:56:44Z",
+  "news:d77e409413471200|feed": "2026-12-09T00:56:44Z",
+  "news:d77e409413471200|ntfy": "2026-12-09T00:56:44Z",
+  "news:d77e409413471200|pub:radarkpop-newjeans-news": "2026-12-09T00:56:44Z",
+  "news:d77e409413471200|foro": "2026-12-09T00:56:44Z",
+  "news:30b71b41a9a99c60|feed": "2026-12-09T00:56:44Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4083,7 +4090,6 @@
   }
  },
  "news_seen": [
-  "c33096c0dc984fee",
   "c353c991b4669588",
   "c360291497770ee0",
   "c367d4415a1ae8ed",
@@ -4373,6 +4379,7 @@
   "d74be4079c7ff4f2",
   "d76d23f8284926b1",
   "d7791de09ce370fe",
+  "d77e409413471200",
   "d78b6dc9a7689e0f",
   "d7b5b9ed9645a52c",
   "d7d675a5f3e67d14",
@@ -4888,20 +4895,6 @@
   {
    "g": "bts",
    "w": [
-    "asiste",
-    "blackpink",
-    "concierto",
-    "lisa",
-    "pop",
-    "rivalidades",
-    "sin",
-    "tailandia"
-   ],
-   "t": "2026-12-06T21:29:59Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "alojamiento",
     "aumentan",
     "busquedas",
@@ -5073,6 +5066,69 @@
     "ultima"
    ],
    "t": "2026-12-08T14:14:31Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2026",
+    "all",
+    "billboard",
+    "boxscore",
+    "breaks",
+    "btss",
+    "end",
+    "gross",
+    "highest",
+    "history",
+    "record",
+    "time",
+    "tour",
+    "year"
+   ],
+   "t": "2026-12-09T00:54:12Z"
+  },
+  {
+   "g": "blackpink",
+   "w": [
+    "asiste",
+    "bangkok",
+    "bts",
+    "concierto",
+    "encuentro",
+    "especial",
+    "hope",
+    "jung",
+    "kook",
+    "lisa"
+   ],
+   "t": "2026-12-09T00:54:12Z"
+  },
+  {
+   "g": "newjeans",
+   "w": [
+    "2027",
+    "album",
+    "duo",
+    "nuevo",
+    "regresa"
+   ],
+   "t": "2026-12-09T00:54:12Z"
+  },
+  {
+   "g": "newjeans",
+   "w": [
+    "actriz",
+    "ador",
+    "confirmada",
+    "hay",
+    "minji",
+    "ninguna",
+    "obra",
+    "oficial",
+    "participacion",
+    "regreso"
+   ],
+   "t": "2026-12-09T00:54:12Z"
   }
  ],
  "discord_threads": {

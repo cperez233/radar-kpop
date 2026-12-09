@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T14:06:45Z",
+ "updated_at": "2026-12-09T00:45:48Z",
  "sample": false,
  "items": [
   {
@@ -73,6 +73,15 @@
    "published": "2026-12-08T10:59:58Z",
    "url": "https://www.youtube.com/watch?v=qruneIOqXXg",
    "image": "https://i.ytimg.com/vi/qruneIOqXXg/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "title": "Birthday video behind🎉 #SUNGHOON #JAY #ENHYPEN",
+   "date": "2026-12-08",
+   "published": "2026-12-08T14:25:18Z",
+   "url": "https://www.youtube.com/watch?v=jNCkm5UA1e8",
+   "image": "https://i.ytimg.com/vi/jNCkm5UA1e8/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -166,15 +175,6 @@
   },
   {
    "type": "video",
-   "group": "enhypen",
-   "title": "🩵 #SUNGHOON #ENHYPEN",
-   "date": "2026-12-07",
-   "published": "2026-12-07T10:02:48Z",
-   "url": "https://www.youtube.com/watch?v=U_ORYS3iQEo",
-   "image": "https://i.ytimg.com/vi/U_ORYS3iQEo/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "cortis",
    "title": "MM A를 가져가",
    "date": "2026-12-07",
@@ -199,30 +199,6 @@
    "published": "2026-12-05T11:00:37Z",
    "url": "https://www.youtube.com/watch?v=D5g0EWyv4LY",
    "image": "https://i.ytimg.com/vi/D5g0EWyv4LY/hqdefault.jpg"
-  },
-  {
-   "type": "music",
-   "group": "ateez",
-   "title": "Doomsday (From \"MARVEL Rivals: Galactic Tunes Vol. 3\")",
-   "kind": "Album",
-   "date": "2026-12-04",
-   "url": "https://music.apple.com/us/album/doomsday-from-marvel-rivals-galactic-tunes-vol-3-single/6838912766",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/a1/2d/13a12d21-37e8-fdac-a1e6-9dc77cf061d4/26UM1IM46446.rgb.jpg/300x300bb.jpg",
-   "ytm_v": 6,
-   "spotify": "https://open.spotify.com/album/4Jwhfk6wfFj48ceVxSlj0M",
-   "tracks": [
-    {
-     "n": "Doomsday",
-     "ms": 195000,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/3b/fc/a93bfc77-6857-596d-ac5e-857dea042e8d/mzaf_8020792636490319923.plus.aac.p.m4a"
-    },
-    {
-     "n": "Doomsday (Instrumental)",
-     "ms": 195000,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/64/5e/d9645eaa-a9a6-96cc-96e6-34ba3fa8e250/mzaf_3699861929949260841.plus.aac.p.m4a"
-    }
-   ],
-   "ytm_try": "2026-12-08T14"
   },
   {
    "type": "video",
@@ -289,7 +265,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-08T14"
+   "ytm_try": "2026-12-09T00"
   },
   {
    "type": "music",
@@ -307,8 +283,8 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/da/cc/badacc4d-875c-edcd-5004-39e477c9baa9/mzaf_6290537565215650350.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-08T14",
-   "sp_try": "2026-12-08"
+   "ytm_try": "2026-12-09T00",
+   "sp_try": "2026-12-09"
   },
   {
    "type": "music",
@@ -327,7 +303,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ee/a1/0feea18a-66e3-5364-919e-f56685c0d2d2/mzaf_2926928018918726965.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-08T14"
+   "ytm_try": "2026-12-09T00"
   },
   {
    "type": "music",
@@ -356,7 +332,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-08T14"
+   "ytm_try": "2026-12-09T00"
   },
   {
    "type": "music",
@@ -374,8 +350,20 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c9/79/6ac97982-749a-b44d-dbd4-25a4bad8d1a1/mzaf_130015778819592854.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-08T14",
-   "sp_try": "2026-12-08"
+   "ytm_try": "2026-12-09T00",
+   "sp_try": "2026-12-09"
+  },
+  {
+   "type": "music",
+   "group": "ateez",
+   "title": "GOLDEN HOUR : Part.6",
+   "kind": "Album",
+   "date": "2026-11-13",
+   "url": "https://music.apple.com/us/album/golden-hour-part-6-ep/6819932396",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/4c/8e/1d4c8e84-ac53-90ed-1dbe-615fdef5b8f1/196874852668.jpg/300x300bb.jpg",
+   "ytm_v": 6,
+   "ytm_try": "2026-12-09T00",
+   "sp_try": "2026-12-09"
   },
   {
    "type": "music",
@@ -414,7 +402,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-08T14"
+   "ytm_try": "2026-12-09T00"
   },
   {
    "type": "video",
@@ -579,8 +567,8 @@
    "url": "https://music.apple.com/us/album/twice-best-album-best-2015-2025-japanese-ver/6803033398",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/25/63/d4256363-1db3-8798-504b-17a90e7d463b/1200214831288.jpg/300x300bb.jpg",
    "ytm_v": 6,
-   "ytm_try": "2026-12-08T14",
-   "sp_try": "2026-12-08"
+   "ytm_try": "2026-12-09T00",
+   "sp_try": "2026-12-09"
   },
   {
    "type": "music",
@@ -1033,7 +1021,7 @@
     }
    ],
    "ytm_try": "2026-10-17T19",
-   "sp_try": "2026-12-08"
+   "sp_try": "2026-12-09"
   },
   {
    "type": "music",
@@ -1282,7 +1270,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/6e/b6/ca6eb65d-1886-b446-6d6c-e5af212f44f6/mzaf_6521200481313476122.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-08T14"
+   "ytm_try": "2026-12-09T00"
   },
   {
    "type": "music",
