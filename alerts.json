@@ -1,6 +1,105 @@
 {
- "updated_at": "2026-12-09T00:54:12Z",
+ "updated_at": "2026-12-09T12:12:51Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "HAPPY #NI_KI DAY 🥳🎈 #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "HAPPY #NI_KI DAY 🥳🎈 #ENHYPEN (YouTube)",
+   "when": "2026-12-09T11:53:41Z",
+   "url": "https://www.youtube.com/watch?v=VniDmFvbWSI"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "like a destiny ✶⋆. #StrayKids #스트레이키즈 #방찬 #BangChan #아이엔 #I_N #YouMakeStrayKidsStay (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "like a destiny ✶⋆. #StrayKids #스트레이키즈 #방찬 #BangChan #아이엔 #I_N #YouMakeStrayKidsStay (YouTube)",
+   "when": "2026-12-09T10:59:44Z",
+   "url": "https://www.youtube.com/watch?v=DC5CtlMhktw"
+  },
+  {
+   "type": "arrival",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Llegada reportada: BTS",
+   "body": "Protest Truck For BTS Member Arrives At HYBE — Fans Share Anger (Koreaboo). Lo reporta la prensa, no es confirmación oficial.",
+   "title_en": "Reported arrival: BTS",
+   "body_en": "Protest Truck For BTS Member Arrives At HYBE — Fans Share Anger (Koreaboo). Reported by the press, not an official confirmation.",
+   "when": "2026-12-09T10:50:47Z",
+   "url": "https://www.koreaboo.com/news/protest-truck-bts-member-arrives-hybe-huge-demands/"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "I can take you anywhere you #WannaGo 🕛 #LNGSHOT #SWISH (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "I can take you anywhere you #WannaGo 🕛 #LNGSHOT #SWISH (YouTube)",
+   "when": "2026-12-09T09:00:38Z",
+   "url": "https://www.youtube.com/watch?v=DovanMwR7wo"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "random aura check #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "random aura check #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-09T09:00:22Z",
+   "url": "https://www.youtube.com/watch?v=AyFxI7SG2O0"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS establece un récord de ingresos por giras de mayor en la historia. - Vietnam.vn (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS establece un récord de ingresos por giras de mayor en la historia. - Vietnam.vn (Google Noticias)",
+   "when": "2026-12-09T08:10:39Z",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX0c5SUxFNDRUWUo4U2xHMlRnSUhaMy13WVUtZVpoSVc4MTVuUS00SktrZWVsYnZETzVROVJTWEZVbWxWaXFRZXlYSE1VN0I2UGx6ek5Yc1NTNFFIemNSeEdtN3c5Vmxuc1MzeEhNZ2dZMHY3WWJ2clJxREtEVzRlU1V3?oc=5"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "Go #Bananas w/#KiiiKiii #KYA @KiiiKiii_starship 🍌 #LNGSHOT #SWISH (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "Go #Bananas w/#KiiiKiii #KYA @KiiiKiii_starship 🍌 #LNGSHOT #SWISH (YouTube)",
+   "when": "2026-12-09T07:00:03Z",
+   "url": "https://www.youtube.com/watch?v=pzbQIkrwLic"
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Nuevo video: TWICE",
+   "body": "🪞🖤💥 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO (YouTube)",
+   "title_en": "New video: TWICE",
+   "body_en": "🪞🖤💥 #TWICE #트와이스 #MOMO #모모 #YesIamMOMO (YouTube)",
+   "when": "2026-12-09T05:00:02Z",
+   "url": "https://www.youtube.com/watch?v=g-6ePMMn3zA"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "Go #Bananas w/#TUIDE #YIHANI @TUIDE_official 🍌 #LNGSHOT #SWISH (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "Go #Bananas w/#TUIDE #YIHANI @TUIDE_official 🍌 #LNGSHOT #SWISH (YouTube)",
+   "when": "2026-12-09T03:00:02Z",
+   "url": "https://www.youtube.com/watch?v=SvJ71zo5wOc"
+  },
   {
    "type": "birthday",
    "group": "enhypen",
@@ -609,114 +708,6 @@
    "src_lang": "es",
    "body_orig": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
    "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "Video: Lisa sorprende en concierto de BTS; así reaccionó el fandom ARMY - Ovaciones (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "Video: Lisa surprises at BTS concert; This is how the ARMY fandom reacted - Ovations (Google News)",
-   "when": "2026-12-06T21:05:00Z",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFNpckJBVFFLNkRCMFNFYmgyMXZleEVuQTJWZXFrZDBWSkNvM1VfQmlWUUlQLVgxRTVpc3U0Sl9lRnB3M1FmdWpPRGY4TWthbjJBSEZvZ29nbkc3WWZCQnJjeUNxZ2xIdjE3aFBoNW1ySjdwVWtRM2duN3BwSDI4eVh0UUIzbjBlamM3c3NBY2tFQi1USmJ6aVR3U0lTVndpaExQNlEyYWlScEo0TTFUdkN6N2piTm1m?oc=5",
-   "src_lang": "es",
-   "body_orig": "Video: Lisa sorprende en concierto de BTS; así reaccionó el fandom ARMY - Ovaciones (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "Sin rivalidades en el K-pop: Lisa de BLACKPINK asiste al concierto de BTS en Tailandia - Excélsior (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "No rivalries in K-pop: BLACKPINK's Lisa attends the BTS concert in Thailand - Excélsior (Google News)",
-   "when": "2026-12-06T19:34:01Z",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT0pPUnRpOVVWbGVtMzc0cUlxcEV2NDRfRlBpX1VabXZXUzN5MDZZTEs0czZFa250NDd4bzZUT05KdmlHZmFSLWF5SW1MRmM0dDByMlB6d1RlZS1PazQ5SmpoRUU4VDI3UHo2azl2aEVjRkx1bFJNS0JxQ2psOUFiZTdjYjhhNkNSNDJMMERrb2lVcVdSLUlZYVE0UWV4NWM1RERWb0dkS2EzOW9NRHfSAbMBQVVfeXFMTVBzc1RKdHAzZUpDWlppclkwU3pkNEVDeEpIcTNTTTJHMXVGcVBnUWxYMkxpMHUwYUtaczcwWlBEX3p4UF9IS3liSmJKMmJRbFJ6cWNCdldJa3FUaWdiTW1yeTlPRjhGTVJMRTZUN1h5NXpWWVpTN0lVQy1lQ3lsLXVNVEh1T3BwcWdRYml1TmM3LUhBU1YtY1Jzd2FuYlpycWxsdlg3d1BCSFY3MktSMHhURlU?oc=5",
-   "src_lang": "es",
-   "body_orig": "Sin rivalidades en el K-pop: Lisa de BLACKPINK asiste al concierto de BTS en Tailandia - Excélsior (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "latam",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Latinoamérica: BTS",
-   "body": "Lisa asistió al concierto de BTS en Tailandia y una fotografía con Jungkook se vuelve viral - Publimetro México (Google Noticias)",
-   "title_en": "Latin America: BTS",
-   "body_en": "Lisa attended the BTS concert in Thailand and a photograph with Jungkook goes viral - Publimetro México (Google News)",
-   "when": "2026-12-06T19:10:50Z",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOUd2ZTJBXzVfdmt0eXdYRjU0bjZWVU0wdEh3UGxpMDRKR205cFhDVkl6UE5TYlRjaTNyLWJwbHBxeXQxNkxhSWNuTy0xcC1CVVJfbGQ5TTVZOEQxcnBmXzN2RzIxNko3a1IxREszRGVZQTJ5X0VXMUZxMWVVeHl1V2FfOHJWMHFTU0VlQWh0TFN2bUF0SHJzUWFnTHc4eTh3b1E1T3FVcWdQcGd1ZTlOOUtsYmVES3MyWDFMMnZ2U0xVUER5VWltOW1ablFhZHM?oc=5",
-   "src_lang": "es",
-   "body_orig": "Lisa asistió al concierto de BTS en Tailandia y una fotografía con Jungkook se vuelve viral - Publimetro México (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "아니 우리 이렇게 하기로 했잖아✌️💦 #LNGSHOT #Bananas #AAA2026 (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "아니 우리 이렇게 하기로 했잖아✌️💦 #LNGSHOT #Bananas #AAA2026 (YouTube)",
-   "when": "2026-12-06T15:30:20Z",
-   "url": "https://www.youtube.com/watch?v=bO_fhVb0Y10"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "준비됐어? ride on the highway with us🏆💨 #LNGSHOT #MOYA #AAA2026 (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "준비됐어? ride on the highway with us🏆💨 #LNGSHOT #MOYA #AAA2026 (YouTube)",
-   "when": "2026-12-06T14:50:36Z",
-   "url": "https://www.youtube.com/watch?v=hCcsUeFSGZs"
-  },
-  {
-   "type": "live",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "BTS sube al escenario en Bangkok",
-   "body": "Rajamangala National Stadium, Bangkok. Hora aproximada, el show puede arrancar un poco antes o después.",
-   "title_en": "BTS goes on stage in Bangkok",
-   "body_en": "Rajamangala National Stadium, Bangkok. Approximate time, the show may start a little earlier or later.",
-   "when": "2026-12-06T13:23:17Z",
-   "url": null
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "#BLOODSAGA_IN_TOKYO 💖✨ #EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "#BLOODSAGA_IN_TOKYO 💖✨ #EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
-   "when": "2026-12-06T12:34:45Z",
-   "url": "https://www.youtube.com/watch?v=c8SyEyuCMGo"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "😠🐰 #TWICE #트와이스 #NAYEON #나연 (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "😠🐰 #TWICE #트와이스 #NAYEON #나연 (YouTube)",
-   "when": "2026-12-06T12:00:31Z",
-   "url": "https://www.youtube.com/watch?v=O85rGergVLM"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "🪄✨✨ #RyosukeYamada #山田涼介 #RyosukeYamada_and_JEONGHAN #SEVENTEEN #JEONGHAN (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "🪄✨✨ #RyosukeYamada #山田涼介 #RyosukeYamada_and_JEONGHAN #SEVENTEEN #JEONGHAN (YouTube)",
-   "when": "2026-12-06T10:00:20Z",
-   "url": "https://www.youtube.com/watch?v=p2yKzNQbAdY"
   }
  ]
 }

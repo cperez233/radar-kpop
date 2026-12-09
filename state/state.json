@@ -1,17 +1,5 @@
 {
  "sent": {
-  "next:bts:bts-20261024-laplata|ntfy": "2026-10-25T03:01:11Z",
-  "next:bts:bts-20261024-laplata|pub:radarkpop-bts-shows": "2026-10-25T03:01:11Z",
-  "next:bts:bts-20261024-laplata|foro": "2026-10-25T03:01:11Z",
-  "official:ateez:comeback:2026-10-25|ntfy": "2026-10-25T03:01:11Z",
-  "official:ateez:comeback:2026-10-25|pub:radarkpop-ateez-music": "2026-10-25T03:01:11Z",
-  "official:ateez:comeback:2026-10-25|foro": "2026-10-25T03:01:11Z",
-  "official:lngshot:comeback:2026-10-25|ntfy": "2026-10-25T06:16:28Z",
-  "official:lngshot:comeback:2026-10-25|pub:radarkpop-lngshot-music": "2026-10-25T06:16:28Z",
-  "official:lngshot:comeback:2026-10-25|foro": "2026-10-25T06:16:28Z",
-  "news:c42a326748bc0ee7|ntfy": "2026-10-25T06:31:29Z",
-  "news:c42a326748bc0ee7|pub:radarkpop-bts-news": "2026-10-25T06:31:29Z",
-  "news:c42a326748bc0ee7|foro": "2026-10-25T06:31:29Z",
   "mil:seventeen:seungkwan:2026-10-26|ntfy": "2026-10-25T15:01:11Z",
   "mil:seventeen:seungkwan:2026-10-26|pub:radarkpop-seventeen-members": "2026-10-25T15:01:11Z",
   "mil:seventeen:seungkwan:2026-10-26|foro": "2026-10-25T15:01:11Z",
@@ -2895,7 +2883,23 @@
   "news:d77e409413471200|ntfy": "2026-12-09T00:56:44Z",
   "news:d77e409413471200|pub:radarkpop-newjeans-news": "2026-12-09T00:56:44Z",
   "news:d77e409413471200|foro": "2026-12-09T00:56:44Z",
-  "news:30b71b41a9a99c60|feed": "2026-12-09T00:56:44Z"
+  "news:30b71b41a9a99c60|feed": "2026-12-09T00:56:44Z",
+  "news:a1d2d8ad314c4f0b|feed": "2026-12-09T12:15:02Z",
+  "news:a1d2d8ad314c4f0b|ntfy": "2026-12-09T12:15:02Z",
+  "news:a1d2d8ad314c4f0b|pub:radarkpop-bts-news": "2026-12-09T12:15:02Z",
+  "news:a1d2d8ad314c4f0b|foro": "2026-12-09T12:15:02Z",
+  "news:794f6305eeddb906|feed": "2026-12-09T12:15:02Z",
+  "news:794f6305eeddb906|ntfy": "2026-12-09T12:15:02Z",
+  "news:794f6305eeddb906|pub:radarkpop-bts-news": "2026-12-09T12:15:02Z",
+  "news:794f6305eeddb906|foro": "2026-12-09T12:15:02Z",
+  "news:9eda17b92165c8e5|pub:radarkpop-bts-news": "2026-12-09T12:15:02Z",
+  "news:72204a5ebe604e34|feed": "2026-12-09T12:15:02Z",
+  "news:b4088da91e2ed8bb|feed": "2026-12-09T12:15:02Z",
+  "news:b54b10ccef8e49d5|feed": "2026-12-09T12:15:02Z",
+  "news:6056e1dc139e7b1c|feed": "2026-12-09T12:15:02Z",
+  "news:5e068f4c89d3e8a9|feed": "2026-12-09T12:15:02Z",
+  "news:26c43ae704a807ce|feed": "2026-12-09T12:15:02Z",
+  "news:5d20c60de42db674|feed": "2026-12-09T12:15:02Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4895,20 +4899,6 @@
   {
    "g": "bts",
    "w": [
-    "alojamiento",
-    "aumentan",
-    "busquedas",
-    "concierto",
-    "internacionales",
-    "reservas",
-    "singapur",
-    "vuelos"
-   ],
-   "t": "2026-12-07T02:55:57Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "amigos",
     "aun",
     "blackpink",
@@ -5129,6 +5119,48 @@
     "regreso"
    ],
    "t": "2026-12-09T00:54:12Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "anger",
+    "arrives",
+    "fans",
+    "hybe",
+    "member",
+    "protest",
+    "share",
+    "truck"
+   ],
+   "t": "2026-12-09T12:12:51Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "establece",
+    "giras",
+    "historia",
+    "ingresos",
+    "mayor",
+    "record"
+   ],
+   "t": "2026-12-09T12:12:51Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "asiste",
+    "bangkok",
+    "blackpink",
+    "concierto",
+    "encuentro",
+    "especial",
+    "hope",
+    "jung",
+    "kook",
+    "lisa"
+   ],
+   "t": "2026-12-09T12:12:51Z"
   }
  ],
  "discord_threads": {

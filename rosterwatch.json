@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T00:53:53Z",
- "news_at": "2026-12-09T00:53:53Z",
+ "updated_at": "2026-12-09T12:12:29Z",
+ "news_at": "2026-12-09T12:12:29Z",
  "items": [
   {
    "group": "newjeans",
@@ -928,6 +928,15 @@
    "title": "SEVENTEEN's Hoshi to be medically discharged three months early after complete ACL tear - 머니투데이",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MbVEweU4yeWVfTjBUVWpOdml5NzFIRFdnMFc4dUpCeFhwbWh2QmlGOUs1eVlLQVU3WTdBSlVjaGZ0N0lPbkNBY0Z3bWhxaGNINWFxZUpTVS1PRlB0RDlnWjlRbTd4ekQ2ZlRac1RhUGVpeVhGTkY0?oc=5",
    "when": "2026-12-01T01:25:34Z"
+  },
+  {
+   "group": "seventeen",
+   "member": "hoshi",
+   "kind": "discharge",
+   "official": false,
+   "title": "세븐틴 호시, 십자인대 파열로 11월 30일 의병전역 [전문] - bnt뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KbHZRNy1MRlVLeGlTNTZkUjBmTm43eWc4RFhnd1ZvaHAxeVRNREhyU1F4YWtkVFpVcERLWU13NktybjA1TTljVUt6TjRMdk9vV0psY1lJQTJpaTl4eWVXQkQ0eFI?oc=5",
+   "when": "2026-12-01T01:25:22Z"
   },
   {
    "group": "seventeen",
