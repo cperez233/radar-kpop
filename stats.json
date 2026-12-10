@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:11:09Z",
+  "updated_at": "2026-12-10T18:22:16Z",
   "source": "kworb.net (Spotify), YouTube Data API",
   "groups": {
     "bts": {
@@ -27,10 +27,10 @@
     "twice": {
       "listeners": 13955654,
       "listeners_peak": 27003979,
-      "streams": 13162330696,
+      "streams": 13165725280,
       "top_song": {
         "title": "What is Love?",
-        "streams": 726607900,
+        "streams": 726945247,
         "url": "https://open.spotify.com/track/3zhbXKFjUDw40pTYyCgt1Y"
       },
       "yt_subs": 19600000
@@ -38,19 +38,19 @@
     "blackpink": {
       "listeners": 17877620,
       "listeners_peak": 35310315,
-      "streams": 16894751493,
+      "streams": 16898736677,
       "top_song": {
         "title": "How You Like That",
-        "streams": 1310633313,
+        "streams": 1310837645,
         "url": "https://open.spotify.com/track/4SFknyjLcyTLJFPKD2m96o"
       },
       "yt_subs": 102000000
     },
     "lngshot": {
-      "streams": 445514921,
+      "streams": 452876339,
       "top_song": {
         "title": "Moonwalkin'",
-        "streams": 128335895,
+        "streams": 129559944,
         "url": "https://open.spotify.com/track/46V2ciN6F5bxjQWityNhkY"
       },
       "listeners": 5218935,
@@ -82,10 +82,10 @@
     "newjeans": {
       "listeners": 13787518,
       "listeners_peak": 26786050,
-      "streams": 8097431691,
+      "streams": 8101319396,
       "top_song": {
         "title": "OMG",
-        "streams": 1002032241,
+        "streams": 1002377066,
         "url": "https://open.spotify.com/track/65FftemJ1DbbZ45DUfHJXE"
       },
       "yt_subs": 8750000
@@ -99,18 +99,18 @@
         "streams": 303988214,
         "url": "https://open.spotify.com/track/34YVCoqIm08nbsxFSPL0Uh"
       },
-      "yt_subs": 8250000
+      "yt_subs": 8260000
     },
     "ateez": {
       "listeners": 8004674,
       "listeners_peak": 8006663,
-      "streams": 4430425621,
+      "streams": 4437805642,
       "top_song": {
         "title": "BOUNCY - K-HOT CHILLI PEPPERS",
-        "streams": 205259680,
+        "streams": 205494765,
         "url": "https://open.spotify.com/track/5VGdz8LeTx2M8LHe9iUSQU"
       },
-      "yt_subs": 6010000
+      "yt_subs": 6020000
     }
   }
 }

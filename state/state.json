@@ -1,40 +1,5 @@
 {
  "sent": {
-  "official:lngshot:comeback:2026-10-26|ntfy": "2026-10-26T05:24:11Z",
-  "official:lngshot:comeback:2026-10-26|pub:radarkpop-lngshot-music": "2026-10-26T05:24:11Z",
-  "official:lngshot:comeback:2026-10-26|foro": "2026-10-26T05:24:11Z",
-  "news:2cfa0a8b8ac64284|ntfy": "2026-10-26T06:01:09Z",
-  "news:2cfa0a8b8ac64284|pub:radarkpop-seventeen-shows": "2026-10-26T06:01:09Z",
-  "news:2cfa0a8b8ac64284|foro": "2026-10-26T06:01:09Z",
-  "news:56b05841c1f154d9|ntfy": "2026-10-26T06:01:09Z",
-  "news:56b05841c1f154d9|pub:radarkpop-seventeen-shows": "2026-10-26T06:01:09Z",
-  "news:56b05841c1f154d9|foro": "2026-10-26T06:01:09Z",
-  "new:twice:twice-auto-20261121-seul|ntfy": "2026-10-26T06:16:19Z",
-  "new:twice:twice-auto-20261121-seul|pub:radarkpop-twice-shows": "2026-10-26T06:16:19Z",
-  "new:twice:twice-auto-20261121-seul|pub:radarkpop-pais-coreadelsur": "2026-10-26T06:16:19Z",
-  "new:twice:twice-auto-20261121-seul|foro": "2026-10-26T06:16:19Z",
-  "today:lngshot:lng-20261026-london|ntfy": "2026-10-26T08:01:10Z",
-  "today:lngshot:lng-20261026-london|pub:radarkpop-lngshot-shows": "2026-10-26T08:01:10Z",
-  "today:lngshot:lng-20261026-london|pub:radarkpop-pais-reinounido": "2026-10-26T08:01:10Z",
-  "today:lngshot:lng-20261026-london|foro": "2026-10-26T08:01:10Z",
-  "news:abdeb0f301c8f868|ntfy": "2026-10-26T09:31:44Z",
-  "news:abdeb0f301c8f868|pub:radarkpop-bts-news": "2026-10-26T09:31:44Z",
-  "news:abdeb0f301c8f868|foro": "2026-10-26T09:31:44Z",
-  "news:762adbbad78b09a5|ntfy": "2026-10-26T10:16:22Z",
-  "news:762adbbad78b09a5|pub:radarkpop-bts-news": "2026-10-26T10:16:22Z",
-  "news:762adbbad78b09a5|foro": "2026-10-26T10:16:22Z",
-  "official:ateez:comeback:2026-10-26|ntfy": "2026-10-26T11:16:23Z",
-  "official:ateez:comeback:2026-10-26|pub:radarkpop-ateez-music": "2026-10-26T11:16:23Z",
-  "official:ateez:comeback:2026-10-26|foro": "2026-10-26T11:16:23Z",
-  "weekly:2026-44|ntfy": "2026-10-26T13:01:19Z",
-  "weekly:2026-44|pub:radarkpop-semana": "2026-10-26T13:01:19Z",
-  "weekly:2026-44|foro": "2026-10-26T13:01:19Z",
-  "news:3725f8311a96aac1|ntfy": "2026-10-26T16:01:17Z",
-  "news:3725f8311a96aac1|pub:radarkpop-bts-news": "2026-10-26T16:01:17Z",
-  "news:3725f8311a96aac1|foro": "2026-10-26T16:01:17Z",
-  "news:46d64969d2219228|ntfy": "2026-10-26T16:16:24Z",
-  "news:46d64969d2219228|pub:radarkpop-bts-news": "2026-10-26T16:16:24Z",
-  "news:46d64969d2219228|foro": "2026-10-26T16:16:24Z",
   "live:lng-20261026-london|ntfy": "2026-10-26T18:46:06Z",
   "live:lng-20261026-london|pub:radarkpop-lngshot-shows": "2026-10-26T18:46:06Z",
   "live:lng-20261026-london|foro": "2026-10-26T18:46:06Z",
@@ -2893,7 +2858,33 @@
   "news:4fc787f95fa14d79|feed": "2026-12-10T03:21:22Z",
   "news:4fc787f95fa14d79|ntfy": "2026-12-10T03:21:22Z",
   "news:4fc787f95fa14d79|pub:radarkpop-ateez-news": "2026-12-10T03:21:22Z",
-  "news:4fc787f95fa14d79|foro": "2026-12-10T03:21:22Z"
+  "news:4fc787f95fa14d79|foro": "2026-12-10T03:21:22Z",
+  "roster:https://news.google.com/rss/articles/CBMif0FVX3lxTE03RGhUUkRvZkpEUkdmX3RXYWdHZVB4c3RWWWUyRDJFX2tuSWNKXzY3d3h6dWg2TlhUZDk3TXh2empMSXFBLVowLWpUVWlGVXhLLUs3a3BtemV5eUV0eTBpMm1RU01HU0Z4ZXFscTVlOEJtR003QmJKYVdvcWtLUDA?oc=5|feed": "2026-12-10T18:32:12Z",
+  "roster:https://news.google.com/rss/articles/CBMif0FVX3lxTE03RGhUUkRvZkpEUkdmX3RXYWdHZVB4c3RWWWUyRDJFX2tuSWNKXzY3d3h6dWg2TlhUZDk3TXh2empMSXFBLVowLWpUVWlGVXhLLUs3a3BtemV5eUV0eTBpMm1RU01HU0Z4ZXFscTVlOEJtR003QmJKYVdvcWtLUDA?oc=5|ntfy": "2026-12-10T18:32:12Z",
+  "roster:https://news.google.com/rss/articles/CBMif0FVX3lxTE03RGhUUkRvZkpEUkdmX3RXYWdHZVB4c3RWWWUyRDJFX2tuSWNKXzY3d3h6dWg2TlhUZDk3TXh2empMSXFBLVowLWpUVWlGVXhLLUs3a3BtemV5eUV0eTBpMm1RU01HU0Z4ZXFscTVlOEJtR003QmJKYVdvcWtLUDA?oc=5|pub:radarkpop-newjeans-members": "2026-12-10T18:32:12Z",
+  "roster:https://news.google.com/rss/articles/CBMif0FVX3lxTE03RGhUUkRvZkpEUkdmX3RXYWdHZVB4c3RWWWUyRDJFX2tuSWNKXzY3d3h6dWg2TlhUZDk3TXh2empMSXFBLVowLWpUVWlGVXhLLUs3a3BtemV5eUV0eTBpMm1RU01HU0Z4ZXFscTVlOEJtR003QmJKYVdvcWtLUDA?oc=5|foro": "2026-12-10T18:32:12Z",
+  "news:a39ecacbb4dcc595|feed": "2026-12-10T18:32:12Z",
+  "news:a39ecacbb4dcc595|ntfy": "2026-12-10T18:32:12Z",
+  "news:a39ecacbb4dcc595|pub:radarkpop-bts-news": "2026-12-10T18:32:12Z",
+  "news:a39ecacbb4dcc595|foro": "2026-12-10T18:32:12Z",
+  "news:1a48285c77abe6cd|feed": "2026-12-10T18:32:12Z",
+  "news:1a48285c77abe6cd|ntfy": "2026-12-10T18:32:12Z",
+  "news:1a48285c77abe6cd|pub:radarkpop-bts-news": "2026-12-10T18:32:12Z",
+  "news:1a48285c77abe6cd|foro": "2026-12-10T18:32:12Z",
+  "news:c3dafddd48296900|feed": "2026-12-10T18:32:12Z",
+  "news:c3dafddd48296900|ntfy": "2026-12-10T18:32:12Z",
+  "news:c3dafddd48296900|pub:radarkpop-bts-news": "2026-12-10T18:32:12Z",
+  "news:c3dafddd48296900|foro": "2026-12-10T18:32:12Z",
+  "news:7e3d8b2948d30cad|feed": "2026-12-10T18:32:12Z",
+  "news:7e3d8b2948d30cad|ntfy": "2026-12-10T18:32:12Z",
+  "news:7e3d8b2948d30cad|pub:radarkpop-seventeen-news": "2026-12-10T18:32:12Z",
+  "news:7e3d8b2948d30cad|foro": "2026-12-10T18:32:12Z",
+  "news:0d1a0adca1ae1aa6|feed": "2026-12-10T18:32:12Z",
+  "news:4f59c6e3b48dbeab|feed": "2026-12-10T18:32:12Z",
+  "news:d50ee3a8a55c06f4|feed": "2026-12-10T18:32:12Z",
+  "news:fa86dd877bf78fba|feed": "2026-12-10T18:32:12Z",
+  "news:0ade41bbdcac143e|feed": "2026-12-10T18:32:12Z",
+  "news:6ad98d811ca43106|feed": "2026-12-10T18:32:12Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4088,9 +4079,7 @@
   }
  },
  "news_seen": [
-  "c367d4415a1ae8ed",
-  "c369457d8aeb3cd9",
-  "c386eea7c7324b32",
+  "c3dafddd48296900",
   "c4082e94c2294c0c",
   "c41155d7af671310",
   "c41f7c696a811e71",
@@ -4343,6 +4332,7 @@
   "d4e3dab0279b83d7",
   "d502eaaf7489e2a4",
   "d503201ab9b7f6ad",
+  "d50ee3a8a55c06f4",
   "d51186be8bd0a24e",
   "d51d111894eafbdc",
   "d524c5817dcc3be7",
@@ -4809,6 +4799,7 @@
   "fa21a3f75498bf99",
   "fa2e6ae1622c955e",
   "fa410fc216a6833e",
+  "fa86dd877bf78fba",
   "fa88a0116f2a0e8c",
   "fa9f82f465a290fe",
   "faa7af492a043829",
@@ -4890,92 +4881,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "skz",
-   "w": [
-    "actions",
-    "aggressive",
-    "concert",
-    "controversy",
-    "during",
-    "major",
-    "members",
-    "recent",
-    "sparks"
-   ],
-   "t": "2026-12-08T14:14:31Z"
-  },
-  {
-   "g": "newjeans",
-   "w": [
-    "2027",
-    "album",
-    "dos",
-    "grupo",
-    "integrantes",
-    "nuevo",
-    "regresara",
-    "solo"
-   ],
-   "t": "2026-12-08T14:14:31Z"
-  },
-  {
-   "g": "newjeans",
-   "w": [
-    "actividad",
-    "ador",
-    "dos",
-    "focus",
-    "fuera",
-    "grupo",
-    "hani",
-    "integrantes",
-    "minji",
-    "quedan",
-    "regreso",
-    "tardio"
-   ],
-   "t": "2026-12-08T14:14:31Z"
-  },
-  {
-   "g": "newjeans",
-   "w": [
-    "actuacion",
-    "album",
-    "debuta",
-    "haerin",
-    "hanni",
-    "hyein",
-    "mientras",
-    "minji",
-    "nuevo",
-    "pasa",
-    "solitario",
-    "vuelven"
-   ],
-   "t": "2026-12-08T14:14:31Z"
-  },
-  {
-   "g": "newjeans",
-   "w": [
-    "actuacion",
-    "ano",
-    "completo",
-    "confirma",
-    "dedicara",
-    "hani",
-    "hora",
-    "minji",
-    "mitad",
-    "primera",
-    "proximo",
-    "regreso",
-    "solista",
-    "texto",
-    "ultima"
-   ],
-   "t": "2026-12-08T14:14:31Z"
-  },
   {
    "g": "bts",
    "w": [
@@ -5140,6 +5045,107 @@
     "world"
    ],
    "t": "2026-12-10T03:18:53Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "586",
+    "anual",
+    "billboard",
+    "giras",
+    "historico",
+    "lidera",
+    "millones",
+    "ranking",
+    "record",
+    "rompe",
+    "usd"
+   ],
+   "t": "2026-12-10T18:30:00Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "586",
+    "cifra",
+    "dolares",
+    "gira",
+    "grupo",
+    "millones",
+    "record",
+    "suma",
+    "surcoreano"
+   ],
+   "t": "2026-12-10T18:30:00Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "celebra",
+    "concierto",
+    "cumpleanos",
+    "espectacular",
+    "espectaculo",
+    "feliz",
+    "fiesta",
+    "jin",
+    "mundial",
+    "numero",
+    "ofrece",
+    "quiero",
+    "siluetas",
+    "tailandia",
+    "vivo"
+   ],
+   "t": "2026-12-10T18:30:00Z"
+  },
+  {
+   "g": "seventeen",
+   "w": [
+    "2026",
+    "kinoafisha",
+    "pelicula",
+    "portal",
+    "posters",
+    "tour",
+    "world"
+   ],
+   "t": "2026-12-10T18:30:00Z"
+  },
+  {
+   "g": "newjeans",
+   "w": [
+    "2027",
+    "album",
+    "dos",
+    "grupo",
+    "integrantes",
+    "nuevo",
+    "regresara",
+    "solo"
+   ],
+   "t": "2026-12-10T18:30:00Z"
+  },
+  {
+   "g": "newjeans",
+   "w": [
+    "actuacion",
+    "ano",
+    "completo",
+    "confirma",
+    "dedicara",
+    "hani",
+    "hora",
+    "minji",
+    "mitad",
+    "primera",
+    "proximo",
+    "regreso",
+    "solista",
+    "texto",
+    "ultima"
+   ],
+   "t": "2026-12-10T18:30:00Z"
   }
  ],
  "discord_threads": {

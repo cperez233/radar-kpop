@@ -50,11 +50,11 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-09T12:04:25Z",
- "last_run": "2026-12-10T03:09:49Z",
+ "last_run": "2026-12-10T18:21:08Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-12-10T03:09:49Z",
-   "revid": 1390586686,
+   "fetched": "2026-12-10T18:21:08Z",
+   "revid": 1390666590,
    "rows": [
     {
      "cancelled": false,
@@ -312,8 +312,8 @@
    "title": "List of NewJeans live performances"
   },
   "Lngshot": {
-   "fetched": "2026-12-09T00:45:05Z",
-   "revid": 1390325738,
+   "fetched": "2026-12-10T18:21:08Z",
+   "revid": 1390626524,
    "rows": [],
    "title": "Lngshot"
   },
@@ -702,14 +702,12 @@
  },
  "pending": {
   "bts": [
-   "Map of the Soul Tour",
    "Love Yourself World Tour",
    "2017 BTS Live Trilogy Episode III: The Wings Tour",
    "The Most Beautiful Moment in Life On Stage Tour",
    "BTS World Tour: Love Yourself"
   ],
   "seventeen": [
-   "New_ World Tour",
    "Ode to You World Tour",
    "Haru Japan Tour",
    "Ideal Cut Tour",
@@ -718,17 +716,15 @@
    "Right Here World Tour"
   ],
   "skz": [
-   "5-Star Dome Tour",
    "Maniac World Tour"
   ],
   "twice": [
-   "Twice 4th World Tour III",
    "Twicelights World Tour"
   ]
  },
  "rejected": {
   "2017 BTS Live Trilogy Episode III: The Wings Tour": "2026-11-25T02:34:27Z",
-  "5-Star Dome Tour": "2026-11-18T20:36:29Z",
+  "5-Star Dome Tour": "2026-12-10T18:21:08Z",
   "BTS World Tour: Love Yourself": "2026-11-25T11:46:15Z",
   "Be The Sun World Tour": "2026-11-25T21:28:09Z",
   "Blackpink Arena Tour 2018": "2026-12-03T13:30:43Z",
@@ -741,9 +737,9 @@
   "In Your Area World Tour": "2026-12-02T11:09:25Z",
   "Love Yourself World Tour": "2026-11-25T02:34:27Z",
   "Maniac World Tour": "2026-11-19T02:01:42Z",
-  "Map of the Soul Tour": "2026-11-18T20:36:29Z",
+  "Map of the Soul Tour": "2026-12-10T18:21:08Z",
   "Music Bank World Tour": "2026-12-10T03:09:49Z",
-  "New_ World Tour": "2026-11-25T02:34:27Z",
+  "New_ World Tour": "2026-12-10T18:21:08Z",
   "Ode to You World Tour": "2026-11-18T20:36:29Z",
   "Ready to Be World Tour": "2026-12-09T12:04:25Z",
   "Right Here World Tour": "2026-11-25T11:46:15Z",
@@ -752,7 +748,7 @@
   "The Red Bullet Tour": "2026-12-10T03:09:49Z",
   "The Wings Tour": "2026-12-02T11:09:25Z",
   "This Is For World Tour": "2026-12-02T11:09:25Z",
-  "Twice 4th World Tour III": "2026-11-19T02:01:42Z",
+  "Twice 4th World Tour III": "2026-12-10T18:21:08Z",
   "Twicelights World Tour": "2026-11-19T10:25:18Z",
   "Warning Tour": "2026-12-02T11:09:25Z"
  }
