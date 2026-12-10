@@ -1,6 +1,73 @@
 {
- "updated_at": "2026-12-09T12:12:51Z",
+ "updated_at": "2026-12-10T03:18:53Z",
  "alerts": [
+  {
+   "type": "next_stop",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Stray Kids sigue a Taipéi",
+   "body": "Cerró en Seúl. Siguiente parada: Taipéi, Taiwán (12 dic), a unos 1.484 km.",
+   "title_en": "Stray Kids moves on to Taipei",
+   "body_en": "Wrapped up in Seoul. Next stop: Taipei, Taiwan (Dec 12), about 1,484 km away.",
+   "when": "2026-12-10T03:18:53Z",
+   "url": null
+  },
+  {
+   "type": "roster",
+   "group": "newjeans",
+   "group_name": "NewJeans",
+   "title": "📰 Minji (NewJeans) vuelve al grupo",
+   "body": "Noticia (sin confirmar): «\"Minji y Haerin solicitan volver a las actividades del grupo NewJeans... Preocupación por represalias\" Descubriendo los detalles impactantes [Tema estrella] - Star News»",
+   "title_en": "📰 Minji (NewJeans) is back in the group",
+   "body_en": "Noticia (sin confirmar): «\"Minji and Haerin request to return to NewJeans team activities... concerns about retaliation\" A look at the shocking behind-the-scenes [Star Issue] - Star News»",
+   "when": "2026-12-10T00:07:26Z",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UTEh5NTNmcVVJMF9wQWtBVXZsVndVb2psN3RHSjZZU3Baa2dqZ1hsMXhqQXJxbHY1RjlReDNQWDFWUTBqaWxHX01FYk5XTjZ0UTUzQThPQk9qMWZIeXZJZEpLRW41c0htRHMydWZtdFp4YUp3?oc=5",
+   "src_lang": "ko",
+   "body_orig": "Noticia (sin confirmar): «\"민지·하니, 뉴진스 팀 활동 복귀 요청..보복 우려\" 충격 비하인드 보니[스타이슈] - 스타뉴스»",
+   "auto": true
+  },
+  {
+   "type": "roster",
+   "group": "newjeans",
+   "group_name": "NewJeans",
+   "title": "📰 Minji (NewJeans) vuelve al grupo",
+   "body": "Noticia (sin confirmar): «\"Minji y Hanni solicitan volver a las actividades del grupo NewJeans... Temen represalias\" Se revelan impactantes secretos de detrás de escena [Star Issue] - Star News»",
+   "title_en": "📰 Minji (NewJeans) is back in the group",
+   "body_en": "Noticia (sin confirmar): «\"Minji and Hanni Request Return to NewJeans Team Activities... Fears of Retaliation\" Shocking Behind-the-Scenes Revealed [Star Issue] - Star News»",
+   "when": "2026-12-10T00:07:26Z",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yM2FtLXVHdDg0R2NkTDh1bHE1U3A3TFhqdW9nd0l6Q1RXdGMzNVhSTVQ1cmNrOE1wUkJOZE5ydHZKYXhxaDd2cDdVTGVaTTM3MFFDNmh4NnlMZGdNRl8tN3ZqWXU3dnN0ZVhVZHJ5NlRMQzdSbnMwTQ?oc=5",
+   "src_lang": "ko",
+   "body_orig": "Noticia (sin confirmar): «\"Minji and Hanni Request Return to NewJeans Team Activities... Fears of Retaliation\" Shocking Behind-the-Scenes Revealed [Star Issue] - 스타뉴스»",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS, TWICE y SEVENTEEN figuran en la lista de fin de año de Billboard de las giras más taquilleras (Soompi)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS, TWICE, And SEVENTEEN Make Billboard’s Year-End List Of Highest-Grossing Tours (Soompi)",
+   "when": "2026-12-09T15:42:09Z",
+   "url": "https://www.soompi.com/article/1895794wpp/bts-twice-and-seventeen-make-billboards-year-end-list-of-highest-grossing-tours",
+   "src_lang": "en",
+   "body_orig": "BTS, TWICE, And SEVENTEEN Make Billboard’s Year-End List Of Highest-Grossing Tours (Soompi)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "La reina de Bután, la más joven del mundo, sorprende en un concierto de BTS en Bangkok con una camiseta del famoso grupo de K-Pop - HOLA (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "The Queen of Bhutan, the youngest in the world, surprises at a BTS concert in Bangkok wearing a T-shirt of the famous K-Pop group - HOLA (Google News)",
+   "when": "2026-12-09T13:02:00Z",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDVVTllHYmt1M29DSHZlVkxNaEtjdEZfZS1pMlM5V2JjT3Q2SWtzOUpETldUcUNSTFhldVZiRDRjdEhfcUVNcUJoWjAzLU9hek0xZkdrS0RjVmNMWFBRcnlDOXRweHBGRkUxNC0tbW9PYmFtRUlDZERjTUN6TWJpdVhqQnFlYm8?oc=5",
+   "src_lang": "es",
+   "body_orig": "La reina de Bután, la más joven del mundo, sorprende en un concierto de BTS en Bangkok con una camiseta del famoso grupo de K-Pop - HOLA (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "video",
    "group": "enhypen",
@@ -63,9 +130,12 @@
    "title": "Gira: BTS",
    "body": "BTS establece un récord de ingresos por giras de mayor en la historia. - Vietnam.vn (Google Noticias)",
    "title_en": "Tour: BTS",
-   "body_en": "BTS establece un récord de ingresos por giras de mayor en la historia. - Vietnam.vn (Google Noticias)",
+   "body_en": "BTS sets a record for the highest tour revenue in history. - Vietnam.vn (Google News)",
    "when": "2026-12-09T08:10:39Z",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX0c5SUxFNDRUWUo4U2xHMlRnSUhaMy13WVUtZVpoSVc4MTVuUS00SktrZWVsYnZETzVROVJTWEZVbWxWaXFRZXlYSE1VN0I2UGx6ek5Yc1NTNFFIemNSeEdtN3c5Vmxuc1MzeEhNZ2dZMHY3WWJ2clJxREtEVzRlU1V3?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX0c5SUxFNDRUWUo4U2xHMlRnSUhaMy13WVUtZVpoSVc4MTVuUS00SktrZWVsYnZETzVROVJTWEZVbWxWaXFRZXlYSE1VN0I2UGx6ek5Yc1NTNFFIemNSeEdtN3c5Vmxuc1MzeEhNZ2dZMHY3WWJ2clJxREtEVzRlU1V3?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS establece un récord de ingresos por giras de mayor en la historia. - Vietnam.vn (Google Noticias)",
+   "auto": true
   },
   {
    "type": "video",
@@ -588,6 +658,20 @@
    "url": "https://www.youtube.com/watch?v=hM7zPiSW_eg"
   },
   {
+   "type": "tour",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Gira: ATEEZ",
+   "body": "Ateez World Tour The Fellowship: Map The Treasure Seoul (Vídeo 2020) - Imágenes - IMDb (Google Noticias)",
+   "title_en": "Tour: ATEEZ",
+   "body_en": "Ateez World Tour The Fellowship: Map The Treasure Seoul (Video 2020) - Images - IMDb (Google News)",
+   "when": "2026-12-07T08:05:23Z",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxazY3T1dVRXppLUFSNE1QNWRFRFBnTG1tR21WUEdLdG9QZmVaUk91TnZqY1lHbm5vbVBSbFFfZ2EyQ0NxYXJWWE5VWmpzQi15UDA2QnVmdWxwVlhMUldkX3VfRjBJQlNBcjFDTHBSX1EwamQyOVl4M0hfV2M0ck0?oc=5",
+   "src_lang": "es",
+   "body_orig": "Ateez World Tour The Fellowship: Map The Treasure Seoul (Vídeo 2020) - Imágenes - IMDb (Google Noticias)",
+   "auto": true
+  },
+  {
    "type": "video",
    "group": "seventeen",
    "group_name": "SEVENTEEN",
@@ -633,81 +717,6 @@
    "body_en": "Rain On Me ☔💧#TWICE #트와이스 #MOMO #모모 #YesIamMOMO (YouTube)",
    "when": "2026-12-07T05:00:04Z",
    "url": "https://www.youtube.com/watch?v=CpHvoG4bCjc"
-  },
-  {
-   "type": "stop_today",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Hoy Stray Kids abre en Seúl",
-   "body": "Gocheok Sky Dome, Seúl. Hora aproximada, confirma en la boletería.",
-   "title_en": "Today Stray Kids opens in Seoul",
-   "body_en": "Gocheok Sky Dome, Seoul. Approximate time, check with the box office.",
-   "when": "2026-12-07T02:55:57Z",
-   "url": null
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "COER gave us the strength AAA 대상 2관왕 감사합니다 🏆🏆 #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "COER gave us the strength AAA 대상 2관왕 감사합니다 🏆🏆 #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-07T02:00:35Z",
-   "url": "https://www.youtube.com/watch?v=2AvmalhWaBQ"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS, concierto en Singapur... Las reservas de vuelos internacionales aumentan un 62 % y las búsquedas de alojamiento, un 63 % - Star News (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS, concierto en Singapur... Reservas de vuelos internacionales aumentan un 62% y búsquedas de alojamiento un 63% - Star News (Google News)",
-   "when": "2026-12-06T23:54:22Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MdmxvMnIySUk2YXJ2clI1QWh5U29CQmhCdjNnM2hJaDJ4SUZlc3RNNXBvMWt1VTUwR2xxZC1vWHNIakhVd0haLWEyU19vWnJRWGtsNzUwdmtDWEsyd1VNeGxqU0N1Mks2cFJETC1kYkRVOF9LbWRReg?oc=5",
-   "src_lang": "ko",
-   "body_orig": "BTS, concierto en Singapur... Reservas de vuelos internacionales aumentan un 62% y búsquedas de alojamiento un 63% - 스타뉴스 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "blackpink",
-   "group_name": "BLACKPINK",
-   "title": "Gira: BLACKPINK",
-   "body": "Lisa de BLACKPINK asiste al concierto de BTS en Bangkok... Un encuentro especial con Jungkook y J-Hope - Star News (Google Noticias)",
-   "title_en": "Tour: BLACKPINK",
-   "body_en": "Lisa of BLACKPINK attends BTS concert in Bangkok... a special meeting with Jungkook and J-Hope - Star News (Google News)",
-   "when": "2026-12-06T22:23:20Z",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wc2ZINVdjNXVpNExKdk54eUc0TU9DcUdPWXFNRGlkSVJyWXh2ZXZqbUdlTS1LNFFNQzZ1OUNhSjlUZFVzVmFPSjZMdzFhZlRIRDBSUGx1MklvZEQ1c3dsekdoeUJPSXpKNmdscW41T0RNTElBNF9J?oc=5",
-   "src_lang": "ko",
-   "body_orig": "Lisa de BLACKPINK asiste al concierto de BTS en Bangkok... encuentro especial con Jung-kook y J-Hope - 스타뉴스 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "next_stop",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "BTS sigue a Kuala Lumpur",
-   "body": "Cerró en Bangkok. Siguiente parada: Kuala Lumpur, Malasia (12 dic, 13 dic), a unos 1.196 km.",
-   "title_en": "BTS moves on to Kuala Lumpur",
-   "body_en": "Wrapped up in Bangkok. Next stop: Kuala Lumpur, Malaysia (Dec 12, Dec 13), about 1,196 km away.",
-   "when": "2026-12-06T21:29:59Z",
-   "url": null
-  },
-  {
-   "type": "comeback",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "💿 Hoy sale «ENHYPEN 2027 SEASON'S GREETINGS» de ENHYPEN",
-   "body": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
-   "title_en": "💿 ENHYPEN's «ENHYPEN 2027 SEASON'S GREETINGS» is out today",
-   "body_en": "You can now listen to it! (or in a few hours, depending on your time zone)",
-   "when": "2026-12-06T21:29:59Z",
-   "url": "https://x.com/ENHYPEN/status/2126330202795933804",
-   "src_lang": "es",
-   "body_orig": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
-   "auto": true
   }
  ]
 }
