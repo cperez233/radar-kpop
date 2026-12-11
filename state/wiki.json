@@ -50,11 +50,11 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-09T12:04:25Z",
- "last_run": "2026-12-10T18:21:08Z",
+ "last_run": "2026-12-11T09:23:21Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-12-10T18:21:08Z",
-   "revid": 1390666590,
+   "fetched": "2026-12-11T09:23:21Z",
+   "revid": 1390814566,
    "rows": [
     {
      "cancelled": false,
@@ -702,24 +702,16 @@
  },
  "pending": {
   "bts": [
-   "Love Yourself World Tour",
    "2017 BTS Live Trilogy Episode III: The Wings Tour",
    "The Most Beautiful Moment in Life On Stage Tour",
    "BTS World Tour: Love Yourself"
   ],
   "seventeen": [
-   "Ode to You World Tour",
    "Haru Japan Tour",
    "Ideal Cut Tour",
    "SVT Japan Arena Tour",
    "Diamond Edge World Tour",
    "Right Here World Tour"
-  ],
-  "skz": [
-   "Maniac World Tour"
-  ],
-  "twice": [
-   "Twicelights World Tour"
   ]
  },
  "rejected": {
@@ -735,12 +727,12 @@
   "Haru Japan Tour": "2026-11-19T02:01:42Z",
   "Ideal Cut Tour": "2026-11-19T02:01:42Z",
   "In Your Area World Tour": "2026-12-02T11:09:25Z",
-  "Love Yourself World Tour": "2026-11-25T02:34:27Z",
-  "Maniac World Tour": "2026-11-19T02:01:42Z",
+  "Love Yourself World Tour": "2026-12-11T09:23:21Z",
+  "Maniac World Tour": "2026-12-11T09:23:21Z",
   "Map of the Soul Tour": "2026-12-10T18:21:08Z",
   "Music Bank World Tour": "2026-12-10T03:09:49Z",
   "New_ World Tour": "2026-12-10T18:21:08Z",
-  "Ode to You World Tour": "2026-11-18T20:36:29Z",
+  "Ode to You World Tour": "2026-12-11T09:23:21Z",
   "Ready to Be World Tour": "2026-12-09T12:04:25Z",
   "Right Here World Tour": "2026-11-25T11:46:15Z",
   "SVT Japan Arena Tour": "2026-11-25T02:34:27Z",
@@ -749,7 +741,7 @@
   "The Wings Tour": "2026-12-02T11:09:25Z",
   "This Is For World Tour": "2026-12-02T11:09:25Z",
   "Twice 4th World Tour III": "2026-12-10T18:21:08Z",
-  "Twicelights World Tour": "2026-11-19T10:25:18Z",
+  "Twicelights World Tour": "2026-12-11T09:23:21Z",
   "Warning Tour": "2026-12-02T11:09:25Z"
  }
 }

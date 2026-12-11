@@ -1,7 +1,43 @@
 {
- "updated_at": "2026-12-10T18:21:34Z",
+ "updated_at": "2026-12-11T09:23:53Z",
  "sample": false,
  "items": [
+  {
+   "type": "video",
+   "group": "twice",
+   "title": "うんうん💜 #TWICE #트와이스 #SANA #사나",
+   "date": "2026-12-11",
+   "published": "2026-12-11T05:00:09Z",
+   "url": "https://www.youtube.com/watch?v=wqNZvr8ZMLI",
+   "image": "https://i.ytimg.com/vi/wqNZvr8ZMLI/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "title": "anywhere you #WannaGo w/@JordanAdetunji 🧭 #JordanAdetunji #LNGSHOT #SWISH",
+   "date": "2026-12-11",
+   "published": "2026-12-11T06:00:18Z",
+   "url": "https://www.youtube.com/watch?v=4cyeYm94sdY",
+   "image": "https://i.ytimg.com/vi/4cyeYm94sdY/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "title": "#WannaGo watch the MV?🫶 #LNGSHOT #SWISH",
+   "date": "2026-12-11",
+   "published": "2026-12-11T03:00:20Z",
+   "url": "https://www.youtube.com/watch?v=6HennyRlcqc",
+   "image": "https://i.ytimg.com/vi/6HennyRlcqc/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "title": "who's excited for the holidays? #CORTIS #코르티스",
+   "date": "2026-12-11",
+   "published": "2026-12-11T09:00:13Z",
+   "url": "https://www.youtube.com/watch?v=asBrPnlFvjk",
+   "image": "https://i.ytimg.com/vi/asBrPnlFvjk/hqdefault.jpg"
+  },
   {
    "type": "video",
    "group": "skz",
@@ -85,24 +121,6 @@
   },
   {
    "type": "video",
-   "group": "lngshot",
-   "title": "Go #Bananas w/#KiiiKiii #KYA @KiiiKiii_starship 🍌 #LNGSHOT #SWISH",
-   "date": "2026-12-09",
-   "published": "2026-12-09T07:00:03Z",
-   "url": "https://www.youtube.com/watch?v=pzbQIkrwLic",
-   "image": "https://i.ytimg.com/vi/pzbQIkrwLic/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "title": "Go #Bananas w/#TUIDE #YIHANI @TUIDE_official 🍌 #LNGSHOT #SWISH",
-   "date": "2026-12-09",
-   "published": "2026-12-09T03:00:02Z",
-   "url": "https://www.youtube.com/watch?v=SvJ71zo5wOc",
-   "image": "https://i.ytimg.com/vi/SvJ71zo5wOc/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "enhypen",
    "title": "HAPPY #NI_KI DAY 🥳🎈 #ENHYPEN",
    "date": "2026-12-09",
@@ -122,20 +140,11 @@
   {
    "type": "video",
    "group": "skz",
-   "title": "SKZ 승민의 #FOR_EVER Challenge 🐶 #StrayKids #스트레이키즈 #Seungmin #SKZ_PLAYER #슼즈플레이어 #YouMakeStrayKidsStay",
+   "title": "SKZ 승민의 #FOR_EVER Challenge #승민 #SKZ_PLAYER",
    "date": "2026-12-08",
    "published": "2026-12-08T12:00:56Z",
    "url": "https://www.youtube.com/watch?v=tFXToIDslY8",
    "image": "https://i.ytimg.com/vi/tFXToIDslY8/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "title": "Yes, I am MOMO. Making Film",
-   "date": "2026-12-08",
-   "published": "2026-12-08T09:00:03Z",
-   "url": "https://www.youtube.com/watch?v=-5LZGQNR_Ow",
-   "image": "https://i.ytimg.com/vi/-5LZGQNR_Ow/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -154,15 +163,6 @@
    "published": "2026-12-08T14:25:18Z",
    "url": "https://www.youtube.com/watch?v=jNCkm5UA1e8",
    "image": "https://i.ytimg.com/vi/jNCkm5UA1e8/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "title": "ㅋㅋㅋㅋ실수 #CORTIS #코르티스",
-   "date": "2026-12-08",
-   "published": "2026-12-08T09:00:39Z",
-   "url": "https://www.youtube.com/watch?v=d9jfjAD6JkA",
-   "image": "https://i.ytimg.com/vi/d9jfjAD6JkA/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -222,7 +222,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/64/5e/d9645eaa-a9a6-96cc-96e6-34ba3fa8e250/mzaf_3699861929949260841.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-10T18"
+   "ytm_try": "2026-12-11T09"
   },
   {
    "type": "video",
@@ -289,7 +289,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-10T18"
+   "ytm_try": "2026-12-11T09"
   },
   {
    "type": "music",
@@ -307,8 +307,8 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/da/cc/badacc4d-875c-edcd-5004-39e477c9baa9/mzaf_6290537565215650350.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-10T18",
-   "sp_try": "2026-12-10"
+   "ytm_try": "2026-12-11T09",
+   "sp_try": "2026-12-11"
   },
   {
    "type": "music",
@@ -327,7 +327,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ee/a1/0feea18a-66e3-5364-919e-f56685c0d2d2/mzaf_2926928018918726965.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-10T18"
+   "ytm_try": "2026-12-11T09"
   },
   {
    "type": "music",
@@ -356,7 +356,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-10T18"
+   "ytm_try": "2026-12-11T09"
   },
   {
    "type": "music",
@@ -374,8 +374,8 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c9/79/6ac97982-749a-b44d-dbd4-25a4bad8d1a1/mzaf_130015778819592854.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-10T18",
-   "sp_try": "2026-12-10"
+   "ytm_try": "2026-12-11T09",
+   "sp_try": "2026-12-11"
   },
   {
    "type": "music",
@@ -414,7 +414,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-10T18"
+   "ytm_try": "2026-12-11T09"
   },
   {
    "type": "video",
@@ -579,8 +579,8 @@
    "url": "https://music.apple.com/us/album/twice-best-album-best-2015-2025-japanese-ver/6803033398",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/25/63/d4256363-1db3-8798-504b-17a90e7d463b/1200214831288.jpg/300x300bb.jpg",
    "ytm_v": 6,
-   "ytm_try": "2026-12-10T18",
-   "sp_try": "2026-12-10"
+   "ytm_try": "2026-12-11T09",
+   "sp_try": "2026-12-11"
   },
   {
    "type": "music",
@@ -1033,7 +1033,7 @@
     }
    ],
    "ytm_try": "2026-10-17T19",
-   "sp_try": "2026-12-10"
+   "sp_try": "2026-12-11"
   },
   {
    "type": "music",
@@ -1282,7 +1282,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/6e/b6/ca6eb65d-1886-b446-6d6c-e5af212f44f6/mzaf_6521200481313476122.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-10T18"
+   "ytm_try": "2026-12-11T09"
   },
   {
    "type": "music",
