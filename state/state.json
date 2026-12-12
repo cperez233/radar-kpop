@@ -1,20 +1,5 @@
 {
  "sent": {
-  "news:3a90e4d719be2566|ntfy": "2026-10-27T14:32:24Z",
-  "news:3a90e4d719be2566|pub:radarkpop-bts-news": "2026-10-27T14:32:24Z",
-  "news:3a90e4d719be2566|foro": "2026-10-27T14:32:24Z",
-  "official:ateez:comeback:2026-10-27|ntfy": "2026-10-27T15:01:12Z",
-  "official:ateez:comeback:2026-10-27|pub:radarkpop-ateez-music": "2026-10-27T15:01:12Z",
-  "official:ateez:comeback:2026-10-27|foro": "2026-10-27T15:01:12Z",
-  "news:4c16f0bdeb793c8d|ntfy": "2026-10-27T17:01:17Z",
-  "news:4c16f0bdeb793c8d|pub:radarkpop-bts-news": "2026-10-27T17:01:17Z",
-  "news:4c16f0bdeb793c8d|foro": "2026-10-27T17:01:17Z",
-  "news:725f136b39c51e27|ntfy": "2026-10-27T23:46:07Z",
-  "news:725f136b39c51e27|pub:radarkpop-bts-news": "2026-10-27T23:46:07Z",
-  "news:725f136b39c51e27|foro": "2026-10-27T23:46:07Z",
-  "official:lngshot:comeback:2026-10-28|ntfy": "2026-10-28T00:01:24Z",
-  "official:lngshot:comeback:2026-10-28|pub:radarkpop-lngshot-music": "2026-10-28T00:01:24Z",
-  "official:lngshot:comeback:2026-10-28|foro": "2026-10-28T00:01:24Z",
   "news:085ae75f376b0f67|ntfy": "2026-10-28T06:16:35Z",
   "news:085ae75f376b0f67|pub:radarkpop-skz-news": "2026-10-28T06:16:35Z",
   "news:085ae75f376b0f67|foro": "2026-10-28T06:16:35Z",
@@ -2901,7 +2886,34 @@
   "news:a09a1da2bd14f597|feed": "2026-12-11T09:34:32Z",
   "news:d5b86157aaa7bc53|feed": "2026-12-11T09:34:32Z",
   "news:aa6a6c98414cac15|feed": "2026-12-11T09:34:32Z",
-  "news:2abeaeadcfb600e4|feed": "2026-12-11T09:34:32Z"
+  "news:2abeaeadcfb600e4|feed": "2026-12-11T09:34:32Z",
+  "new:ateez:ateez-tm-1AdfZ_9GknJi6au|feed": "2026-12-12T02:56:51Z",
+  "new:ateez:ateez-tm-1AdfZ_9GknJi6au|ntfy": "2026-12-12T02:56:51Z",
+  "new:ateez:ateez-tm-1AdfZ_9GknJi6au|pub:radarkpop-ateez-shows": "2026-12-12T02:56:51Z",
+  "new:ateez:ateez-tm-1AdfZ_9GknJi6au|pub:radarkpop-pais-reinounido": "2026-12-12T02:56:51Z",
+  "new:ateez:ateez-tm-1AdfZ_9GknJi6au|foro": "2026-12-12T02:56:51Z",
+  "today:bts:bts-20261212-kualalumpur|feed": "2026-12-12T02:56:51Z",
+  "today:bts:bts-20261212-kualalumpur|ntfy": "2026-12-12T02:56:51Z",
+  "today:bts:bts-20261212-kualalumpur|pub:radarkpop-bts-shows": "2026-12-12T02:56:51Z",
+  "today:bts:bts-20261212-kualalumpur|pub:radarkpop-pais-malasia": "2026-12-12T02:56:51Z",
+  "today:bts:bts-20261212-kualalumpur|foro": "2026-12-12T02:56:51Z",
+  "today:skz:skz-20261212-taipei|feed": "2026-12-12T02:56:51Z",
+  "today:skz:skz-20261212-taipei|ntfy": "2026-12-12T02:56:51Z",
+  "today:skz:skz-20261212-taipei|pub:radarkpop-skz-shows": "2026-12-12T02:56:51Z",
+  "today:skz:skz-20261212-taipei|pub:radarkpop-pais-taiwan": "2026-12-12T02:56:51Z",
+  "today:skz:skz-20261212-taipei|foro": "2026-12-12T02:56:51Z",
+  "news:e32e824d1d77b33c|feed": "2026-12-12T02:56:51Z",
+  "news:e32e824d1d77b33c|ntfy": "2026-12-12T02:56:51Z",
+  "news:e32e824d1d77b33c|pub:radarkpop-bts-news": "2026-12-12T02:56:51Z",
+  "news:e32e824d1d77b33c|foro": "2026-12-12T02:56:51Z",
+  "news:929a8fb9bed33a8d|feed": "2026-12-12T02:56:51Z",
+  "news:143586289046a236|feed": "2026-12-12T02:56:51Z",
+  "news:b3e44c9da5c9b06f|feed": "2026-12-12T02:56:51Z",
+  "news:65a27b5950eea56e|feed": "2026-12-12T02:56:51Z",
+  "news:bf921ab33497fd51|feed": "2026-12-12T02:56:51Z",
+  "news:c2521c6964ae7544|feed": "2026-12-12T02:56:51Z",
+  "news:c4d7dee48e95d9b7|feed": "2026-12-12T02:56:51Z",
+  "news:4ea64ffc37e403ab|feed": "2026-12-12T02:56:51Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3639,13 +3651,6 @@
    "c": "Edimburgo",
    "v": "Corn Exchange"
   },
-  "svt-20260307-singapur-new": {
-   "g": "seventeen",
-   "d": "2026-03-07",
-   "s": "2026-03-07T19:00:00+08:00",
-   "c": "Singapur",
-   "v": "National Stadium"
-  },
   "svt-20260314-bangkok-new": {
    "g": "seventeen",
    "d": "2026-03-14",
@@ -4094,6 +4099,20 @@
    "c": "Kobe",
    "v": ""
   },
+  "ateez-tm-1AdfZ_9GknJi6au": {
+   "g": "ateez",
+   "d": "2027-03-31",
+   "s": "2027-03-31T18:00:00+01:00",
+   "c": "Londres",
+   "v": "The O2"
+  },
+  "ateez-tm-1AdfZ_9GknPuUDB": {
+   "g": "ateez",
+   "d": "2027-04-01",
+   "s": "2027-04-01T18:00:00+01:00",
+   "c": "Londres",
+   "v": "The O2"
+  },
   "ateez-tm-Z698xZbpZ1kqZAk0V": {
    "g": "ateez",
    "d": "2027-04-12",
@@ -4110,8 +4129,6 @@
   }
  },
  "news_seen": [
-  "c41f7c696a811e71",
-  "c425d34757e7c990",
   "c42a326748bc0ee7",
   "c4446baeaa683d9d",
   "c45ba227c6ff4e90",
@@ -4123,6 +4140,7 @@
   "c49be527ac62c7d5",
   "c4af2608ebd7f7ee",
   "c4d53352bf0b0fbd",
+  "c4d7dee48e95d9b7",
   "c4de0f9beb0140ef",
   "c518ed269b32bdd1",
   "c52379ef582d92df",
@@ -4551,6 +4569,7 @@
   "e2ed0834bc5d06f6",
   "e2fa53d11bc26fa7",
   "e3010251dd16b2aa",
+  "e32e824d1d77b33c",
   "e3469934c5dcc097",
   "e34f21197955cff1",
   "e366ad3c5ad5b62e",
@@ -4915,48 +4934,6 @@
   {
    "g": "bts",
    "w": [
-    "anger",
-    "arrives",
-    "fans",
-    "hybe",
-    "member",
-    "protest",
-    "share",
-    "truck"
-   ],
-   "t": "2026-12-09T12:12:51Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "establece",
-    "giras",
-    "historia",
-    "ingresos",
-    "mayor",
-    "record"
-   ],
-   "t": "2026-12-09T12:12:51Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "asiste",
-    "bangkok",
-    "blackpink",
-    "concierto",
-    "encuentro",
-    "especial",
-    "hope",
-    "jung",
-    "kook",
-    "lisa"
-   ],
-   "t": "2026-12-09T12:12:51Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "billboards",
     "end",
     "grossing",
@@ -5187,6 +5164,33 @@
     "world"
    ],
    "t": "2026-12-11T09:32:23Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "establece",
+    "giras",
+    "historia",
+    "ingresos",
+    "mayor",
+    "record"
+   ],
+   "t": "2026-12-12T02:54:39Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "aqui",
+    "chile",
+    "conciertos",
+    "escribio",
+    "estamos",
+    "hope",
+    "llego",
+    "peru",
+    "tras"
+   ],
+   "t": "2026-12-12T02:54:39Z"
   }
  ],
  "discord_threads": {

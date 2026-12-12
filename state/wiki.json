@@ -50,7 +50,7 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-09T12:04:25Z",
- "last_run": "2026-12-11T09:23:21Z",
+ "last_run": "2026-12-12T02:45:43Z",
  "pages": {
   "Arirang World Tour": {
    "fetched": "2026-12-11T09:23:21Z",
@@ -702,20 +702,16 @@
  },
  "pending": {
   "bts": [
-   "2017 BTS Live Trilogy Episode III: The Wings Tour",
-   "The Most Beautiful Moment in Life On Stage Tour",
    "BTS World Tour: Love Yourself"
   ],
   "seventeen": [
-   "Haru Japan Tour",
-   "Ideal Cut Tour",
    "SVT Japan Arena Tour",
    "Diamond Edge World Tour",
    "Right Here World Tour"
   ]
  },
  "rejected": {
-  "2017 BTS Live Trilogy Episode III: The Wings Tour": "2026-11-25T02:34:27Z",
+  "2017 BTS Live Trilogy Episode III: The Wings Tour": "2026-12-12T02:45:43Z",
   "5-Star Dome Tour": "2026-12-10T18:21:08Z",
   "BTS World Tour: Love Yourself": "2026-11-25T11:46:15Z",
   "Be The Sun World Tour": "2026-11-25T21:28:09Z",
@@ -724,8 +720,8 @@
   "Diamond Edge World Tour": "2026-11-25T11:46:15Z",
   "Dominate World Tour": "2026-12-10T03:09:49Z",
   "Follow Tour": "2026-11-25T21:28:09Z",
-  "Haru Japan Tour": "2026-11-19T02:01:42Z",
-  "Ideal Cut Tour": "2026-11-19T02:01:42Z",
+  "Haru Japan Tour": "2026-12-12T02:45:43Z",
+  "Ideal Cut Tour": "2026-12-12T02:45:43Z",
   "In Your Area World Tour": "2026-12-02T11:09:25Z",
   "Love Yourself World Tour": "2026-12-11T09:23:21Z",
   "Maniac World Tour": "2026-12-11T09:23:21Z",
@@ -736,7 +732,7 @@
   "Ready to Be World Tour": "2026-12-09T12:04:25Z",
   "Right Here World Tour": "2026-11-25T11:46:15Z",
   "SVT Japan Arena Tour": "2026-11-25T02:34:27Z",
-  "The Most Beautiful Moment in Life On Stage Tour": "2026-11-25T11:46:15Z",
+  "The Most Beautiful Moment in Life On Stage Tour": "2026-12-12T02:45:43Z",
   "The Red Bullet Tour": "2026-12-10T03:09:49Z",
   "The Wings Tour": "2026-12-02T11:09:25Z",
   "This Is For World Tour": "2026-12-02T11:09:25Z",

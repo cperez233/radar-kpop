@@ -1,6 +1,127 @@
 {
- "updated_at": "2026-12-11T09:32:23Z",
+ "updated_at": "2026-12-12T02:54:39Z",
  "alerts": [
+  {
+   "type": "new_date",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "ATEEZ agregó fechas en Londres",
+   "body": "31 mar 2027, 1 abr 2027 en The O2, Reino Unido.",
+   "title_en": "ATEEZ added dates in London",
+   "body_en": "Mar 31, 2027, Apr 1, 2027 at The O2, United Kingdom.",
+   "when": "2026-12-12T02:54:39Z",
+   "url": null
+  },
+  {
+   "type": "stop_today",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Hoy BTS abre en Kuala Lumpur",
+   "body": "Bukit Jalil National Stadium, Kuala Lumpur. Hora aproximada, confirma en la boletería.",
+   "title_en": "Today BTS opens in Kuala Lumpur",
+   "body_en": "Bukit Jalil National Stadium, Kuala Lumpur. Approximate time, check with the box office.",
+   "when": "2026-12-12T02:54:39Z",
+   "url": null
+  },
+  {
+   "type": "stop_today",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Hoy Stray Kids abre en Taipéi",
+   "body": "Taipei Dome, Taipéi. Hora aproximada, confirma en la boletería.",
+   "title_en": "Today Stray Kids opens in Taipei",
+   "body_en": "Taipei Dome, Taipei. Approximate time, check with the box office.",
+   "when": "2026-12-12T02:54:39Z",
+   "url": null
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "내일 봐👋 #JxJ #정한X조슈아 #JOURNEY_INTO_DREAMING (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "내일 봐👋 #JxJ #정한X조슈아 #JOURNEY_INTO_DREAMING (YouTube)",
+   "when": "2026-12-11T16:25:09Z",
+   "url": "https://www.youtube.com/watch?v=4waJYjeDjJk"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "#최유리 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @choiyureee (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "#최유리 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @choiyureee (YouTube)",
+   "when": "2026-12-11T13:30:07Z",
+   "url": "https://www.youtube.com/watch?v=ECe3jqOkbPo"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "[DINOLOGY] ‘AUTOMATIC’ Performance Film Behind (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "[DINOLOGY] ‘AUTOMATIC’ Performance Film Behind (YouTube)",
+   "when": "2026-12-11T13:00:42Z",
+   "url": "https://www.youtube.com/watch?v=V_ahByiGKZQ"
+  },
+  {
+   "type": "video",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Nuevo video: ATEEZ",
+   "body": "Yeah we go 🆙 w/ 김주형 님 #Shorts (YouTube)",
+   "title_en": "New video: ATEEZ",
+   "body_en": "Yeah we go 🆙 w/ 김주형 님 #Shorts (YouTube)",
+   "when": "2026-12-11T12:00:07Z",
+   "url": "https://www.youtube.com/watch?v=HiZmzn1mtL0"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "smelling like a teen (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "smelling like a teen (YouTube)",
+   "when": "2026-12-11T11:59:59Z",
+   "url": "https://www.youtube.com/watch?v=3O2QJ3XmxSE"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "#소란 #고영배 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @bandsoran (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "#소란 #고영배 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @bandsoran (YouTube)",
+   "when": "2026-12-11T11:00:32Z",
+   "url": "https://www.youtube.com/watch?v=RvKLMaW1JcA"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "42.195m 완주 신화 이석민 선수 #정답행 #EP4 (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "42.195m 완주 신화 이석민 선수 #정답행 #EP4 (YouTube)",
+   "when": "2026-12-11T10:59:55Z",
+   "url": "https://www.youtube.com/watch?v=PFzYsXxrkUI"
+  },
+  {
+   "type": "video",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Nuevo video: ATEEZ",
+   "body": "ATEEZ(에이티즈) log_logbook#243 (YouTube)",
+   "title_en": "New video: ATEEZ",
+   "body_en": "ATEEZ(에이티즈) log_logbook#243 (YouTube)",
+   "when": "2026-12-11T10:00:05Z",
+   "url": "https://www.youtube.com/watch?v=AVxrpawTsXA"
+  },
   {
    "type": "new_date",
    "group": "ateez",
@@ -133,6 +254,17 @@
    "src_lang": "es",
    "body_orig": "Ateez World Tour Hacia la Luz: Voluntad de poder en cines, 2024: actores y papeles - www.kinoafisha.info (Google Noticias)",
    "auto": true
+  },
+  {
+   "type": "arrival",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Llegada reportada: BTS",
+   "body": "BTS llegó a Chile tras sus conciertos en Perú: “Aquí estamos, Chile”, escribió J-Hope - El Comercio Perú (Google Noticias). Lo reporta la prensa, no es confirmación oficial.",
+   "title_en": "Reported arrival: BTS",
+   "body_en": "BTS llegó a Chile tras sus conciertos en Perú: “Aquí estamos, Chile”, escribió J-Hope - El Comercio Perú (Google Noticias). Reported by the press, not an official confirmation.",
+   "when": "2026-12-10T18:08:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZTV3VXpfMXJPS2wxQkdmVThqaVhOalNRcWxwWWR6XzBmX2VjT0dROHpKZ0FXY1lPMi1wNlpMMDVrRkZ0RmVfWGJLVFlQRXhuRXlMbTR5M205OUdLZHJxVV9ldV9RbF81Z21IdXg0aWctU3N3R0JzLXdicUZQdkxtVzJFMDdKQm5Fek5SRUlJVTBJRmFCeWNWZDYyS0RLZWg4SWFCRFlIZ1pLVkx1VGEzWHhoaXZDZ2xMdmhQYmZqcjhFd9IB1gFBVV95cUxPajhPOTdiQWg2bXljZWZlUkZUaEZxelUyNnREeDBGZlZ0WGdGVTBIOVB2Y1M3cGxOYzEyakZPSUcwVXBHX3VvdW4yUUJhRnJNZ1hnMmNGVUN5T0R3ZmZxSWNlMHIxcV9Eb2pXaUtoMzRjNTBCX0NqY2xxWkI2ZFFMZHpYTTNIZ3FUY3owbnFhTnRkZG1EdjBtczYtMzdIMDlLeVl2S0NZNm5DazVmcEFkTFJDdFNDWlI5aXNBQXpsN19LSXp0c1NCdl9fRXVSb0dUUlg1MFNB?oc=5"
   },
   {
    "type": "tour",
@@ -582,156 +714,6 @@
    "body_en": "[SKZ VLOG] Hyunjin : Hyun.e's mini Holiday in Paris (YouTube)",
    "when": "2026-12-08T10:59:59Z",
    "url": "https://www.youtube.com/watch?v=J9oeSmjUvw8"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "도겸과 정한 〈정답 없는 여행〉 EP.4 Official Clip (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "도겸과 정한 〈정답 없는 여행〉 EP.4 Official Clip (YouTube)",
-   "when": "2026-12-08T10:59:58Z",
-   "url": "https://www.youtube.com/watch?v=qruneIOqXXg"
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "연준 님과 해, 쩌는 짓 😎 #Shorts (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "연준 님과 해, 쩌는 짓 😎 #Shorts (YouTube)",
-   "when": "2026-12-08T10:00:04Z",
-   "url": "https://www.youtube.com/watch?v=6uDgwJ7AviY"
-  },
-  {
-   "type": "tour",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Gira: Stray Kids",
-   "body": "Las acciones «agresivas» de un miembro de Stray Kids durante un concierto reciente provocan una gran controversia (Koreaboo)",
-   "title_en": "Tour: Stray Kids",
-   "body_en": "Stray Kids Member’s “Aggressive” Actions During Recent Concert Sparks Major Controversy (Koreaboo)",
-   "when": "2026-12-08T09:05:15Z",
-   "url": "https://www.koreaboo.com/news/stray-kids-members-aggressive-actions-recent-concert-sparks-major-controversy/",
-   "src_lang": "en",
-   "body_orig": "Stray Kids Member’s “Aggressive” Actions During Recent Concert Sparks Major Controversy (Koreaboo)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "ㅋㅋㅋㅋ실수 #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "ㅋㅋㅋㅋ실수 #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-08T09:00:39Z",
-   "url": "https://www.youtube.com/watch?v=d9jfjAD6JkA"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "Yes, I am MOMO. Making Film (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "Yes, I am MOMO. Making Film (YouTube)",
-   "when": "2026-12-08T09:00:03Z",
-   "url": "https://www.youtube.com/watch?v=-5LZGQNR_Ow"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "엄마 제발 🍚 #StrayKids #스트레이키즈 #창빈 #Changbin #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "엄마 제발 🍚 #StrayKids #스트레이키즈 #창빈 #Changbin #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-08T08:59:42Z",
-   "url": "https://www.youtube.com/watch?v=HYepIgNWcl8"
-  },
-  {
-   "type": "comeback",
-   "group": "newjeans",
-   "group_name": "NewJeans",
-   "title": "Comeback: NewJeans",
-   "body": "NewJeans nuevo álbum: Haerin y Hyein vuelven y Minji se pasa a la actuación mientras Hanni debuta en solitario - Qué.es (Google Noticias)",
-   "title_en": "Comeback: NewJeans",
-   "body_en": "NewJeans' new album: Haerin and Hyein return, Minji switches to acting, and Hanni makes her solo debut - Qué.es (Google News)",
-   "when": "2026-12-08T08:22:17Z",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IWmVUdkE1MWxLM2c3QXdwOE90bVhlWHZCcm1IbFhzLUhoNVVYMzcycW9jRzRMam9EU21HazdPUmdoZWVMcnJMZC1wNDBKNHpzZmZNV1VFNElBX1lkU2RGRHRqSm9rbjdOc3pPVU9IT0w3UQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "NewJeans nuevo álbum: Haerin y Hyein vuelven y Minji se pasa a la actuación mientras Hanni debuta en solitario - Qué.es (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "Go #Bananas w/#andTEAM #YUMA @andTEAM_official 🍌 #LNGSHOT #SWISH (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "Go #Bananas w/#andTEAM #YUMA @andTEAM_official 🍌 #LNGSHOT #SWISH (YouTube)",
-   "when": "2026-12-08T08:00:20Z",
-   "url": "https://www.youtube.com/watch?v=R2RmUEX3ps0"
-  },
-  {
-   "type": "comeback",
-   "group": "newjeans",
-   "group_name": "NewJeans",
-   "title": "Comeback: NewJeans",
-   "body": "El grupo NewJeans regresará en 2027 con solo dos de sus integrantes y un nuevo álbum - Infobae (Google Noticias)",
-   "title_en": "Comeback: NewJeans",
-   "body_en": "The group NewJeans will return in 2027 with only two of its members and a new album - Infobae (Google News)",
-   "when": "2026-12-08T07:16:00Z",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdlhldE5LLTJmcE9nT2tqSDU0eVp2RHJhN09CMDF6VGREYVFEb1BrSXhPRzZxZU8zNThhY0Q1emp6OVU0eFZya3puS1huSFVHMHlDa3VraXVhd2RGcmdLWmNVRWdEWENwajdEOU85UTNObGw0Nl9XUGNhcDZWS2pSVTI3Nk1FeTRDaDJNUC1NbkRDVW9BYWNVX2haRE9uajJEekhDWlB2bVBhRW9KYzB4eVVUelNyTlZlWXdGQ2Y3Y0M4c1l3TzNLbzJFb3VzbUFpM0VR0gHuAUFVX3lxTE5kbUNVZkZlSExXUW5GcDZ0MzdZMWRBRGdYcTNUV0FPNEYzZGVobzZKdk52ZnZ2amVqNjRLcGQ0YUhQY3RaN1J2WHJLajV3VXl0a2xtbUxDMG5iNVpvRUd0Z1ZXd2ZzWnBEMWd3bmxxdF9xOEZTTXNqaURGU3pWNzE5b0tVVmtKa19tNWlhOVpUbmYzdk5Bb0VNM2c5dHVNR3A2YUczZ0k4ajRiaXFIYXpwbHh0emNKazQ0cEhHZGdhRjVMMHZmQ1YzMnJxLS1jWGZpSGxzRDFGVzRkU05xQjBTOFBLX2VSS1FtTWRERHc?oc=5",
-   "src_lang": "es",
-   "body_orig": "El grupo NewJeans regresará en 2027 con solo dos de sus integrantes y un nuevo álbum - Infobae (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "comeback",
-   "group": "newjeans",
-   "group_name": "NewJeans",
-   "title": "Comeback: NewJeans",
-   "body": "Un NewJeans de dos integrantes... «El tardío regreso de ADOR»: Minji y Hani quedan fuera de la actividad del grupo [★FOCUS] - Star News (Google Noticias)",
-   "title_en": "Comeback: NewJeans",
-   "body_en": "A two-member NewJeans... 'ADOR's belated comeback': Minji and Hani are excluded from group activities [★FOCUS] - Star News (Google News)",
-   "when": "2026-12-08T05:32:06Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fMjFNNVNtMmRsVFZ6TG1xX1pUSUhjUUdna3dPbnZqS2w5QUZuUG1Sd1J6VGpiV1Z6Ti1CeEpBWV85RV9XbXlpNkZMWC1pUEpyczliRllqcHY4M3dZbk1oMGdJNXJzTkFmNEtKQ1BUNUl0akgya2FpdA?oc=5",
-   "src_lang": "ko",
-   "body_orig": "Un NewJeans de dos integrantes... 'El tardío regreso de ADOR': Minji y Hani quedan fuera de la actividad del grupo [★FOCUS] - 스타뉴스 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "roster",
-   "group": "newjeans",
-   "group_name": "NewJeans",
-   "title": "📰 Minji (NewJeans) vuelve al grupo",
-   "body": "Noticia (sin confirmar): «Minji de NewJeans, nuevo reto como actriz en lugar de volver a cantar “Conversaciones sobre su carrera como actriz” [Oficial] - Ilgan Sports»",
-   "title_en": "📰 Minji (NewJeans) is back in the group",
-   "body_en": "Noticia (sin confirmar): «NewJeans' Minji, not returning as a singer but taking on a new challenge as an actress: \"Discussing acting career\" [Official] - Ilgan Sports»",
-   "when": "2026-12-08T05:20:00Z",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lV2dGT19pVmdaUnQwVzh5Q0JhVFhycVJOT0haYU1Bei0xaE5vT243MV83N29ycHZmMlFCX3dLS1Z2MXEwNkxLbWo5NENFWnl3S0psWm1SdDlfU3M?oc=5",
-   "src_lang": "ko",
-   "body_orig": "Noticia (sin confirmar): «뉴진스 민지, 가수 복귀 아닌 배우로 새 도전 “연기 활동 논의” [공식] - 일간스포츠»",
-   "auto": true
-  },
-  {
-   "type": "comeback",
-   "group": "newjeans",
-   "group_name": "NewJeans",
-   "title": "Comeback: NewJeans",
-   "body": "[Última hora] NewJeans confirma su regreso en la primera mitad del próximo año... \"Minji se dedicará a la actuación, Hani como solista\" [Te… (Google Noticias)",
-   "title_en": "Comeback: NewJeans",
-   "body_en": "[Breaking News] NewJeans confirms their comeback in the first half of next year... \"Minji will focus on acting, Hani as a soloist\" [You… (Google News)",
-   "when": "2026-12-08T05:12:52Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UcUZTREotRmlPNF9PQzgxOS03Mmh5WmMxbmV6WEtkajhDbkRPNGhuazBBUG1EakhseExmNDhlelQ0V3J5dFQ2SV9wdG8zQnRlM0VzU1hOLUFCbE5qSkpOdnJ3akxzWEY0RXNKcENRRzN3SHNBTlZDNQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "[Última hora] NewJeans confirma su regreso en la primera mitad del próximo año... \"Minji se dedicará a la actuación, Hani como solista\" [Te… (Google Noticias)",
-   "auto": true
   }
  ]
 }
