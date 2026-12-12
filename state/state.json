@@ -1,31 +1,5 @@
 {
  "sent": {
-  "news:085ae75f376b0f67|ntfy": "2026-10-28T06:16:35Z",
-  "news:085ae75f376b0f67|pub:radarkpop-skz-news": "2026-10-28T06:16:35Z",
-  "news:085ae75f376b0f67|foro": "2026-10-28T06:16:35Z",
-  "today:lngshot:lng-20261028-edinburgh|ntfy": "2026-10-28T08:01:04Z",
-  "today:lngshot:lng-20261028-edinburgh|pub:radarkpop-lngshot-shows": "2026-10-28T08:01:04Z",
-  "today:lngshot:lng-20261028-edinburgh|pub:radarkpop-pais-reinounido": "2026-10-28T08:01:04Z",
-  "today:lngshot:lng-20261028-edinburgh|foro": "2026-10-28T08:01:04Z",
-  "official:seventeen:comeback:2026-10-28|ntfy": "2026-10-28T09:01:09Z",
-  "official:seventeen:comeback:2026-10-28|pub:radarkpop-seventeen-music": "2026-10-28T09:01:09Z",
-  "official:seventeen:comeback:2026-10-28|foro": "2026-10-28T09:01:09Z",
-  "today:bts:bts-20261028-saopaulo|ntfy": "2026-10-28T11:01:10Z",
-  "today:bts:bts-20261028-saopaulo|pub:radarkpop-bts-shows": "2026-10-28T11:01:10Z",
-  "today:bts:bts-20261028-saopaulo|pub:radarkpop-pais-brasil": "2026-10-28T11:01:10Z",
-  "today:bts:bts-20261028-saopaulo|foro": "2026-10-28T11:01:10Z",
-  "official:skz:tour:2026-10-28|ntfy": "2026-10-28T14:01:13Z",
-  "official:skz:tour:2026-10-28|pub:radarkpop-skz-shows": "2026-10-28T14:01:13Z",
-  "official:skz:tour:2026-10-28|foro": "2026-10-28T14:01:13Z",
-  "news:8a65451cbc2763a5|ntfy": "2026-10-28T14:46:38Z",
-  "news:8a65451cbc2763a5|pub:radarkpop-bts-news": "2026-10-28T14:46:38Z",
-  "news:8a65451cbc2763a5|foro": "2026-10-28T14:46:38Z",
-  "official:ateez:comeback:2026-10-28|ntfy": "2026-10-28T15:01:43Z",
-  "official:ateez:comeback:2026-10-28|pub:radarkpop-ateez-music": "2026-10-28T15:01:43Z",
-  "official:ateez:comeback:2026-10-28|foro": "2026-10-28T15:01:43Z",
-  "news:81435792d8d2217e|ntfy": "2026-10-28T17:16:33Z",
-  "news:81435792d8d2217e|pub:radarkpop-bts-news": "2026-10-28T17:16:33Z",
-  "news:81435792d8d2217e|foro": "2026-10-28T17:16:33Z",
   "live:lng-20261028-edinburgh|ntfy": "2026-10-28T18:46:49Z",
   "live:lng-20261028-edinburgh|pub:radarkpop-lngshot-shows": "2026-10-28T18:46:49Z",
   "live:lng-20261028-edinburgh|foro": "2026-10-28T18:46:49Z",
@@ -2913,7 +2887,33 @@
   "news:bf921ab33497fd51|feed": "2026-12-12T02:56:51Z",
   "news:c2521c6964ae7544|feed": "2026-12-12T02:56:51Z",
   "news:c4d7dee48e95d9b7|feed": "2026-12-12T02:56:51Z",
-  "news:4ea64ffc37e403ab|feed": "2026-12-12T02:56:51Z"
+  "news:4ea64ffc37e403ab|feed": "2026-12-12T02:56:51Z",
+  "next:skz:skz-20261212-taipei|feed": "2026-12-12T18:05:16Z",
+  "next:skz:skz-20261212-taipei|ntfy": "2026-12-12T18:05:16Z",
+  "next:skz:skz-20261212-taipei|pub:radarkpop-skz-shows": "2026-12-12T18:05:16Z",
+  "next:skz:skz-20261212-taipei|foro": "2026-12-12T18:05:16Z",
+  "next:seventeen:svt-20261212-macao|feed": "2026-12-12T18:05:16Z",
+  "next:seventeen:svt-20261212-macao|ntfy": "2026-12-12T18:05:16Z",
+  "next:seventeen:svt-20261212-macao|pub:radarkpop-seventeen-shows": "2026-12-12T18:05:16Z",
+  "next:seventeen:svt-20261212-macao|foro": "2026-12-12T18:05:16Z",
+  "roster:https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1RPck4zTFRHeDBlb1hJNHV4MnZhWTFJeFdNY1FRaXhyWHlEakplamE5MG5ONEVud0RkazNCSG1wLVE0MEZTWGJqcGdmY0J5VGNj?oc=5|feed": "2026-12-12T18:05:16Z",
+  "roster:https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1RPck4zTFRHeDBlb1hJNHV4MnZhWTFJeFdNY1FRaXhyWHlEakplamE5MG5ONEVud0RkazNCSG1wLVE0MEZTWGJqcGdmY0J5VGNj?oc=5|ntfy": "2026-12-12T18:05:16Z",
+  "roster:https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1RPck4zTFRHeDBlb1hJNHV4MnZhWTFJeFdNY1FRaXhyWHlEakplamE5MG5ONEVud0RkazNCSG1wLVE0MEZTWGJqcGdmY0J5VGNj?oc=5|pub:radarkpop-newjeans-members": "2026-12-12T18:05:16Z",
+  "roster:https://news.google.com/rss/articles/CBMiU0FVX3lxTE5od1RPck4zTFRHeDBlb1hJNHV4MnZhWTFJeFdNY1FRaXhyWHlEakplamE5MG5ONEVud0RkazNCSG1wLVE0MEZTWGJqcGdmY0J5VGNj?oc=5|foro": "2026-12-12T18:05:16Z",
+  "news:885db3ee82a2d4a6|feed": "2026-12-12T18:05:16Z",
+  "news:d3295c690db3e29b|feed": "2026-12-12T18:05:16Z",
+  "news:55a0065f47f392f2|feed": "2026-12-12T18:05:16Z",
+  "news:2770d5361ca786b2|feed": "2026-12-12T18:05:16Z",
+  "news:eefdc45d34deec7c|feed": "2026-12-12T18:05:16Z",
+  "news:324ce4aa0c8798f2|feed": "2026-12-12T18:05:16Z",
+  "news:303cea93e848cd99|feed": "2026-12-12T18:05:16Z",
+  "news:bbb0856d1081c4c4|feed": "2026-12-12T18:05:16Z",
+  "news:60b7aabb89536bdf|feed": "2026-12-12T18:05:16Z",
+  "news:556aed4888e14657|feed": "2026-12-12T18:05:16Z",
+  "news:ba7de8e4192b6afe|feed": "2026-12-12T18:05:16Z",
+  "news:be6d8f40d12b1c35|feed": "2026-12-12T18:05:16Z",
+  "news:0954a300c29c94f5|feed": "2026-12-12T18:05:16Z",
+  "news:b745373b03fcc94d|feed": "2026-12-12T18:05:16Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3651,13 +3651,6 @@
    "c": "Edimburgo",
    "v": "Corn Exchange"
   },
-  "svt-20260314-bangkok-new": {
-   "g": "seventeen",
-   "d": "2026-03-14",
-   "s": "2026-03-14T19:00:00+07:00",
-   "c": "Bangkok",
-   "v": "Suphachalasai Stadium"
-  },
   "svt-20260321-bulacan-new": {
    "g": "seventeen",
    "d": "2026-03-21",
@@ -4129,8 +4122,6 @@
   }
  },
  "news_seen": [
-  "c42a326748bc0ee7",
-  "c4446baeaa683d9d",
   "c45ba227c6ff4e90",
   "c45d6357ec9fa645",
   "c46a5ced8ef218b2",
@@ -4350,6 +4341,7 @@
   "d30557d20c8e11aa",
   "d314e5864d108bb3",
   "d319e8cbb03d8058",
+  "d3295c690db3e29b",
   "d3344b90d3a915f8",
   "d350b6943111e246",
   "d3599eb34b946251",
@@ -4712,6 +4704,7 @@
   "eeb02a951a080561",
   "eedf2a27b41ff9f9",
   "eeef7e5efaf666c7",
+  "eefdc45d34deec7c",
   "ef13ad826bcf7390",
   "ef28705e5a7b737d",
   "ef34cba26af2582b",
@@ -4931,66 +4924,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "billboards",
-    "end",
-    "grossing",
-    "highest",
-    "list",
-    "make",
-    "seventeen",
-    "tours",
-    "twice",
-    "year"
-   ],
-   "t": "2026-12-10T03:18:53Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "bangkok",
-    "butan",
-    "camiseta",
-    "concierto",
-    "famoso",
-    "grupo",
-    "joven",
-    "mundo",
-    "pop",
-    "reina",
-    "sorprende"
-   ],
-   "t": "2026-12-10T03:18:53Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "ano",
-    "cerrar",
-    "llega",
-    "run",
-    "sala",
-    "tour"
-   ],
-   "t": "2026-12-10T03:18:53Z"
-  },
-  {
-   "g": "ateez",
-   "w": [
-    "2020",
-    "fellowship",
-    "imagenes",
-    "map",
-    "seoul",
-    "tour",
-    "treasure",
-    "video",
-    "world"
-   ],
-   "t": "2026-12-10T03:18:53Z"
-  },
   {
    "g": "bts",
    "w": [
