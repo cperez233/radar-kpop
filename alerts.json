@@ -1,6 +1,53 @@
 {
- "updated_at": "2026-12-12T18:03:21Z",
+ "updated_at": "2026-12-13T07:34:23Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "#윤마치 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @MRCHyouregonnaloveme (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "#윤마치 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @MRCHyouregonnaloveme (YouTube)",
+   "when": "2026-12-13T06:00:31Z",
+   "url": "https://www.youtube.com/watch?v=xKWjRSSkrzQ"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "level: extreme #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "level: extreme #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-13T04:00:08Z",
+   "url": "https://www.youtube.com/watch?v=nFtdiHcM-Lg"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "LNGSHOT X BAPE & AAPE | Behind the Scenes (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "LNGSHOT X BAPE & AAPE | Behind the Scenes (YouTube)",
+   "when": "2026-12-13T03:00:01Z",
+   "url": "https://www.youtube.com/watch?v=gGhHVV0Xju0"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "El concierto ARIRANG de BTS impulsa el potencial de gasto turístico de Indonesia en Rp2,8 billones - IDNFinancials (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS's ARIRANG concert boosts Indonesia's tourism spending potential to Rp2.8 trillion - IDNFinancials (Google News)",
+   "when": "2026-12-13T00:00:00Z",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYk5Hb2dnZFQ2c0lkTlZBRUdYbFQ0SzJpdDdKcVNSTmwyNS1JbG5XQ3NfZ29FU05feVhyaEZGT3BuMGNMekNkNUpDSkNqZ29lR0VhWndrNXRGdHdIclpJUmNHR0k1RlBPY3hNRXl2TUVCcHBiSDNkMGNzdnVFMTB2N1hETGZHY0htWGR5eTdwNVlQZDhZMXNBNGxBbmpHRWdXQWRQRDkxR2RRbzZVS1Y3TW56cU5EZHU3R1B3cGJZajY1amhvZ2ZqdmM1cXFic052NWpaQW1wVm04c1dsSS1CdQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "El concierto ARIRANG de BTS impulsa el potencial de gasto turístico de Indonesia en Rp2,8 billones - IDNFinancials (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "next_stop",
    "group": "skz",
@@ -655,50 +702,6 @@
    "body_en": "HAPPY #NI_KI DAY 🥳🎈 #ENHYPEN (YouTube)",
    "when": "2026-12-09T11:53:41Z",
    "url": "https://www.youtube.com/watch?v=VniDmFvbWSI"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "like a destiny ✶⋆. #StrayKids #스트레이키즈 #방찬 #BangChan #아이엔 #I_N #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "like a destiny ✶⋆. #StrayKids #스트레이키즈 #방찬 #BangChan #아이엔 #I_N #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-09T10:59:44Z",
-   "url": "https://www.youtube.com/watch?v=DC5CtlMhktw"
-  },
-  {
-   "type": "arrival",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Llegada reportada: BTS",
-   "body": "Protest Truck For BTS Member Arrives At HYBE — Fans Share Anger (Koreaboo). Lo reporta la prensa, no es confirmación oficial.",
-   "title_en": "Reported arrival: BTS",
-   "body_en": "Protest Truck For BTS Member Arrives At HYBE — Fans Share Anger (Koreaboo). Reported by the press, not an official confirmation.",
-   "when": "2026-12-09T10:50:47Z",
-   "url": "https://www.koreaboo.com/news/protest-truck-bts-member-arrives-hybe-huge-demands/"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "I can take you anywhere you #WannaGo 🕛 #LNGSHOT #SWISH (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "I can take you anywhere you #WannaGo 🕛 #LNGSHOT #SWISH (YouTube)",
-   "when": "2026-12-09T09:00:38Z",
-   "url": "https://www.youtube.com/watch?v=DovanMwR7wo"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "random aura check #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "random aura check #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-09T09:00:22Z",
-   "url": "https://www.youtube.com/watch?v=AyFxI7SG2O0"
   }
  ]
 }

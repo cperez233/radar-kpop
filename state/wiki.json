@@ -50,7 +50,7 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-09T12:04:25Z",
- "last_run": "2026-12-12T17:54:39Z",
+ "last_run": "2026-12-13T07:25:53Z",
  "pages": {
   "Arirang World Tour": {
    "fetched": "2026-12-12T17:54:39Z",
@@ -324,36 +324,9 @@
    "title": "New World Tour"
   },
   "Run It World Tour": {
-   "fetched": "2026-11-25T11:46:15Z",
-   "revid": 1387695285,
+   "fetched": "2026-12-13T07:25:53Z",
+   "revid": 1391238373,
    "rows": [
-    {
-     "cancelled": false,
-     "city": "Tokyo",
-     "city_link": null,
-     "country": "Japan",
-     "date": "2026-11-06",
-     "venue": "Tokyo Dome",
-     "venue_link": "Tokyo Dome"
-    },
-    {
-     "cancelled": false,
-     "city": "Tokyo",
-     "city_link": null,
-     "country": "Japan",
-     "date": "2026-11-07",
-     "venue": "Tokyo Dome",
-     "venue_link": "Tokyo Dome"
-    },
-    {
-     "cancelled": false,
-     "city": "Tokyo",
-     "city_link": null,
-     "country": "Japan",
-     "date": "2026-11-08",
-     "venue": "Tokyo Dome",
-     "venue_link": "Tokyo Dome"
-    },
     {
      "cancelled": false,
      "city": "Hong Kong",

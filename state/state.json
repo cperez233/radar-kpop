@@ -1,17 +1,5 @@
 {
  "sent": {
-  "live:lng-20261028-edinburgh|ntfy": "2026-10-28T18:46:49Z",
-  "live:lng-20261028-edinburgh|pub:radarkpop-lngshot-shows": "2026-10-28T18:46:49Z",
-  "live:lng-20261028-edinburgh|foro": "2026-10-28T18:46:49Z",
-  "news:1c23bb64229573b1|ntfy": "2026-10-28T19:31:14Z",
-  "news:1c23bb64229573b1|pub:radarkpop-bts-news": "2026-10-28T19:31:14Z",
-  "news:1c23bb64229573b1|foro": "2026-10-28T19:31:14Z",
-  "live:bts-20261028-saopaulo|ntfy": "2026-10-28T22:16:28Z",
-  "live:bts-20261028-saopaulo|pub:radarkpop-bts-shows": "2026-10-28T22:16:28Z",
-  "live:bts-20261028-saopaulo|foro": "2026-10-28T22:16:28Z",
-  "official:lngshot:comeback:2026-10-29|ntfy": "2026-10-29T02:01:11Z",
-  "official:lngshot:comeback:2026-10-29|pub:radarkpop-lngshot-music": "2026-10-29T02:01:11Z",
-  "official:lngshot:comeback:2026-10-29|foro": "2026-10-29T02:01:11Z",
   "new:twice:twice-auto-20261114-manila|ntfy": "2026-10-29T08:01:08Z",
   "new:twice:twice-auto-20261114-manila|pub:radarkpop-twice-shows": "2026-10-29T08:01:08Z",
   "new:twice:twice-auto-20261114-manila|pub:radarkpop-pais-filipinas": "2026-10-29T08:01:08Z",
@@ -2913,7 +2901,14 @@
   "news:ba7de8e4192b6afe|feed": "2026-12-12T18:05:16Z",
   "news:be6d8f40d12b1c35|feed": "2026-12-12T18:05:16Z",
   "news:0954a300c29c94f5|feed": "2026-12-12T18:05:16Z",
-  "news:b745373b03fcc94d|feed": "2026-12-12T18:05:16Z"
+  "news:b745373b03fcc94d|feed": "2026-12-12T18:05:16Z",
+  "news:89a6a4d0d48f07a7|feed": "2026-12-13T07:36:36Z",
+  "news:89a6a4d0d48f07a7|ntfy": "2026-12-13T07:36:36Z",
+  "news:89a6a4d0d48f07a7|pub:radarkpop-bts-news": "2026-12-13T07:36:36Z",
+  "news:89a6a4d0d48f07a7|foro": "2026-12-13T07:36:36Z",
+  "news:b41569b145f3db31|feed": "2026-12-13T07:36:36Z",
+  "news:53b5c777c9623c88|feed": "2026-12-13T07:36:36Z",
+  "news:78b2122bc0613467|feed": "2026-12-13T07:36:36Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4927,107 +4922,6 @@
   {
    "g": "bts",
    "w": [
-    "586",
-    "anual",
-    "billboard",
-    "giras",
-    "historico",
-    "lidera",
-    "millones",
-    "ranking",
-    "record",
-    "rompe",
-    "usd"
-   ],
-   "t": "2026-12-10T18:30:00Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "586",
-    "cifra",
-    "dolares",
-    "gira",
-    "grupo",
-    "millones",
-    "record",
-    "suma",
-    "surcoreano"
-   ],
-   "t": "2026-12-10T18:30:00Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "celebra",
-    "concierto",
-    "cumpleanos",
-    "espectacular",
-    "espectaculo",
-    "feliz",
-    "fiesta",
-    "jin",
-    "mundial",
-    "numero",
-    "ofrece",
-    "quiero",
-    "siluetas",
-    "tailandia",
-    "vivo"
-   ],
-   "t": "2026-12-10T18:30:00Z"
-  },
-  {
-   "g": "seventeen",
-   "w": [
-    "2026",
-    "kinoafisha",
-    "pelicula",
-    "portal",
-    "posters",
-    "tour",
-    "world"
-   ],
-   "t": "2026-12-10T18:30:00Z"
-  },
-  {
-   "g": "newjeans",
-   "w": [
-    "2027",
-    "album",
-    "dos",
-    "grupo",
-    "integrantes",
-    "nuevo",
-    "regresara",
-    "solo"
-   ],
-   "t": "2026-12-10T18:30:00Z"
-  },
-  {
-   "g": "newjeans",
-   "w": [
-    "actuacion",
-    "ano",
-    "completo",
-    "confirma",
-    "dedicara",
-    "hani",
-    "hora",
-    "minji",
-    "mitad",
-    "primera",
-    "proximo",
-    "regreso",
-    "solista",
-    "texto",
-    "ultima"
-   ],
-   "t": "2026-12-10T18:30:00Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "2026",
     "exitosa",
     "gira",
@@ -5124,6 +5018,66 @@
     "tras"
    ],
    "t": "2026-12-12T02:54:39Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "billones",
+    "concierto",
+    "gasto",
+    "impulsa",
+    "indonesia",
+    "potencial",
+    "rp2",
+    "turistico"
+   ],
+   "t": "2026-12-13T07:34:23Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "586",
+    "anual",
+    "billboard",
+    "giras",
+    "historico",
+    "lidera",
+    "millones",
+    "ranking",
+    "record",
+    "rompe",
+    "usd"
+   ],
+   "t": "2026-12-13T07:34:23Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "586",
+    "cifra",
+    "dolares",
+    "gira",
+    "grupo",
+    "millones",
+    "record",
+    "suma",
+    "surcoreano"
+   ],
+   "t": "2026-12-13T07:34:23Z"
+  },
+  {
+   "g": "seventeen",
+   "w": [
+    "2026",
+    "kinoafisha",
+    "pelicula",
+    "portal",
+    "posters",
+    "tour",
+    "world"
+   ],
+   "t": "2026-12-13T07:34:23Z"
   }
  ],
  "discord_threads": {
