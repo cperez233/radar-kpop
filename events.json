@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:25:53Z",
+  "updated_at": "2026-12-13T23:01:43Z",
   "sources": [
     {
       "name": "Live Nation (BTS)",
@@ -408,7 +408,7 @@
           "src": "https://en.wikipedia.org/wiki/Arirang_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki"
         },
         {
@@ -425,7 +425,7 @@
           "tm_name": "BTS WORLD TOUR 'ARIRANG' IN MELBOURNE",
           "onsale": "2026-06-04T00:00:00Z",
           "verified_by": "wiki",
-          "verified_at": "2026-12-13T07:25:53Z"
+          "verified_at": "2026-12-13T23:01:43Z"
         },
         {
           "id": "bts-20270212-melbourne",
@@ -562,8 +562,152 @@
           "src": "https://en.wikipedia.org/wiki/Arirang_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki"
+        },
+        {
+          "id": "bts-wiki-20270327-sapporo",
+          "local_date": "2027-03-27",
+          "start": "2027-03-27T18:00:00+09:00",
+          "city": "Sapporo",
+          "country": "Japón",
+          "venue": "Daiwa House Premist Dome",
+          "lat": 43.0618,
+          "lon": 141.3545,
+          "status": "anunciado",
+          "source": "wiki",
+          "src": "https://en.wikipedia.org/wiki/Arirang_World_Tour",
+          "src_kind": "wiki",
+          "time_tbd": true,
+          "verified_at": "2026-12-13T23:01:43Z"
+        },
+        {
+          "id": "bts-wiki-20270328-sapporo",
+          "local_date": "2027-03-28",
+          "start": "2027-03-28T18:00:00+09:00",
+          "city": "Sapporo",
+          "country": "Japón",
+          "venue": "Daiwa House Premist Dome",
+          "lat": 43.0618,
+          "lon": 141.3545,
+          "status": "anunciado",
+          "source": "wiki",
+          "src": "https://en.wikipedia.org/wiki/Arirang_World_Tour",
+          "src_kind": "wiki",
+          "time_tbd": true,
+          "verified_at": "2026-12-13T23:01:43Z"
+        },
+        {
+          "id": "bts-wiki-20270408-tokio",
+          "local_date": "2027-04-08",
+          "start": "2027-04-08T18:00:00+09:00",
+          "city": "Tokio",
+          "country": "Japón",
+          "venue": "MUFG Stadium",
+          "lat": 35.6762,
+          "lon": 139.6503,
+          "status": "anunciado",
+          "source": "wiki",
+          "src": "https://en.wikipedia.org/wiki/Arirang_World_Tour",
+          "src_kind": "wiki",
+          "time_tbd": true,
+          "verified_at": "2026-12-13T23:01:43Z"
+        },
+        {
+          "id": "bts-wiki-20270410-tokio",
+          "local_date": "2027-04-10",
+          "start": "2027-04-10T18:00:00+09:00",
+          "city": "Tokio",
+          "country": "Japón",
+          "venue": "MUFG Stadium",
+          "lat": 35.6762,
+          "lon": 139.6503,
+          "status": "anunciado",
+          "source": "wiki",
+          "src": "https://en.wikipedia.org/wiki/Arirang_World_Tour",
+          "src_kind": "wiki",
+          "time_tbd": true,
+          "verified_at": "2026-12-13T23:01:43Z"
+        },
+        {
+          "id": "bts-wiki-20270411-tokio",
+          "local_date": "2027-04-11",
+          "start": "2027-04-11T18:00:00+09:00",
+          "city": "Tokio",
+          "country": "Japón",
+          "venue": "MUFG Stadium",
+          "lat": 35.6762,
+          "lon": 139.6503,
+          "status": "anunciado",
+          "source": "wiki",
+          "src": "https://en.wikipedia.org/wiki/Arirang_World_Tour",
+          "src_kind": "wiki",
+          "time_tbd": true,
+          "verified_at": "2026-12-13T23:01:43Z"
+        },
+        {
+          "id": "bts-wiki-20270424-tokio",
+          "local_date": "2027-04-24",
+          "start": "2027-04-24T18:00:00+09:00",
+          "city": "Tokio",
+          "country": "Japón",
+          "venue": "MUFG Stadium",
+          "lat": 35.6762,
+          "lon": 139.6503,
+          "status": "anunciado",
+          "source": "wiki",
+          "src": "https://en.wikipedia.org/wiki/Arirang_World_Tour",
+          "src_kind": "wiki",
+          "time_tbd": true,
+          "verified_at": "2026-12-13T23:01:43Z"
+        },
+        {
+          "id": "bts-wiki-20270425-tokio",
+          "local_date": "2027-04-25",
+          "start": "2027-04-25T18:00:00+09:00",
+          "city": "Tokio",
+          "country": "Japón",
+          "venue": "MUFG Stadium",
+          "lat": 35.6762,
+          "lon": 139.6503,
+          "status": "anunciado",
+          "source": "wiki",
+          "src": "https://en.wikipedia.org/wiki/Arirang_World_Tour",
+          "src_kind": "wiki",
+          "time_tbd": true,
+          "verified_at": "2026-12-13T23:01:43Z"
+        },
+        {
+          "id": "bts-wiki-20270427-tokio",
+          "local_date": "2027-04-27",
+          "start": "2027-04-27T18:00:00+09:00",
+          "city": "Tokio",
+          "country": "Japón",
+          "venue": "MUFG Stadium",
+          "lat": 35.6762,
+          "lon": 139.6503,
+          "status": "anunciado",
+          "source": "wiki",
+          "src": "https://en.wikipedia.org/wiki/Arirang_World_Tour",
+          "src_kind": "wiki",
+          "time_tbd": true,
+          "verified_at": "2026-12-13T23:01:43Z"
+        },
+        {
+          "id": "bts-wiki-20270428-tokio",
+          "local_date": "2027-04-28",
+          "start": "2027-04-28T18:00:00+09:00",
+          "city": "Tokio",
+          "country": "Japón",
+          "venue": "MUFG Stadium",
+          "lat": 35.6762,
+          "lon": 139.6503,
+          "status": "anunciado",
+          "source": "wiki",
+          "src": "https://en.wikipedia.org/wiki/Arirang_World_Tour",
+          "src_kind": "wiki",
+          "time_tbd": true,
+          "verified_at": "2026-12-13T23:01:43Z"
         }
       ],
       "watch_en": [],
@@ -804,7 +948,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki"
         },
         {
@@ -821,7 +965,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki"
         },
         {
@@ -866,7 +1010,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-09-02T02:00:00Z"
         },
@@ -898,7 +1042,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki"
         },
         {
@@ -915,7 +1059,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki"
         },
         {
@@ -932,7 +1076,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki"
         },
         {
@@ -949,7 +1093,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki"
         },
         {
@@ -966,7 +1110,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T23:00:00Z"
         },
@@ -984,7 +1128,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T23:00:00Z"
         },
@@ -1033,7 +1177,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T23:00:00Z"
         },
@@ -1051,7 +1195,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T23:00:00Z"
         },
@@ -1069,7 +1213,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T21:00:00Z"
         },
@@ -1087,7 +1231,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T21:00:00Z"
         },
@@ -1105,7 +1249,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T20:00:00Z"
         },
@@ -1123,7 +1267,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T20:00:00Z"
         },
@@ -1141,7 +1285,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T20:00:00Z"
         },
@@ -1159,7 +1303,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T21:00:00Z"
         },
@@ -1195,7 +1339,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T20:00:00Z"
         },
@@ -1213,7 +1357,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T20:00:00Z"
         },
@@ -1231,7 +1375,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T20:00:00Z"
         },
@@ -1249,7 +1393,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki"
         },
         {
@@ -1297,7 +1441,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T15:00:00Z"
         },
@@ -1315,7 +1459,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T15:00:00Z"
         },
@@ -1333,7 +1477,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T14:00:00Z"
         },
@@ -1383,7 +1527,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T14:00:00Z"
         },
@@ -1401,7 +1545,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T14:00:00Z"
         },
@@ -1419,7 +1563,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki",
           "onsale": "2026-11-19T14:00:00Z"
         },
@@ -1469,7 +1613,7 @@
           "src": "https://en.wikipedia.org/wiki/Run_It_World_Tour",
           "src_kind": "wiki",
           "time_tbd": true,
-          "verified_at": "2026-12-13T07:25:53Z",
+          "verified_at": "2026-12-13T23:01:43Z",
           "verified_by": "wiki"
         }
       ],

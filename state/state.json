@@ -1,21 +1,5 @@
 {
  "sent": {
-  "new:twice:twice-auto-20261114-manila|ntfy": "2026-10-29T08:01:08Z",
-  "new:twice:twice-auto-20261114-manila|pub:radarkpop-twice-shows": "2026-10-29T08:01:08Z",
-  "new:twice:twice-auto-20261114-manila|pub:radarkpop-pais-filipinas": "2026-10-29T08:01:08Z",
-  "new:twice:twice-auto-20261114-manila|foro": "2026-10-29T08:01:08Z",
-  "official:cortis:tour:2026-10-29|ntfy": "2026-10-29T12:04:35Z",
-  "official:cortis:tour:2026-10-29|pub:radarkpop-cortis-shows": "2026-10-29T12:04:35Z",
-  "official:cortis:tour:2026-10-29|foro": "2026-10-29T12:04:35Z",
-  "official:ateez:comeback:2026-10-29|ntfy": "2026-10-29T15:01:28Z",
-  "official:ateez:comeback:2026-10-29|pub:radarkpop-ateez-music": "2026-10-29T15:01:28Z",
-  "official:ateez:comeback:2026-10-29|foro": "2026-10-29T15:01:28Z",
-  "news:0220870fb15af8d6|ntfy": "2026-10-29T17:16:23Z",
-  "news:0220870fb15af8d6|pub:radarkpop-ateez-news": "2026-10-29T17:16:23Z",
-  "news:0220870fb15af8d6|foro": "2026-10-29T17:16:23Z",
-  "roster:https://news.google.com/rss/articles/CBMic0FVX3lxTE5PY3hYajdwcDBmUVFXVVFyb0VaTW1aUElKZ2NaZVJWMGdIUi1oUXJWbkJVV3g4ZnJLd2NXS2M1XzhENUJNUTBLNzlmUXlKY2EwR3RlMzNpNnVOTGhBOXU3Nko2ZG5BN1A2NDFkNUlGMzU3RzA?oc=5|ntfy": "2026-10-29T21:46:54Z",
-  "roster:https://news.google.com/rss/articles/CBMic0FVX3lxTE5PY3hYajdwcDBmUVFXVVFyb0VaTW1aUElKZ2NaZVJWMGdIUi1oUXJWbkJVV3g4ZnJLd2NXS2M1XzhENUJNUTBLNzlmUXlKY2EwR3RlMzNpNnVOTGhBOXU3Nko2ZG5BN1A2NDFkNUlGMzU3RzA?oc=5|pub:radarkpop-newjeans-members": "2026-10-29T21:46:54Z",
-  "roster:https://news.google.com/rss/articles/CBMic0FVX3lxTE5PY3hYajdwcDBmUVFXVVFyb0VaTW1aUElKZ2NaZVJWMGdIUi1oUXJWbkJVV3g4ZnJLd2NXS2M1XzhENUJNUTBLNzlmUXlKY2EwR3RlMzNpNnVOTGhBOXU3Nko2ZG5BN1A2NDFkNUlGMzU3RzA?oc=5|foro": "2026-10-29T21:46:54Z",
   "official:ateez:comeback:2026-10-30|ntfy": "2026-10-30T07:46:40Z",
   "official:ateez:comeback:2026-10-30|pub:radarkpop-ateez-music": "2026-10-30T07:46:40Z",
   "official:ateez:comeback:2026-10-30|foro": "2026-10-30T07:46:40Z",
@@ -2908,7 +2892,33 @@
   "news:89a6a4d0d48f07a7|foro": "2026-12-13T07:36:36Z",
   "news:b41569b145f3db31|feed": "2026-12-13T07:36:36Z",
   "news:53b5c777c9623c88|feed": "2026-12-13T07:36:36Z",
-  "news:78b2122bc0613467|feed": "2026-12-13T07:36:36Z"
+  "news:78b2122bc0613467|feed": "2026-12-13T07:36:36Z",
+  "new:bts:bts-wiki-20270327-sapporo|feed": "2026-12-13T23:12:01Z",
+  "new:bts:bts-wiki-20270327-sapporo|ntfy": "2026-12-13T23:12:01Z",
+  "new:bts:bts-wiki-20270327-sapporo|pub:radarkpop-bts-shows": "2026-12-13T23:12:01Z",
+  "new:bts:bts-wiki-20270327-sapporo|pub:radarkpop-pais-japon": "2026-12-13T23:12:01Z",
+  "new:bts:bts-wiki-20270327-sapporo|foro": "2026-12-13T23:12:01Z",
+  "new:bts:bts-wiki-20270408-tokio|feed": "2026-12-13T23:12:01Z",
+  "new:bts:bts-wiki-20270408-tokio|ntfy": "2026-12-13T23:12:01Z",
+  "new:bts:bts-wiki-20270408-tokio|pub:radarkpop-bts-shows": "2026-12-13T23:12:01Z",
+  "new:bts:bts-wiki-20270408-tokio|pub:radarkpop-pais-japon": "2026-12-13T23:12:01Z",
+  "new:bts:bts-wiki-20270408-tokio|foro": "2026-12-13T23:12:01Z",
+  "next:bts:bts-20261213-kualalumpur|feed": "2026-12-13T23:12:01Z",
+  "next:bts:bts-20261213-kualalumpur|ntfy": "2026-12-13T23:12:01Z",
+  "next:bts:bts-20261213-kualalumpur|pub:radarkpop-bts-shows": "2026-12-13T23:12:01Z",
+  "next:bts:bts-20261213-kualalumpur|foro": "2026-12-13T23:12:01Z",
+  "news:9a5887260d0d33a3|feed": "2026-12-13T23:12:01Z",
+  "news:9a5887260d0d33a3|ntfy": "2026-12-13T23:12:01Z",
+  "news:9a5887260d0d33a3|pub:radarkpop-bts-news": "2026-12-13T23:12:01Z",
+  "news:9a5887260d0d33a3|foro": "2026-12-13T23:12:01Z",
+  "news:38cdda8fe462a265|feed": "2026-12-13T23:12:01Z",
+  "news:38cdda8fe462a265|ntfy": "2026-12-13T23:12:01Z",
+  "news:38cdda8fe462a265|pub:radarkpop-bts-news": "2026-12-13T23:12:01Z",
+  "news:38cdda8fe462a265|foro": "2026-12-13T23:12:01Z",
+  "news:7165a271ad964593|feed": "2026-12-13T23:12:01Z",
+  "news:1a7486a102301d06|feed": "2026-12-13T23:12:01Z",
+  "news:735b61f556cee4e7|feed": "2026-12-13T23:12:01Z",
+  "news:9ca6e7fa260dd7a5|feed": "2026-12-13T23:12:01Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3155,6 +3165,69 @@
    "s": "2027-03-16T18:00:00+08:00",
    "c": "Manila",
    "v": "Philippine Sports Stadium"
+  },
+  "bts-wiki-20270327-sapporo": {
+   "g": "bts",
+   "d": "2027-03-27",
+   "s": "2027-03-27T18:00:00+09:00",
+   "c": "Sapporo",
+   "v": "Daiwa House Premist Dome"
+  },
+  "bts-wiki-20270328-sapporo": {
+   "g": "bts",
+   "d": "2027-03-28",
+   "s": "2027-03-28T18:00:00+09:00",
+   "c": "Sapporo",
+   "v": "Daiwa House Premist Dome"
+  },
+  "bts-wiki-20270408-tokio": {
+   "g": "bts",
+   "d": "2027-04-08",
+   "s": "2027-04-08T18:00:00+09:00",
+   "c": "Tokio",
+   "v": "MUFG Stadium"
+  },
+  "bts-wiki-20270410-tokio": {
+   "g": "bts",
+   "d": "2027-04-10",
+   "s": "2027-04-10T18:00:00+09:00",
+   "c": "Tokio",
+   "v": "MUFG Stadium"
+  },
+  "bts-wiki-20270411-tokio": {
+   "g": "bts",
+   "d": "2027-04-11",
+   "s": "2027-04-11T18:00:00+09:00",
+   "c": "Tokio",
+   "v": "MUFG Stadium"
+  },
+  "bts-wiki-20270424-tokio": {
+   "g": "bts",
+   "d": "2027-04-24",
+   "s": "2027-04-24T18:00:00+09:00",
+   "c": "Tokio",
+   "v": "MUFG Stadium"
+  },
+  "bts-wiki-20270425-tokio": {
+   "g": "bts",
+   "d": "2027-04-25",
+   "s": "2027-04-25T18:00:00+09:00",
+   "c": "Tokio",
+   "v": "MUFG Stadium"
+  },
+  "bts-wiki-20270427-tokio": {
+   "g": "bts",
+   "d": "2027-04-27",
+   "s": "2027-04-27T18:00:00+09:00",
+   "c": "Tokio",
+   "v": "MUFG Stadium"
+  },
+  "bts-wiki-20270428-tokio": {
+   "g": "bts",
+   "d": "2027-04-28",
+   "s": "2027-04-28T18:00:00+09:00",
+   "c": "Tokio",
+   "v": "MUFG Stadium"
   },
   "skz-20260919-osaka": {
    "g": "skz",
@@ -4922,79 +4995,6 @@
   {
    "g": "bts",
    "w": [
-    "2026",
-    "exitosa",
-    "gira",
-    "mundial",
-    "record",
-    "rompe"
-   ],
-   "t": "2026-12-11T09:32:23Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "2026",
-    "actores",
-    "equipo",
-    "kinoafisha",
-    "live",
-    "pelicula",
-    "reparto",
-    "rodaje",
-    "tour",
-    "viewing",
-    "world"
-   ],
-   "t": "2026-12-11T09:32:23Z"
-  },
-  {
-   "g": "enhypen",
-   "w": [
-    "2026",
-    "actores",
-    "blood",
-    "equipo",
-    "kinoafisha",
-    "pelicula",
-    "reparto",
-    "rodaje",
-    "saga",
-    "tour",
-    "world"
-   ],
-   "t": "2026-12-11T09:32:23Z"
-  },
-  {
-   "g": "newjeans",
-   "w": [
-    "2027",
-    "album",
-    "duo",
-    "nuevo",
-    "vuelven"
-   ],
-   "t": "2026-12-11T09:32:23Z"
-  },
-  {
-   "g": "ateez",
-   "w": [
-    "2024",
-    "actores",
-    "cines",
-    "hacia",
-    "luz",
-    "papeles",
-    "poder",
-    "tour",
-    "voluntad",
-    "world"
-   ],
-   "t": "2026-12-11T09:32:23Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "establece",
     "giras",
     "historia",
@@ -5078,6 +5078,59 @@
     "world"
    ],
    "t": "2026-12-13T07:34:23Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "anuncia",
+    "arirang",
+    "conciertos",
+    "fechas",
+    "gira",
+    "habra",
+    "japon",
+    "mexico",
+    "nueve"
+   ],
+   "t": "2026-12-13T23:10:11Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "bateria",
+    "caos",
+    "concierto",
+    "cuando",
+    "desato",
+    "entre",
+    "exploto",
+    "externa",
+    "publico"
+   ],
+   "t": "2026-12-13T23:10:11Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2026",
+    "exitosa",
+    "gira",
+    "mundial",
+    "record",
+    "rompe"
+   ],
+   "t": "2026-12-13T23:10:11Z"
+  },
+  {
+   "g": "newjeans",
+   "w": [
+    "2027",
+    "album",
+    "duo",
+    "nuevo",
+    "regresa"
+   ],
+   "t": "2026-12-13T23:10:11Z"
   }
  ],
  "discord_threads": {

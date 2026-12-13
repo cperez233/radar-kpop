@@ -50,11 +50,11 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-09T12:04:25Z",
- "last_run": "2026-12-13T07:25:53Z",
+ "last_run": "2026-12-13T23:01:43Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-12-12T17:54:39Z",
-   "revid": 1391143408,
+   "fetched": "2026-12-13T23:01:43Z",
+   "revid": 1391369237,
    "rows": [
     {
      "cancelled": false,
@@ -289,13 +289,94 @@
      "date": "2027-03-16",
      "venue": "Philippine Sports Stadium",
      "venue_link": "Philippine Sports Stadium"
+    },
+    {
+     "cancelled": false,
+     "city": "Sapporo",
+     "city_link": "Sapporo",
+     "country": "Japan",
+     "date": "2027-03-27",
+     "venue": "Daiwa House Premist Dome",
+     "venue_link": "Sapporo Dome"
+    },
+    {
+     "cancelled": false,
+     "city": "Sapporo",
+     "city_link": "Sapporo",
+     "country": "Japan",
+     "date": "2027-03-28",
+     "venue": "Daiwa House Premist Dome",
+     "venue_link": "Sapporo Dome"
+    },
+    {
+     "cancelled": false,
+     "city": "Tokyo",
+     "city_link": null,
+     "country": "Japan",
+     "date": "2027-04-08",
+     "venue": "MUFG Stadium",
+     "venue_link": "Japan National Stadium"
+    },
+    {
+     "cancelled": false,
+     "city": "Tokyo",
+     "city_link": null,
+     "country": "Japan",
+     "date": "2027-04-10",
+     "venue": "MUFG Stadium",
+     "venue_link": "Japan National Stadium"
+    },
+    {
+     "cancelled": false,
+     "city": "Tokyo",
+     "city_link": null,
+     "country": "Japan",
+     "date": "2027-04-11",
+     "venue": "MUFG Stadium",
+     "venue_link": "Japan National Stadium"
+    },
+    {
+     "cancelled": false,
+     "city": "Tokyo",
+     "city_link": null,
+     "country": "Japan",
+     "date": "2027-04-24",
+     "venue": "MUFG Stadium",
+     "venue_link": "Japan National Stadium"
+    },
+    {
+     "cancelled": false,
+     "city": "Tokyo",
+     "city_link": null,
+     "country": "Japan",
+     "date": "2027-04-25",
+     "venue": "MUFG Stadium",
+     "venue_link": "Japan National Stadium"
+    },
+    {
+     "cancelled": false,
+     "city": "Tokyo",
+     "city_link": null,
+     "country": "Japan",
+     "date": "2027-04-27",
+     "venue": "MUFG Stadium",
+     "venue_link": "Japan National Stadium"
+    },
+    {
+     "cancelled": false,
+     "city": "Tokyo",
+     "city_link": null,
+     "country": "Japan",
+     "date": "2027-04-28",
+     "venue": "MUFG Stadium",
+     "venue_link": "Japan National Stadium"
     }
    ],
    "title": "Arirang World Tour"
   },
   "Cortis": {
-   "fetched": "2026-12-07T12:57:27Z",
-   "revid": 1390089944,
+   "fetched": "2026-12-13T23:01:43Z",
+   "revid": 1391321248,
    "rows": [],
    "title": "Cortis"
   },
