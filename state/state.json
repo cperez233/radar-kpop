@@ -1,17 +1,5 @@
 {
  "sent": {
-  "official:ateez:comeback:2026-10-30|ntfy": "2026-10-30T07:46:40Z",
-  "official:ateez:comeback:2026-10-30|pub:radarkpop-ateez-music": "2026-10-30T07:46:40Z",
-  "official:ateez:comeback:2026-10-30|foro": "2026-10-30T07:46:40Z",
-  "news:a66ab1334967daf9|ntfy": "2026-10-30T09:16:18Z",
-  "news:a66ab1334967daf9|pub:radarkpop-bts-news": "2026-10-30T09:16:18Z",
-  "news:a66ab1334967daf9|foro": "2026-10-30T09:16:18Z",
-  "live:svt-20261030-incheon|ntfy": "2026-10-30T10:16:45Z",
-  "live:svt-20261030-incheon|pub:radarkpop-seventeen-shows": "2026-10-30T10:16:45Z",
-  "live:svt-20261030-incheon|foro": "2026-10-30T10:16:45Z",
-  "official:lngshot:comeback:2026-10-30|ntfy": "2026-10-30T10:31:08Z",
-  "official:lngshot:comeback:2026-10-30|pub:radarkpop-lngshot-music": "2026-10-30T10:31:08Z",
-  "official:lngshot:comeback:2026-10-30|foro": "2026-10-30T10:31:08Z",
   "official:twice:comeback:2026-10-30|ntfy": "2026-10-30T13:01:14Z",
   "official:twice:comeback:2026-10-30|pub:radarkpop-twice-music": "2026-10-30T13:01:14Z",
   "official:twice:comeback:2026-10-30|foro": "2026-10-30T13:01:14Z",
@@ -2918,7 +2906,19 @@
   "news:7165a271ad964593|feed": "2026-12-13T23:12:01Z",
   "news:1a7486a102301d06|feed": "2026-12-13T23:12:01Z",
   "news:735b61f556cee4e7|feed": "2026-12-13T23:12:01Z",
-  "news:9ca6e7fa260dd7a5|feed": "2026-12-13T23:12:01Z"
+  "news:9ca6e7fa260dd7a5|feed": "2026-12-13T23:12:01Z",
+  "news:7ca9a4ab21704dfe|feed": "2026-12-14T10:57:30Z",
+  "news:7ca9a4ab21704dfe|ntfy": "2026-12-14T10:57:30Z",
+  "news:7ca9a4ab21704dfe|pub:radarkpop-bts-news": "2026-12-14T10:57:30Z",
+  "news:7ca9a4ab21704dfe|foro": "2026-12-14T10:57:30Z",
+  "news:a59e78d6e4b9ac2d|feed": "2026-12-14T10:57:30Z",
+  "news:a59e78d6e4b9ac2d|ntfy": "2026-12-14T10:57:30Z",
+  "news:a59e78d6e4b9ac2d|pub:radarkpop-bts-news": "2026-12-14T10:57:30Z",
+  "news:a59e78d6e4b9ac2d|foro": "2026-12-14T10:57:30Z",
+  "news:51a6b958ab72a280|feed": "2026-12-14T10:57:30Z",
+  "news:375b2716a017cc43|feed": "2026-12-14T10:57:30Z",
+  "news:64f6ab4f34c07dfd|feed": "2026-12-14T10:57:30Z",
+  "news:9d7ff57235c56099|feed": "2026-12-14T10:57:30Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4190,7 +4190,6 @@
   }
  },
  "news_seen": [
-  "c45ba227c6ff4e90",
   "c45d6357ec9fa645",
   "c46a5ced8ef218b2",
   "c46b4856bcb730fc",
@@ -4823,6 +4822,7 @@
   "f2f080fbd61c201f",
   "f31a5bf8e2d1290e",
   "f3274a02a84e5647",
+  "f331a7a87339f03a",
   "f33a32af7da766a8",
   "f3623c162d378aaf",
   "f37b4482a50c8032",
@@ -4995,33 +4995,6 @@
   {
    "g": "bts",
    "w": [
-    "establece",
-    "giras",
-    "historia",
-    "ingresos",
-    "mayor",
-    "record"
-   ],
-   "t": "2026-12-12T02:54:39Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "aqui",
-    "chile",
-    "conciertos",
-    "escribio",
-    "estamos",
-    "hope",
-    "llego",
-    "peru",
-    "tras"
-   ],
-   "t": "2026-12-12T02:54:39Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "arirang",
     "billones",
     "concierto",
@@ -5131,6 +5104,39 @@
     "regresa"
    ],
    "t": "2026-12-13T23:10:11Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "000",
+    "alcanza",
+    "alta",
+    "asistentes",
+    "cifra",
+    "coldplay",
+    "concierto",
+    "eyes",
+    "historica",
+    "malasia",
+    "record",
+    "supera"
+   ],
+   "t": "2026-12-14T10:55:18Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2018",
+    "actores",
+    "love",
+    "personajes",
+    "reparto",
+    "seoul",
+    "tour",
+    "world",
+    "yourself"
+   ],
+   "t": "2026-12-14T10:55:18Z"
   }
  ],
  "discord_threads": {
