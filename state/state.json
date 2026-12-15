@@ -1,20 +1,5 @@
 {
  "sent": {
-  "official:twice:comeback:2026-10-30|ntfy": "2026-10-30T13:01:14Z",
-  "official:twice:comeback:2026-10-30|pub:radarkpop-twice-music": "2026-10-30T13:01:14Z",
-  "official:twice:comeback:2026-10-30|foro": "2026-10-30T13:01:14Z",
-  "news:f7756ab99bb704fe|ntfy": "2026-10-30T21:46:33Z",
-  "news:f7756ab99bb704fe|pub:radarkpop-bts-news": "2026-10-30T21:46:33Z",
-  "news:f7756ab99bb704fe|foro": "2026-10-30T21:46:33Z",
-  "live:bts-20261030-saopaulo|ntfy": "2026-10-30T22:16:29Z",
-  "live:bts-20261030-saopaulo|pub:radarkpop-bts-shows": "2026-10-30T22:16:29Z",
-  "live:bts-20261030-saopaulo|foro": "2026-10-30T22:16:29Z",
-  "official:ateez:comeback:2026-10-31|ntfy": "2026-10-31T00:01:17Z",
-  "official:ateez:comeback:2026-10-31|pub:radarkpop-ateez-music": "2026-10-31T00:01:17Z",
-  "official:ateez:comeback:2026-10-31|foro": "2026-10-31T00:01:17Z",
-  "official:lngshot:comeback:2026-10-31|ntfy": "2026-10-31T06:16:23Z",
-  "official:lngshot:comeback:2026-10-31|pub:radarkpop-lngshot-music": "2026-10-31T06:16:23Z",
-  "official:lngshot:comeback:2026-10-31|foro": "2026-10-31T06:16:23Z",
   "official:cortis:tour:2026-10-31|ntfy": "2026-10-31T12:01:07Z",
   "official:cortis:tour:2026-10-31|pub:radarkpop-cortis-shows": "2026-10-31T12:01:07Z",
   "official:cortis:tour:2026-10-31|foro": "2026-10-31T12:01:07Z",
@@ -2918,7 +2903,28 @@
   "news:51a6b958ab72a280|feed": "2026-12-14T10:57:30Z",
   "news:375b2716a017cc43|feed": "2026-12-14T10:57:30Z",
   "news:64f6ab4f34c07dfd|feed": "2026-12-14T10:57:30Z",
-  "news:9d7ff57235c56099|feed": "2026-12-14T10:57:30Z"
+  "news:9d7ff57235c56099|feed": "2026-12-14T10:57:30Z",
+  "news:7fbcc7efd17a4a07|feed": "2026-12-15T08:36:28Z",
+  "news:7fbcc7efd17a4a07|ntfy": "2026-12-15T08:36:28Z",
+  "news:7fbcc7efd17a4a07|pub:radarkpop-bts-news": "2026-12-15T08:36:28Z",
+  "news:7fbcc7efd17a4a07|foro": "2026-12-15T08:36:28Z",
+  "news:135cfaf7b5267bae|feed": "2026-12-15T08:36:28Z",
+  "news:135cfaf7b5267bae|ntfy": "2026-12-15T08:36:28Z",
+  "news:135cfaf7b5267bae|pub:radarkpop-bts-news": "2026-12-15T08:36:28Z",
+  "news:135cfaf7b5267bae|foro": "2026-12-15T08:36:28Z",
+  "news:719ac02f1563a897|feed": "2026-12-15T08:36:28Z",
+  "news:719ac02f1563a897|ntfy": "2026-12-15T08:36:28Z",
+  "news:719ac02f1563a897|pub:radarkpop-skz-news": "2026-12-15T08:36:28Z",
+  "news:719ac02f1563a897|foro": "2026-12-15T08:36:28Z",
+  "news:a05fa14fd0cf0696|feed": "2026-12-15T08:36:28Z",
+  "news:0a5c656f812c7ca9|feed": "2026-12-15T08:36:28Z",
+  "news:cb72a9c7c65fe215|feed": "2026-12-15T08:36:28Z",
+  "news:3cf42604ff29cd48|feed": "2026-12-15T08:36:28Z",
+  "news:bf08a732fd856fc2|feed": "2026-12-15T08:36:28Z",
+  "news:ef40d6d7d1fcfc40|feed": "2026-12-15T08:36:28Z",
+  "news:6e870728069ff5df|feed": "2026-12-15T08:36:28Z",
+  "news:7e0d447887e0f709|feed": "2026-12-15T08:36:28Z",
+  "news:b346b1b69c263939|feed": "2026-12-15T08:36:28Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4190,8 +4196,6 @@
   }
  },
  "news_seen": [
-  "c45d6357ec9fa645",
-  "c46a5ced8ef218b2",
   "c46b4856bcb730fc",
   "c47b5098f6e91482",
   "c48e72c2b966f72a",
@@ -4292,6 +4296,7 @@
   "cb2b13f0320e4669",
   "cb31ce51b1ba4c7d",
   "cb4c44ad99355366",
+  "cb72a9c7c65fe215",
   "cb9aee1abb461146",
   "cb9b2f20a900554f",
   "cbd353a6d385ec0a",
@@ -4776,6 +4781,7 @@
   "ef28705e5a7b737d",
   "ef34cba26af2582b",
   "ef3bc859f6c87e5c",
+  "ef40d6d7d1fcfc40",
   "ef5b4ad702a7ab39",
   "ef8a04922b8cb598",
   "ef8b90607c7d8228",
@@ -4995,66 +5001,6 @@
   {
    "g": "bts",
    "w": [
-    "arirang",
-    "billones",
-    "concierto",
-    "gasto",
-    "impulsa",
-    "indonesia",
-    "potencial",
-    "rp2",
-    "turistico"
-   ],
-   "t": "2026-12-13T07:34:23Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "586",
-    "anual",
-    "billboard",
-    "giras",
-    "historico",
-    "lidera",
-    "millones",
-    "ranking",
-    "record",
-    "rompe",
-    "usd"
-   ],
-   "t": "2026-12-13T07:34:23Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "586",
-    "cifra",
-    "dolares",
-    "gira",
-    "grupo",
-    "millones",
-    "record",
-    "suma",
-    "surcoreano"
-   ],
-   "t": "2026-12-13T07:34:23Z"
-  },
-  {
-   "g": "seventeen",
-   "w": [
-    "2026",
-    "kinoafisha",
-    "pelicula",
-    "portal",
-    "posters",
-    "tour",
-    "world"
-   ],
-   "t": "2026-12-13T07:34:23Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "anuncia",
     "arirang",
     "conciertos",
@@ -5137,6 +5083,52 @@
     "yourself"
    ],
    "t": "2026-12-14T10:55:18Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "campin",
+    "cancha",
+    "concierto",
+    "extraccion",
+    "florida",
+    "grama",
+    "habilitan",
+    "primera",
+    "tras"
+   ],
+   "t": "2026-12-15T08:34:18Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "000",
+    "aku",
+    "anos",
+    "cinta",
+    "concierto",
+    "despues",
+    "espectadores",
+    "extasis",
+    "jimin",
+    "kamu",
+    "malasia"
+   ],
+   "t": "2026-12-15T08:34:18Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "ciudad",
+    "live",
+    "pop",
+    "proyeccion",
+    "run",
+    "tour",
+    "viewing",
+    "world"
+   ],
+   "t": "2026-12-15T08:34:18Z"
   }
  ],
  "discord_threads": {
