@@ -50,11 +50,11 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-09T12:04:25Z",
- "last_run": "2026-12-15T08:25:41Z",
+ "last_run": "2026-12-16T03:53:12Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-12-15T08:25:41Z",
-   "revid": 1391581172,
+   "fetched": "2026-12-16T03:53:12Z",
+   "revid": 1391800111,
    "rows": [
     {
      "cancelled": false,

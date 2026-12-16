@@ -1,35 +1,5 @@
 {
  "sent": {
-  "official:cortis:tour:2026-10-31|ntfy": "2026-10-31T12:01:07Z",
-  "official:cortis:tour:2026-10-31|pub:radarkpop-cortis-shows": "2026-10-31T12:01:07Z",
-  "official:cortis:tour:2026-10-31|foro": "2026-10-31T12:01:07Z",
-  "bday:twice:jeongyeon:2026|ntfy": "2026-10-31T15:01:08Z",
-  "bday:twice:jeongyeon:2026|pub:radarkpop-twice-members": "2026-10-31T15:01:08Z",
-  "bday:twice:jeongyeon:2026|foro": "2026-10-31T15:01:08Z",
-  "news:ed14d590283a4d80|ntfy": "2026-10-31T16:31:47Z",
-  "news:ed14d590283a4d80|pub:radarkpop-bts-news": "2026-10-31T16:31:47Z",
-  "news:ed14d590283a4d80|foro": "2026-10-31T16:31:47Z",
-  "news:d8c023dde86752c2|ntfy": "2026-10-31T21:01:08Z",
-  "news:d8c023dde86752c2|pub:radarkpop-bts-news": "2026-10-31T21:01:08Z",
-  "news:d8c023dde86752c2|foro": "2026-10-31T21:01:08Z",
-  "news:1c457795cdea6fe7|ntfy": "2026-10-31T22:01:10Z",
-  "news:1c457795cdea6fe7|pub:radarkpop-bts-news": "2026-10-31T22:01:10Z",
-  "news:1c457795cdea6fe7|foro": "2026-10-31T22:01:10Z",
-  "live:bts-20261031-saopaulo|ntfy": "2026-10-31T22:16:21Z",
-  "live:bts-20261031-saopaulo|pub:radarkpop-bts-shows": "2026-10-31T22:16:21Z",
-  "live:bts-20261031-saopaulo|foro": "2026-10-31T22:16:21Z",
-  "news:45c9d5c6544c7f3a|ntfy": "2026-10-31T22:31:06Z",
-  "news:45c9d5c6544c7f3a|pub:radarkpop-bts-news": "2026-10-31T22:31:06Z",
-  "news:45c9d5c6544c7f3a|foro": "2026-10-31T22:31:06Z",
-  "official:lngshot:comeback:2026-11-01|ntfy": "2026-11-01T00:01:12Z",
-  "official:lngshot:comeback:2026-11-01|pub:radarkpop-lngshot-music": "2026-11-01T00:01:12Z",
-  "official:lngshot:comeback:2026-11-01|foro": "2026-11-01T00:01:12Z",
-  "official:ateez:comeback:2026-11-01|ntfy": "2026-11-01T00:01:12Z",
-  "official:ateez:comeback:2026-11-01|pub:radarkpop-ateez-music": "2026-11-01T00:01:12Z",
-  "official:ateez:comeback:2026-11-01|foro": "2026-11-01T00:01:12Z",
-  "next:bts:bts-20261031-saopaulo|ntfy": "2026-11-01T03:01:12Z",
-  "next:bts:bts-20261031-saopaulo|pub:radarkpop-bts-shows": "2026-11-01T03:01:12Z",
-  "next:bts:bts-20261031-saopaulo|foro": "2026-11-01T03:01:12Z",
   "news:5585855e8aa1a6bd|ntfy": "2026-11-01T09:46:21Z",
   "news:5585855e8aa1a6bd|pub:radarkpop-bts-news": "2026-11-01T09:46:21Z",
   "news:5585855e8aa1a6bd|foro": "2026-11-01T09:46:21Z",
@@ -2924,7 +2894,29 @@
   "news:ef40d6d7d1fcfc40|feed": "2026-12-15T08:36:28Z",
   "news:6e870728069ff5df|feed": "2026-12-15T08:36:28Z",
   "news:7e0d447887e0f709|feed": "2026-12-15T08:36:28Z",
-  "news:b346b1b69c263939|feed": "2026-12-15T08:36:28Z"
+  "news:b346b1b69c263939|feed": "2026-12-15T08:36:28Z",
+  "news:235458a0a6a97fa4|feed": "2026-12-16T04:03:33Z",
+  "news:235458a0a6a97fa4|ntfy": "2026-12-16T04:03:33Z",
+  "news:235458a0a6a97fa4|pub:radarkpop-seventeen-news": "2026-12-16T04:03:33Z",
+  "news:235458a0a6a97fa4|foro": "2026-12-16T04:03:33Z",
+  "news:a328e7ae79fb4d96|feed": "2026-12-16T04:03:33Z",
+  "news:a328e7ae79fb4d96|ntfy": "2026-12-16T04:03:33Z",
+  "news:a328e7ae79fb4d96|pub:radarkpop-ateez-news": "2026-12-16T04:03:33Z",
+  "news:a328e7ae79fb4d96|foro": "2026-12-16T04:03:33Z",
+  "news:c0a1ba17c3241d28|feed": "2026-12-16T04:03:33Z",
+  "news:b66c914603299d3b|feed": "2026-12-16T04:03:33Z",
+  "news:65f2b94734474844|feed": "2026-12-16T04:03:33Z",
+  "news:db7f6ab1be452030|feed": "2026-12-16T04:03:33Z",
+  "news:519caf9e33511763|feed": "2026-12-16T04:03:33Z",
+  "news:ffdc016d292d863e|feed": "2026-12-16T04:03:33Z",
+  "news:4f574a249651c75e|feed": "2026-12-16T04:03:33Z",
+  "news:3d92ac8a1c9ca626|feed": "2026-12-16T04:03:33Z",
+  "news:e7c70f29ea1de8ed|feed": "2026-12-16T04:03:33Z",
+  "news:cfefcb5388915e7d|feed": "2026-12-16T04:03:33Z",
+  "news:5b7c1e37054384df|feed": "2026-12-16T04:03:33Z",
+  "news:b94aed35fe57c97b|feed": "2026-12-16T04:03:33Z",
+  "news:f30badfdb4687b36|feed": "2026-12-16T04:03:33Z",
+  "news:a77a8616c2efd9db|feed": "2026-12-16T04:03:33Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4196,12 +4188,6 @@
   }
  },
  "news_seen": [
-  "c46b4856bcb730fc",
-  "c47b5098f6e91482",
-  "c48e72c2b966f72a",
-  "c49be527ac62c7d5",
-  "c4af2608ebd7f7ee",
-  "c4d53352bf0b0fbd",
   "c4d7dee48e95d9b7",
   "c4de0f9beb0140ef",
   "c518ed269b32bdd1",
@@ -4371,6 +4357,7 @@
   "cfa384031ef9ad58",
   "cfbd2b899461f14e",
   "cfeb5710bacb291f",
+  "cfefcb5388915e7d",
   "d0008a3380403320",
   "d01af181ec196cca",
   "d03479a8fbe23067",
@@ -4530,6 +4517,7 @@
   "db3976b1bcc98d23",
   "db3a428f77212c92",
   "db411798a22fd8f6",
+  "db7f6ab1be452030",
   "db89d8a6ef712ba8",
   "db8a660a80e1add7",
   "db8ad284a6c8bfad",
@@ -4685,6 +4673,7 @@
   "e798c915c0e174f7",
   "e79ab03f1bd48ae5",
   "e7b44a3b30266ad4",
+  "e7c70f29ea1de8ed",
   "e7cc0d1d7c57fd56",
   "e7f469a5d2bd3b1e",
   "e8010fd96c4da292",
@@ -4826,6 +4815,7 @@
   "f2a7d61dbfe0599f",
   "f2ecbe4a9a3ce990",
   "f2f080fbd61c201f",
+  "f30badfdb4687b36",
   "f31a5bf8e2d1290e",
   "f3274a02a84e5647",
   "f331a7a87339f03a",
@@ -4838,6 +4828,7 @@
   "f3acd7d6afac73f8",
   "f3eb3c91608708ca",
   "f408ff5a62b30dea",
+  "f426564bc0396abc",
   "f428fd16baac4f6d",
   "f44fa7b519ef4c57",
   "f450cd410a9c2689",
@@ -4992,65 +4983,13 @@
   "ffabd4c22a5f2209",
   "ffc265ebc0350878",
   "ffda53b7817ff28f",
+  "ffdc016d292d863e",
   "ffdfac3ffd02db4b",
   "ffe67c2004dc0724",
   "fff405636f5bcd00",
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "anuncia",
-    "arirang",
-    "conciertos",
-    "fechas",
-    "gira",
-    "habra",
-    "japon",
-    "mexico",
-    "nueve"
-   ],
-   "t": "2026-12-13T23:10:11Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "bateria",
-    "caos",
-    "concierto",
-    "cuando",
-    "desato",
-    "entre",
-    "exploto",
-    "externa",
-    "publico"
-   ],
-   "t": "2026-12-13T23:10:11Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "2026",
-    "exitosa",
-    "gira",
-    "mundial",
-    "record",
-    "rompe"
-   ],
-   "t": "2026-12-13T23:10:11Z"
-  },
-  {
-   "g": "newjeans",
-   "w": [
-    "2027",
-    "album",
-    "duo",
-    "nuevo",
-    "regresa"
-   ],
-   "t": "2026-12-13T23:10:11Z"
-  },
   {
    "g": "bts",
    "w": [
@@ -5129,6 +5068,37 @@
     "world"
    ],
    "t": "2026-12-15T08:34:18Z"
+  },
+  {
+   "g": "seventeen",
+   "w": [
+    "follow",
+    "japan",
+    "live",
+    "taquilla",
+    "tour",
+    "viewing"
+   ],
+   "t": "2026-12-16T04:01:41Z"
+  },
+  {
+   "g": "ateez",
+   "w": [
+    "200",
+    "aaa",
+    "agota",
+    "billboard",
+    "consecutivas",
+    "cuatro",
+    "entradas",
+    "europea",
+    "gira",
+    "logra",
+    "nominado",
+    "premio",
+    "semanas"
+   ],
+   "t": "2026-12-16T04:01:41Z"
   }
  ],
  "discord_threads": {
