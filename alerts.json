@@ -1,6 +1,105 @@
 {
- "updated_at": "2026-12-16T04:01:41Z",
+ "updated_at": "2026-12-16T15:24:08Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "[지금은 뿌재중] 뿌스테라 겨울 편 ☃️ (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "[지금은 뿌재중] 뿌스테라 겨울 편 ☃️ (YouTube)",
+   "when": "2026-12-16T13:15:59Z",
+   "url": "https://www.youtube.com/watch?v=Kv5pdmZSINU"
+  },
+  {
+   "type": "video",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Nuevo video: BTS",
+   "body": "[PREVIEW] BTS WORLD TOUR ‘ARIRANG’ IN NEW JERSEY SPOT (YouTube)",
+   "title_en": "New video: BTS",
+   "body_en": "[PREVIEW] BTS WORLD TOUR ‘ARIRANG’ IN NEW JERSEY SPOT (YouTube)",
+   "when": "2026-12-16T13:00:34Z",
+   "url": "https://www.youtube.com/watch?v=cn48ZpDjQUM"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "@내친구들 #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "@내친구들 #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-16T12:00:00Z",
+   "url": "https://www.youtube.com/watch?v=EL48JWD4XwY"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "what's up✌️✌️ #LNGSHOT #OHYUL #WOOJIN (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "what's up✌️✌️ #LNGSHOT #OHYUL #WOOJIN (YouTube)",
+   "when": "2026-12-16T11:00:10Z",
+   "url": "https://www.youtube.com/watch?v=250w8qN_l3c"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "#로이킴 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @officialroykim (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "#로이킴 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @officialroykim (YouTube)",
+   "when": "2026-12-16T10:59:34Z",
+   "url": "https://www.youtube.com/watch?v=wgo4J1dxdYQ"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "Billboard HOT 100?! CHEERS TO US, ENGENE💝#EN_IWantYou #THE_SIN_PARALLEL_WORLD #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "Billboard HOT 100?! CHEERS TO US, ENGENE💝#EN_IWantYou #THE_SIN_PARALLEL_WORLD #ENHYPEN (YouTube)",
+   "when": "2026-12-16T09:33:21Z",
+   "url": "https://www.youtube.com/watch?v=eieWXqRPCOg"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "Cause I want you back #StrayKids #스트레이키즈 #현진 #한 #YouMakeStrayKidsStay (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "Cause I want you back #StrayKids #스트레이키즈 #현진 #한 #YouMakeStrayKidsStay (YouTube)",
+   "when": "2026-12-16T09:00:38Z",
+   "url": "https://www.youtube.com/watch?v=wy4NilefxD4"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "[INSIDE SEVENTEEN] 야마다 료스케&정한 ‘Afterglow’ MV 비하인드 (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "[INSIDE SEVENTEEN] 야마다 료스케&정한 ‘Afterglow’ MV 비하인드 (YouTube)",
+   "when": "2026-12-16T09:00:05Z",
+   "url": "https://www.youtube.com/watch?v=RrZL-aN10qg"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "😘 kiss kiss shy shy 🤭 #JxJ #정한X조슈아#DREAMSCAPE (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "😘 kiss kiss shy shy 🤭 #JxJ #정한X조슈아#DREAMSCAPE (YouTube)",
+   "when": "2026-12-16T08:00:12Z",
+   "url": "https://www.youtube.com/watch?v=cZQriHxENFs"
+  },
   {
    "type": "video",
    "group": "lngshot",
@@ -28,6 +127,20 @@
   },
   {
    "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "La jugada de Cheil junto a la gira mundial de BTS: «deja el móvil» y conquista 1900 millones de visualizaciones… ¿por qué? - Cineplay (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "La jugada de Cheil junto a la gira mundial de BTS: «deja el móvil» y conquista 1.900 millones de visualizaciones… ¿por qué? - Cineplay (Google Noticias)",
+   "when": "2026-12-15T23:42:35Z",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RdmUyTEF4VjlfZTliaFNPQ2RZQThIbmZvd3ZMYm5BLXAwNm5HVF90OHZCSndYT2NZeEhURjZxSGZRWHRpdUZ6TjRPVzQzcHQzQUpOUGtmWVlyaWs?oc=5",
+   "src_lang": "ko",
+   "body_orig": "La jugada de Cheil junto a la gira mundial de BTS: «deja el móvil» y conquista 1.900 millones de visualizaciones… ¿por qué? - 씨네플레이 (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
    "group": "ateez",
    "group_name": "ATEEZ",
    "title": "Gira: ATEEZ",
@@ -50,6 +163,20 @@
    "body_en": "Don’t touch that #Shorts (YouTube)",
    "when": "2026-12-15T14:00:07Z",
    "url": "https://www.youtube.com/watch?v=demUFcfDp8o"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS World Tour Impacta la Música en Japón 2026 - Reporte Asia (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS World Tour Makes an Impact on Music in Japan 2026 - Asia Report (Google News)",
+   "when": "2026-12-15T13:51:25Z",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdEhJX2xOazI3b1RkUEdFdUpsN2JzVmtjMDVvbi1RR2hLcnhLR1E0T3BvenBLdlVSY3JJb01jU3VxX2g0Z0lHekVZRzhtV2ZvMDNCcFd0WnN5OU15c2RpRE8tQUlVU19sRjlvZXJiVVlaQUVGdm5hT0o3SXJCck9vSVpaVjdKVVQwMkZybUk0S0hual9sQUt1bjBaSQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS World Tour Impacta la Música en Japón 2026 - Reporte Asia (Google Noticias)",
+   "auto": true
   },
   {
    "type": "video",
@@ -94,6 +221,20 @@
    "body_en": "난 오른손잡이야 (YouTube)",
    "when": "2026-12-15T11:59:58Z",
    "url": "https://www.youtube.com/watch?v=7pxN5xVQiN0"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "Jung Kook (BTS): responde preguntas sobre el futuro, la gira a sus lugares favoritos de Tokio - GQ España (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "Jung Kook (BTS): Answers questions about the future, tours his favorite places in Tokyo - GQ Spain (Google News)",
+   "when": "2026-12-15T11:36:24Z",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNODN0ajVrZk9zVUhyMTBDN3piS0EzdFpqWVBtTFYwOUM0bXJnM29SNE1zV09oZjVvNUtFQUhzYVNsa2dDc3BpVHpDbkNuQ3VwUElWTFNmV1FFUjZMZk9qYlZjTHRtbjVGemxWS25PR3NVenczblJlSktpRUdOQTNSNjFLTTdmOHRBU0NxR05lNzU1N1BFdktSRjM2VG1nN3RDY2pBX0laLWszVXFVY0UtT1pESmlOUUVqUW9QeDBQVjJEOWkzQVE?oc=5",
+   "src_lang": "es",
+   "body_orig": "Jung Kook (BTS): responde preguntas sobre el futuro, la gira a sus lugares favoritos de Tokio - GQ España (Google Noticias)",
+   "auto": true
   },
   {
    "type": "video",
@@ -444,6 +585,20 @@
    "auto": true
   },
   {
+   "type": "latam",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Latinoamérica: BTS",
+   "body": "BTS anuncia nueve conciertos más en Japón para su gira ‘ARIRANG’: ¿habrá más fechas para México? - Grupo Animal (Google Noticias)",
+   "title_en": "Latin America: BTS",
+   "body_en": "BTS announces nine more concerts in Japan for their ‘ARIRANG’ tour: Will there be more dates for Mexico? - Grupo Animal (Google News)",
+   "when": "2026-12-13T19:18:09Z",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeFZ1VUVWV1FmUlhvQzZEemFacTFua3JpUmlBY0VuS3FNaUdPNWxtWG1ndWc3Q0s3ZEEzb0F1aGxmSHV3eDM4N3lYenQtdFZVMEJVdEc3dWNtNUlLRVd1S3otLWNHUDlpbFl0WlgwZW5PSmhGdFI5dWtNQjU5R25RZFpOQ3JFdEpGYmdnZHBrUjZaSWpSX2VlY2V4RW1iLTZO?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS anuncia nueve conciertos más en Japón para su gira ‘ARIRANG’: ¿habrá más fechas para México? - Grupo Animal (Google Noticias)",
+   "auto": true
+  },
+  {
    "type": "tour",
    "group": "bts",
    "group_name": "BTS",
@@ -455,6 +610,20 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95bzNSOEd0SUFLUDZSdm81S2xKT0J4WVNEYkZVd3d2Z3dCQ0haT3doYkE2OWthb3d0VHpoTEYwcFliX2tBdHI4S3Y4cThUdU5ONVhz?oc=5",
    "src_lang": "es",
    "body_orig": "Se desató el caos en un concierto de BTS cuando una batería externa explotó entre el público. - شبكة تواصل الإخبارية (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "Se desató el caos en un concierto de BTS cuando una batería externa explotó entre el público. - Vietnam.vn (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "Chaos erupted at a BTS concert when an external battery exploded among the crowd. - Vietnam.vn (Google News)",
+   "when": "2026-12-13T16:15:07Z",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkdVTVRpWlRWTDNfSVpldGdQX2lpQ2JuWmRNdi1NUEs1Y242Ul9nTmNLaVpKb0VhSHNHOUZGaEszSjNrR3BUT1JtT0R6WjJ4NU9SenZuQW9jeldpWWRzaC1UX1dPd1JjaTkzQzlibTJXcHFmbDZ1YVFQWWxLQ2NwaUxrcnBmUTdRYWhUSVFkTTJJeEE?oc=5",
+   "src_lang": "es",
+   "body_orig": "Se desató el caos en un concierto de BTS cuando una batería externa explotó entre el público. - Vietnam.vn (Google Noticias)",
    "auto": true
   },
   {
@@ -533,163 +702,6 @@
    "body_en": "LNGSHOT X BAPE & AAPE | Behind the Scenes (YouTube)",
    "when": "2026-12-13T03:00:01Z",
    "url": "https://www.youtube.com/watch?v=gGhHVV0Xju0"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "El concierto ARIRANG de BTS impulsa el potencial de gasto turístico de Indonesia en Rp2,8 billones - IDNFinancials (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS's ARIRANG concert boosts Indonesia's tourism spending potential to Rp2.8 trillion - IDNFinancials (Google News)",
-   "when": "2026-12-13T00:00:00Z",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYk5Hb2dnZFQ2c0lkTlZBRUdYbFQ0SzJpdDdKcVNSTmwyNS1JbG5XQ3NfZ29FU05feVhyaEZGT3BuMGNMekNkNUpDSkNqZ29lR0VhWndrNXRGdHdIclpJUmNHR0k1RlBPY3hNRXl2TUVCcHBiSDNkMGNzdnVFMTB2N1hETGZHY0htWGR5eTdwNVlQZDhZMXNBNGxBbmpHRWdXQWRQRDkxR2RRbzZVS1Y3TW56cU5EZHU3R1B3cGJZajY1amhvZ2ZqdmM1cXFic052NWpaQW1wVm04c1dsSS1CdQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "El concierto ARIRANG de BTS impulsa el potencial de gasto turístico de Indonesia en Rp2,8 billones - IDNFinancials (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "next_stop",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Stray Kids sigue a Seúl",
-   "body": "Cerró en Taipéi. Siguiente parada: Seúl, Corea del Sur (1 ene 2027, 2 ene 2027), a unos 1.473 km.",
-   "title_en": "Stray Kids moves on to Seoul",
-   "body_en": "Wrapped up in Taipei. Next stop: Seoul, South Korea (Jan 1, 2027, Jan 2, 2027), about 1,473 km away.",
-   "when": "2026-12-12T18:03:21Z",
-   "url": null
-  },
-  {
-   "type": "next_stop",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "SEVENTEEN sigue a Taipéi",
-   "body": "Cerró en Macao. Siguiente parada: Taipéi, Taiwán (9 ene 2027, 10 ene 2027), a unos 876 km.",
-   "title_en": "SEVENTEEN moves on to Taipei",
-   "body_en": "Wrapped up in Macau. Next stop: Taipei, Taiwan (Jan 9, 2027, Jan 10, 2027), about 876 km away.",
-   "when": "2026-12-12T18:03:21Z",
-   "url": null
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "Stray Kids World Tour ＜RUN IT TAIPEI＞ (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "Stray Kids World Tour ＜RUN IT TAIPEI＞ (YouTube)",
-   "when": "2026-12-12T15:20:40Z",
-   "url": "https://www.youtube.com/watch?v=C0vx2Bv1YeY"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "Stray Kids World Tour ＜RUN IT TAIPEI＞ (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "Stray Kids World Tour ＜RUN IT TAIPEI＞ (YouTube)",
-   "when": "2026-12-12T15:20:20Z",
-   "url": "https://www.youtube.com/watch?v=CDmVbtvaQ-Y"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "Stray Kids World Tour ＜RUN IT TAIPEI＞ (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "Stray Kids World Tour ＜RUN IT TAIPEI＞ (YouTube)",
-   "when": "2026-12-12T15:19:59Z",
-   "url": "https://www.youtube.com/watch?v=WEeV1kGuAOs"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "이게 꿈이라면 갇혀 있을래🎄🦌🛷 #JxJ #정한X조슈아 #JOURNEY_INTO_DREAMING (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "이게 꿈이라면 갇혀 있을래🎄🦌🛷 #JxJ #정한X조슈아 #JOURNEY_INTO_DREAMING (YouTube)",
-   "when": "2026-12-12T15:07:23Z",
-   "url": "https://www.youtube.com/watch?v=FQh3pWpePJs"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "Biceps Heart with #IAN & #YE_ON 💪💗 #TWICE #트와이스 #NAYEON #나연 #Hearts2Hearts #H2H (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "Biceps Heart with #IAN & #YE_ON 💪💗 #TWICE #트와이스 #NAYEON #나연 #Hearts2Hearts #H2H (YouTube)",
-   "when": "2026-12-12T14:30:29Z",
-   "url": "https://www.youtube.com/watch?v=PeDt6zFRGVk"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "With BABY ANGEL #WINTER 👼🪽#TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL #aespa #에스파 #윈터 (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "With BABY ANGEL #WINTER 👼🪽#TWICE #트와이스 #NAYEON #나연 #NA_sty #BABY_ANGEL #aespa #에스파 #윈터 (YouTube)",
-   "when": "2026-12-12T14:00:33Z",
-   "url": "https://www.youtube.com/watch?v=Y6KSlJL2Fcs"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "형이 200cm잖아 #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "형이 200cm잖아 #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-12T14:00:30Z",
-   "url": "https://www.youtube.com/watch?v=kjZfaSbJ8w8"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "#JIWOO 에게 자꾸 끌려💓 #TWICE #트와이스 #SANA #사나 #Hearts2Hearts #H2H (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "#JIWOO 에게 자꾸 끌려💓 #TWICE #트와이스 #SANA #사나 #Hearts2Hearts #H2H (YouTube)",
-   "when": "2026-12-12T13:45:19Z",
-   "url": "https://www.youtube.com/watch?v=Em9ldcBng9M"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "ENHYPEN (엔하이픈) 'THE SIN : PARALLEL WORLD' 앨범 제작기 #2 (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "ENHYPEN (엔하이픈) 'THE SIN : PARALLEL WORLD' 앨범 제작기 #2 (YouTube)",
-   "when": "2026-12-12T12:59:58Z",
-   "url": "https://www.youtube.com/watch?v=gTIoEUwFJ90"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[MIN9YU:ON] '헬렐레 (Helelleh)' Recording & MV Shoot Sketch (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[MIN9YU:ON] '헬렐레 (Helelleh)' Recording & MV Shoot Sketch (YouTube)",
-   "when": "2026-12-12T12:45:55Z",
-   "url": "https://www.youtube.com/watch?v=zqZTYVF3aRM"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "흥! 🐾 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "흥! 🐾 (YouTube)",
-   "when": "2026-12-12T06:00:00Z",
-   "url": "https://www.youtube.com/watch?v=eYTT4-RNAoM"
   }
  ]
 }

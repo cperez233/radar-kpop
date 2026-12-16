@@ -1,20 +1,5 @@
 {
  "sent": {
-  "news:5585855e8aa1a6bd|ntfy": "2026-11-01T09:46:21Z",
-  "news:5585855e8aa1a6bd|pub:radarkpop-bts-news": "2026-11-01T09:46:21Z",
-  "news:5585855e8aa1a6bd|foro": "2026-11-01T09:46:21Z",
-  "live:svt-20261101-incheon|ntfy": "2026-11-01T10:16:19Z",
-  "live:svt-20261101-incheon|pub:radarkpop-seventeen-shows": "2026-11-01T10:16:19Z",
-  "live:svt-20261101-incheon|foro": "2026-11-01T10:16:19Z",
-  "news:1410caf7f5c0838d|ntfy": "2026-11-01T14:46:44Z",
-  "news:1410caf7f5c0838d|pub:radarkpop-skz-news": "2026-11-01T14:46:44Z",
-  "news:1410caf7f5c0838d|foro": "2026-11-01T14:46:44Z",
-  "next:seventeen:svt-20261101-incheon|ntfy": "2026-11-01T15:01:18Z",
-  "next:seventeen:svt-20261101-incheon|pub:radarkpop-seventeen-shows": "2026-11-01T15:01:18Z",
-  "next:seventeen:svt-20261101-incheon|foro": "2026-11-01T15:01:18Z",
-  "rel:seventeen:2026-11-02|ntfy": "2026-11-01T15:01:18Z",
-  "rel:seventeen:2026-11-02|pub:radarkpop-seventeen-music": "2026-11-01T15:01:18Z",
-  "rel:seventeen:2026-11-02|foro": "2026-11-01T15:01:18Z",
   "news:86e549a1192892cc|ntfy": "2026-11-01T19:31:11Z",
   "news:86e549a1192892cc|pub:radarkpop-bts-news": "2026-11-01T19:31:11Z",
   "news:86e549a1192892cc|foro": "2026-11-01T19:31:11Z",
@@ -2916,7 +2901,36 @@
   "news:5b7c1e37054384df|feed": "2026-12-16T04:03:33Z",
   "news:b94aed35fe57c97b|feed": "2026-12-16T04:03:33Z",
   "news:f30badfdb4687b36|feed": "2026-12-16T04:03:33Z",
-  "news:a77a8616c2efd9db|feed": "2026-12-16T04:03:33Z"
+  "news:a77a8616c2efd9db|feed": "2026-12-16T04:03:33Z",
+  "news:05c4a9d9f28ac7cd|feed": "2026-12-16T15:26:19Z",
+  "news:05c4a9d9f28ac7cd|ntfy": "2026-12-16T15:26:19Z",
+  "news:05c4a9d9f28ac7cd|pub:radarkpop-bts-news": "2026-12-16T15:26:19Z",
+  "news:05c4a9d9f28ac7cd|foro": "2026-12-16T15:26:19Z",
+  "news:aa139f1debf53eb5|feed": "2026-12-16T15:26:19Z",
+  "news:aa139f1debf53eb5|ntfy": "2026-12-16T15:26:19Z",
+  "news:aa139f1debf53eb5|pub:radarkpop-bts-news": "2026-12-16T15:26:19Z",
+  "news:aa139f1debf53eb5|foro": "2026-12-16T15:26:19Z",
+  "news:ece1be0d812c9338|feed": "2026-12-16T15:26:19Z",
+  "news:ece1be0d812c9338|ntfy": "2026-12-16T15:26:19Z",
+  "news:ece1be0d812c9338|pub:radarkpop-bts-news": "2026-12-16T15:26:19Z",
+  "news:ece1be0d812c9338|foro": "2026-12-16T15:26:19Z",
+  "news:7f582c83c03e3220|feed": "2026-12-16T15:26:19Z",
+  "news:7f582c83c03e3220|ntfy": "2026-12-16T15:26:19Z",
+  "news:7f582c83c03e3220|pub:radarkpop-bts-news": "2026-12-16T15:26:19Z",
+  "news:7f582c83c03e3220|foro": "2026-12-16T15:26:19Z",
+  "news:9cfec5af26332eec|feed": "2026-12-16T15:26:19Z",
+  "news:9cfec5af26332eec|ntfy": "2026-12-16T15:26:19Z",
+  "news:9cfec5af26332eec|pub:radarkpop-bts-news": "2026-12-16T15:26:19Z",
+  "news:9cfec5af26332eec|foro": "2026-12-16T15:26:19Z",
+  "news:4f7f45021426fc8d|feed": "2026-12-16T15:26:19Z",
+  "news:973facbaa329dcac|feed": "2026-12-16T15:26:19Z",
+  "news:20d3b4343b9278d2|feed": "2026-12-16T15:26:19Z",
+  "news:e43b7a611cfa3ad6|feed": "2026-12-16T15:26:19Z",
+  "news:6ee83d83f27af033|feed": "2026-12-16T15:26:19Z",
+  "news:eaf7361d259fb707|feed": "2026-12-16T15:26:19Z",
+  "news:564cf7325008d3e6|feed": "2026-12-16T15:26:19Z",
+  "news:5d0bfd635e5d5e81|feed": "2026-12-16T15:26:19Z",
+  "news:ef2725a343b888fa|feed": "2026-12-16T15:26:19Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4188,10 +4202,6 @@
   }
  },
  "news_seen": [
-  "c4d7dee48e95d9b7",
-  "c4de0f9beb0140ef",
-  "c518ed269b32bdd1",
-  "c52379ef582d92df",
   "c558e6443ab0fda9",
   "c5772a3681957e8f",
   "c57c72fab3ba9938",
@@ -4637,6 +4647,7 @@
   "e42c8f7751bc019b",
   "e42d21fcfdf3169b",
   "e43914a1e38282b3",
+  "e43b7a611cfa3ad6",
   "e451f446416a7f09",
   "e4595e4bac4bfda4",
   "e48127db5014a6d6",
@@ -4705,6 +4716,7 @@
   "eabffb426285eb58",
   "eadca81f757098fe",
   "eadcdcb533c0225f",
+  "eaf7361d259fb707",
   "eafb4e1fc39a05c0",
   "eafe6f77fd9427b5",
   "eb07b529389a57db",
@@ -4732,6 +4744,7 @@
   "ecc149d792eb1718",
   "eccf09a95b9e5f7d",
   "ecd48dc055045b83",
+  "ece1be0d812c9338",
   "eced83e1e9f79f6a",
   "ed0281b5f739a969",
   "ed108b2379080406",
@@ -4767,6 +4780,7 @@
   "eeef7e5efaf666c7",
   "eefdc45d34deec7c",
   "ef13ad826bcf7390",
+  "ef2725a343b888fa",
   "ef28705e5a7b737d",
   "ef34cba26af2582b",
   "ef3bc859f6c87e5c",
@@ -4993,39 +5007,6 @@
   {
    "g": "bts",
    "w": [
-    "000",
-    "alcanza",
-    "alta",
-    "asistentes",
-    "cifra",
-    "coldplay",
-    "concierto",
-    "eyes",
-    "historica",
-    "malasia",
-    "record",
-    "supera"
-   ],
-   "t": "2026-12-14T10:55:18Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "2018",
-    "actores",
-    "love",
-    "personajes",
-    "reparto",
-    "seoul",
-    "tour",
-    "world",
-    "yourself"
-   ],
-   "t": "2026-12-14T10:55:18Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "campin",
     "cancha",
     "concierto",
@@ -5099,6 +5080,96 @@
     "semanas"
    ],
    "t": "2026-12-16T04:01:41Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "anuncia",
+    "arirang",
+    "conciertos",
+    "fechas",
+    "gira",
+    "habra",
+    "japon",
+    "mexico",
+    "nueve"
+   ],
+   "t": "2026-12-16T15:24:08Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2026",
+    "impacta",
+    "japon",
+    "musica",
+    "tour",
+    "world"
+   ],
+   "t": "2026-12-16T15:24:08Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "favoritos",
+    "futuro",
+    "gira",
+    "jung",
+    "kook",
+    "lugares",
+    "preguntas",
+    "responde",
+    "sobre",
+    "tokio"
+   ],
+   "t": "2026-12-16T15:24:08Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "900",
+    "cheil",
+    "conquista",
+    "deja",
+    "gira",
+    "jugada",
+    "junto",
+    "millones",
+    "movil",
+    "mundial",
+    "visualizaciones"
+   ],
+   "t": "2026-12-16T15:24:08Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2018",
+    "actores",
+    "love",
+    "personajes",
+    "reparto",
+    "seoul",
+    "tour",
+    "world",
+    "yourself"
+   ],
+   "t": "2026-12-16T15:24:08Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "bateria",
+    "caos",
+    "concierto",
+    "cuando",
+    "desato",
+    "entre",
+    "exploto",
+    "externa",
+    "publico"
+   ],
+   "t": "2026-12-16T15:24:08Z"
   }
  ],
  "discord_threads": {

@@ -49,12 +49,12 @@
   "Stray Kids 2027-07-28: la web dice Múnich y Wikipedia dice Arnhem"
  ],
  "fails": 0,
- "last_discovery": "2026-12-09T12:04:25Z",
- "last_run": "2026-12-16T03:53:12Z",
+ "last_discovery": "2026-12-16T15:13:26Z",
+ "last_run": "2026-12-16T15:13:26Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-12-16T03:53:12Z",
-   "revid": 1391800111,
+   "fetched": "2026-12-16T15:13:26Z",
+   "revid": 1391871916,
    "rows": [
     {
      "cancelled": false,
@@ -754,7 +754,12 @@
    "title": "Run It World Tour"
   }
  },
- "pending": {},
+ "pending": {
+  "seventeen": [
+   "Be The Sun World Tour",
+   "Follow Tour"
+  ]
+ },
  "rejected": {
   "2017 BTS Live Trilogy Episode III: The Wings Tour": "2026-12-12T02:45:43Z",
   "5-Star Dome Tour": "2026-12-10T18:21:08Z",
@@ -767,7 +772,7 @@
   "Follow Tour": "2026-11-25T21:28:09Z",
   "Haru Japan Tour": "2026-12-12T02:45:43Z",
   "Ideal Cut Tour": "2026-12-12T02:45:43Z",
-  "In Your Area World Tour": "2026-12-02T11:09:25Z",
+  "In Your Area World Tour": "2026-12-16T15:13:26Z",
   "Love Yourself World Tour": "2026-12-11T09:23:21Z",
   "Maniac World Tour": "2026-12-11T09:23:21Z",
   "Map of the Soul Tour": "2026-12-10T18:21:08Z",
@@ -779,10 +784,10 @@
   "SVT Japan Arena Tour": "2026-12-12T17:54:39Z",
   "The Most Beautiful Moment in Life On Stage Tour": "2026-12-12T02:45:43Z",
   "The Red Bullet Tour": "2026-12-10T03:09:49Z",
-  "The Wings Tour": "2026-12-02T11:09:25Z",
-  "This Is For World Tour": "2026-12-02T11:09:25Z",
+  "The Wings Tour": "2026-12-16T15:13:26Z",
+  "This Is For World Tour": "2026-12-16T15:13:26Z",
   "Twice 4th World Tour III": "2026-12-10T18:21:08Z",
   "Twicelights World Tour": "2026-12-11T09:23:21Z",
-  "Warning Tour": "2026-12-02T11:09:25Z"
+  "Warning Tour": "2026-12-16T15:13:26Z"
  }
 }
