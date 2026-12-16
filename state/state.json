@@ -1,11 +1,5 @@
 {
  "sent": {
-  "news:86e549a1192892cc|ntfy": "2026-11-01T19:31:11Z",
-  "news:86e549a1192892cc|pub:radarkpop-bts-news": "2026-11-01T19:31:11Z",
-  "news:86e549a1192892cc|foro": "2026-11-01T19:31:11Z",
-  "news:f80e981218c68d6c|ntfy": "2026-11-01T22:16:24Z",
-  "news:f80e981218c68d6c|pub:radarkpop-bts-news": "2026-11-01T22:16:24Z",
-  "news:f80e981218c68d6c|foro": "2026-11-01T22:16:24Z",
   "official:lngshot:comeback:2026-11-02|ntfy": "2026-11-02T00:01:21Z",
   "official:lngshot:comeback:2026-11-02|pub:radarkpop-lngshot-music": "2026-11-02T00:01:21Z",
   "official:lngshot:comeback:2026-11-02|foro": "2026-11-02T00:01:21Z",
@@ -2930,7 +2924,11 @@
   "news:eaf7361d259fb707|feed": "2026-12-16T15:26:19Z",
   "news:564cf7325008d3e6|feed": "2026-12-16T15:26:19Z",
   "news:5d0bfd635e5d5e81|feed": "2026-12-16T15:26:19Z",
-  "news:ef2725a343b888fa|feed": "2026-12-16T15:26:19Z"
+  "news:ef2725a343b888fa|feed": "2026-12-16T15:26:19Z",
+  "news:acca87dab9d8be76|feed": "2026-12-16T22:50:44Z",
+  "news:acca87dab9d8be76|ntfy": "2026-12-16T22:50:44Z",
+  "news:acca87dab9d8be76|pub:radarkpop-bts-news": "2026-12-16T22:50:44Z",
+  "news:acca87dab9d8be76|foro": "2026-12-16T22:50:44Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -5170,6 +5168,25 @@
     "publico"
    ],
    "t": "2026-12-16T15:24:08Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "aramura",
+    "conciertos",
+    "estadio",
+    "fecha",
+    "gira",
+    "historia",
+    "japon",
+    "mundial",
+    "nacional",
+    "primera",
+    "revela",
+    "ultima",
+    "vez"
+   ],
+   "t": "2026-12-16T22:48:35Z"
   }
  ],
  "discord_threads": {

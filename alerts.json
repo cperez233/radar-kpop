@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T15:24:08Z",
+ "updated_at": "2026-12-16T22:48:35Z",
  "alerts": [
   {
    "type": "video",
@@ -571,6 +571,20 @@
    "url": null
   },
   {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS, primera vez en la historia del Estadio Nacional de Japón con 7 conciertos... Se revela la última fecha de la gira mundial 'Aramura' - … (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS, first time in the history of the National Stadium of Japan with 7 concerts... The last date of the 'Aramura' world tour is revealed - … (Google News)",
+   "when": "2026-12-13T22:59:26Z",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSSXdYcTAzTWVTRFl3cHhVYWFSa2Vzck8tcG1lQklaLUluTTM4aFVaejc4V3IxRk9JSi02QWNDcFpxUWI1ZXVtd2RKeXAySlZ0UnRKdnBDMERGNjEwcEwzdGlnWU1pWUVSUFNRZGM4YTh6Qlc2ZVNlWg?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS, primera vez en la historia del Estadio Nacional de Japón con 7 conciertos... Se revela la última fecha de la gira mundial 'Aramura' - … (Google Noticias)",
+   "auto": true
+  },
+  {
    "type": "latam",
    "group": "bts",
    "group_name": "BTS",
@@ -691,17 +705,6 @@
    "body_en": "level: extreme #CORTIS #코르티스 (YouTube)",
    "when": "2026-12-13T04:00:08Z",
    "url": "https://www.youtube.com/watch?v=nFtdiHcM-Lg"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "LNGSHOT X BAPE & AAPE | Behind the Scenes (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "LNGSHOT X BAPE & AAPE | Behind the Scenes (YouTube)",
-   "when": "2026-12-13T03:00:01Z",
-   "url": "https://www.youtube.com/watch?v=gGhHVV0Xju0"
   }
  ]
 }
