@@ -1,6 +1,67 @@
 {
- "updated_at": "2026-12-17T09:37:50Z",
+ "updated_at": "2026-12-17T16:09:40Z",
  "alerts": [
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "La histórica gira de BTS desata una carrera por captar el gasto turístico en Asia - El Periódico (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS's historic tour sparks a race to capture tourist spending in Asia - El Periódico (Google News)",
+   "when": "2026-12-17T15:42:55Z",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNckZ5c0czWThQTkwtMHBLRVpFSmtuYWctQVpYVWRnWFhrb0JwVTdfVk42ekZ1NU9US2NJZFBSd2pKRDBBR2RzLW8zVTdGbEJDbnUzUkd5aFlEaDQwdjF4T19NYWhRWERsSEMxUkVFOVhBQXFzVW5CVnkxZjJkTEpjdkt4UEpNWDE5M1Z2TkRZSEhDNlZPVU9NR1hMMXhRbjQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "La histórica gira de BTS desata una carrera por captar el gasto turístico en Asia - El Periódico (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS inicia sus cuatro conciertos en Singapur dentro de su gira mundial 'Arirang' - Infobae (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS begins its four concerts in Singapore as part of its 'Arirang' world tour - Infobae (Google News)",
+   "when": "2026-12-17T13:02:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb2FVNDU0cndwZVViSnZGVTA4ci10UzhfLS1UYTZ2S082dEl3eXljcW5vWV80N0VhU09uMHhyaEQ4STBBYUhvRktLX1huS3dyMmpKN2wtNDJaNy1rdlRZcXV4cFd2SFhEZElQLXQzYVJ1UmExMjQ5VGJSVDc0S1VRVndxaVV2aUdsd0pHMHVVbHhSRW5BUThoU091ekg1aVBueW5jeWtnWElleUhZaHJsa0dJZGY0VkpXaVpNT0lTbXpSMjZIUi1nRWpxONIB5gFBVV95cUxQTzV4OTJiYmlyUUR0eW5kTm1OeVRvNEFzeWlwZnlhemxOYTYwZ2pwdV92RHBvZG5nYVRrU3NQbm9YeUdFSk1Hbmo3QlJ2WTkzd2pOM0c4THJqNUhvVU9wSmNKcEU0ekFrMUp3dTh0Y29tdXNySlBja21RRnJ5WVZtU3l4enVPSWduN0xLMUFrdE85Z2lGdDZRMDZsN3ZkRWg1dUJvanllcmNObG43U0ZoNkJwTWM5THdDdndlcktMUm5kN1pkR0JOa190QV9TbnlVU2VqanlBU0YyVHlYeVlFc3h2YVRTZw?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS inicia sus cuatro conciertos en Singapur dentro de su gira mundial 'Arirang' - Infobae (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Nuevo video: ATEEZ",
+   "body": "ATEEZ(에이티즈) log_logbook#244 (YouTube)",
+   "title_en": "New video: ATEEZ",
+   "body_en": "ATEEZ(에이티즈) log_logbook#244 (YouTube)",
+   "when": "2026-12-17T10:00:23Z",
+   "url": "https://www.youtube.com/watch?v=ycXOH2b32sQ"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "Go #Bananas w/#김종국 @GYMJONGKOOK 🍌 #LNGSHOT #SWISH (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "Go #Bananas w/#김종국 @GYMJONGKOOK 🍌 #LNGSHOT #SWISH (YouTube)",
+   "when": "2026-12-17T10:00:08Z",
+   "url": "https://www.youtube.com/watch?v=b0AsFsTkISA"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "[EPISODE] 'THE SIN : PARALLEL WORLD' 챌린지 비하인드 - ENHYPEN (엔하이픈) (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "[EPISODE] 'THE SIN : PARALLEL WORLD' 챌린지 비하인드 - ENHYPEN (엔하이픈) (YouTube)",
+   "when": "2026-12-17T09:59:55Z",
+   "url": "https://www.youtube.com/watch?v=_w_Gpf17egE"
+  },
   {
    "type": "comeback",
    "group": "skz",
@@ -50,6 +111,20 @@
    "body_en": "세븐틴 무리 대결 #정답행 #EP5 (YouTube)",
    "when": "2026-12-17T08:00:23Z",
    "url": "https://www.youtube.com/watch?v=PGPvXqb_tKI"
+  },
+  {
+   "type": "tour",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Gira: SEVENTEEN",
+   "body": "Seventeen ocupó el puesto 37 a nivel mundial en ingresos por giras, solo superado por BTS en Corea del Sur. - Vietnam.vn (Google Noticias)",
+   "title_en": "Tour: SEVENTEEN",
+   "body_en": "Seventeen ranked 37th worldwide in tour earnings, second only to BTS in South Korea. - Vietnam.vn (Google News)",
+   "when": "2026-12-17T07:53:38Z",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVR0amQxUHZTWVk3YnpaRFRRay0yX2lKRDdEZkd6TmR2MDByZ2pXeExTVzVTcFI5bTd0S1hrRk5ZcnlIMS1iMEJlQVBhaWptdW4yTVR2a0xSaGRxS09RQXdraHZwbzVjbndsZGRBTmg2SkhVS01QMmdkekI1eDVPelpTLV9nOHJKd3RuaXM0dWZ3dHdudnBzajY0WGpNa2FjdTVwdjVUaWZKakU?oc=5",
+   "src_lang": "es",
+   "body_orig": "Seventeen ocupó el puesto 37 a nivel mundial en ingresos por giras, solo superado por BTS en Corea del Sur. - Vietnam.vn (Google Noticias)",
+   "auto": true
   },
   {
    "type": "comeback",
@@ -125,6 +200,20 @@
    "body_en": "National Stadium, Singapore. Approximate time, check with the box office.",
    "when": "2026-12-17T03:01:50Z",
    "url": null
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "GIRA MUNDIAL DE BTS ‘ARIRANG’ EN YAKARTA: VISIÓN EN VIVO en Cinépolis - Gritaradio.com (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS WORLD TOUR ‘ARIRANG’ IN JAKARTA: LIVE VIEWING at Cinépolis - Gritaradio.com (Google Noticias)",
+   "when": "2026-12-17T00:44:13Z",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGpSNnU0aEtFaGhKRkdsYVdKajdYeUotTElTZWxqMzJvMEVfbWZpOUtSYzV3U2lsZmdrR1ZFcHpacWpwVkxkaXczWFhzLWJVUkpsX0puVGQ1SkRRcUMxSWtrcFhyUmhpREUxX01wQTNZUlhwMUEzWjQycTBFV2thRld2Q2xQbWdSdXpZ?oc=5",
+   "src_lang": "pt",
+   "body_orig": "BTS WORLD TOUR ‘ARIRANG’ IN JAKARTA: LIVE VIEWING en Cinépolis - Gritaradio.com (Google Noticias)",
+   "auto": true
   },
   {
    "type": "video",
@@ -625,89 +714,6 @@
    "body_en": "[KUUTE MANTE POP-UP] S.COUPS HAS LANDED 🛸 (YouTube)",
    "when": "2026-12-14T05:00:07Z",
    "url": "https://www.youtube.com/watch?v=zQsRUJcJcCg"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "With BABY ANGEL #MOMO 🩵🩷 #TWICE #트와이스 #NAYEON #나연 #MOMO #모모#NA_sty #BABY_ANGEL (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "With BABY ANGEL #MOMO 🩵🩷 #TWICE #트와이스 #NAYEON #나연 #MOMO #모모#NA_sty #BABY_ANGEL (YouTube)",
-   "when": "2026-12-14T04:00:04Z",
-   "url": "https://www.youtube.com/watch?v=ASc8GmQRv-0"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "Reparto de BTS World Tour: Love Yourself in Seoul (2018): actores y personajes - eCartelera (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "Cast of BTS World Tour: Love Yourself in Seoul (2018): Actors and Characters - eCartelera (Google News)",
-   "when": "2026-12-14T02:40:44Z",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQXzhYWlozczJWYWNRa19lTG5maWdEOTVMVm1BRnRyZ19SQXpNSnBrZFgzNkMwa1dnYWpaQjgwd1czdVo5RnRjR3NmRnJWMDlrWTVENnJRa3BUSjBGcjhUXzNKVDRZTTlHcnpmc09iVkVQWGZ4dVAwb0N6UWRCMjlVdWdUN0hKaDljbnNB?oc=5",
-   "src_lang": "es",
-   "body_orig": "Reparto de BTS World Tour: Love Yourself in Seoul (2018): actores y personajes - eCartelera (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "되고파 너의 오빠 #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "되고파 너의 오빠 #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-14T00:00:10Z",
-   "url": "https://www.youtube.com/watch?v=SgBGCy-31NA"
-  },
-  {
-   "type": "new_date",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "BTS agregó fechas en Sapporo (por confirmar)",
-   "body": "27 mar 2027, 28 mar 2027 en Daiwa House Premist Dome, Japón. Salió de un anuncio; la hora y los detalles están por confirmar.",
-   "title_en": "BTS added dates in Sapporo (to be confirmed)",
-   "body_en": "Mar 27, 2027, Mar 28, 2027 at Daiwa House Premist Dome, Japan.",
-   "when": "2026-12-13T23:10:11Z",
-   "url": "https://en.wikipedia.org/wiki/Arirang_World_Tour"
-  },
-  {
-   "type": "new_date",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "BTS agregó fechas en Tokio (por confirmar)",
-   "body": "8 abr 2027, 10 abr 2027, 11 abr 2027, 24 abr 2027, 25 abr 2027, 27 abr 2027, 28 abr 2027 en MUFG Stadium, Japón. Salió de un anuncio; la hora y los detalles están por confirmar.",
-   "title_en": "BTS added dates in Tokyo (to be confirmed)",
-   "body_en": "Apr 8, 2027, Apr 10, 2027, Apr 11, 2027, Apr 24, 2027, Apr 25, 2027, Apr 27, 2027, Apr 28, 2027 at MUFG Stadium, Japan.",
-   "when": "2026-12-13T23:10:11Z",
-   "url": "https://en.wikipedia.org/wiki/Arirang_World_Tour"
-  },
-  {
-   "type": "next_stop",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "BTS sigue a Singapur",
-   "body": "Cerró en Kuala Lumpur. Siguiente parada: Singapur, Singapur (17 dic, 19 dic, 20 dic, 22 dic), a unos 311 km.",
-   "title_en": "BTS moves on to Singapore",
-   "body_en": "Wrapped up in Kuala Lumpur. Next stop: Singapore, Singapore (Dec 17, Dec 19, Dec 20, Dec 22), about 311 km away.",
-   "when": "2026-12-13T23:10:11Z",
-   "url": null
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS, primera vez en la historia del Estadio Nacional de Japón con 7 conciertos... Se revela la última fecha de la gira mundial 'Aramura' - … (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS, first time in the history of the National Stadium of Japan with 7 concerts... The last date of the 'Aramura' world tour is revealed - … (Google News)",
-   "when": "2026-12-13T22:59:26Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSSXdYcTAzTWVTRFl3cHhVYWFSa2Vzck8tcG1lQklaLUluTTM4aFVaejc4V3IxRk9JSi02QWNDcFpxUWI1ZXVtd2RKeXAySlZ0UnRKdnBDMERGNjEwcEwzdGlnWU1pWUVSUFNRZGM4YTh6Qlc2ZVNlWg?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS, primera vez en la historia del Estadio Nacional de Japón con 7 conciertos... Se revela la última fecha de la gira mundial 'Aramura' - … (Google Noticias)",
-   "auto": true
   }
  ]
 }

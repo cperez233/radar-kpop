@@ -1,23 +1,5 @@
 {
  "sent": {
-  "news:6672f2b2e6bd08fa|ntfy": "2026-11-02T10:16:37Z",
-  "news:6672f2b2e6bd08fa|pub:radarkpop-skz-news": "2026-11-02T10:16:37Z",
-  "news:6672f2b2e6bd08fa|foro": "2026-11-02T10:16:37Z",
-  "news:91259e7d06cb30ad|ntfy": "2026-11-02T10:16:37Z",
-  "news:91259e7d06cb30ad|pub:radarkpop-skz-news": "2026-11-02T10:16:37Z",
-  "news:91259e7d06cb30ad|foro": "2026-11-02T10:16:37Z",
-  "official:enhypen:comeback:2026-11-02|ntfy": "2026-11-02T10:46:57Z",
-  "official:enhypen:comeback:2026-11-02|pub:radarkpop-enhypen-music": "2026-11-02T10:46:57Z",
-  "official:enhypen:comeback:2026-11-02|foro": "2026-11-02T10:46:57Z",
-  "weekly:2026-45|ntfy": "2026-11-02T13:01:08Z",
-  "weekly:2026-45|pub:radarkpop-semana": "2026-11-02T13:01:08Z",
-  "weekly:2026-45|foro": "2026-11-02T13:01:08Z",
-  "official:twice:comeback:2026-11-02|ntfy": "2026-11-02T13:01:08Z",
-  "official:twice:comeback:2026-11-02|pub:radarkpop-twice-music": "2026-11-02T13:01:08Z",
-  "official:twice:comeback:2026-11-02|foro": "2026-11-02T13:01:08Z",
-  "rel:seventeen:2026-11-03|ntfy": "2026-11-02T15:01:16Z",
-  "rel:seventeen:2026-11-03|pub:radarkpop-seventeen-music": "2026-11-02T15:01:16Z",
-  "rel:seventeen:2026-11-03|foro": "2026-11-02T15:01:16Z",
   "news:9c294fdfc8dcf2f8|ntfy": "2026-11-02T16:16:50Z",
   "news:9c294fdfc8dcf2f8|pub:radarkpop-bts-news": "2026-11-02T16:16:50Z",
   "news:9c294fdfc8dcf2f8|foro": "2026-11-02T16:16:50Z",
@@ -2945,7 +2927,26 @@
   "news:b8de6d6e9084d26c|feed": "2026-12-17T09:39:58Z",
   "news:64a8ac18672361a2|feed": "2026-12-17T09:39:58Z",
   "news:b5fdb6be05766159|feed": "2026-12-17T09:39:58Z",
-  "news:512f5c90985a7fe7|feed": "2026-12-17T09:39:58Z"
+  "news:512f5c90985a7fe7|feed": "2026-12-17T09:39:58Z",
+  "news:ae2b1b336ec35420|feed": "2026-12-17T16:11:52Z",
+  "news:ae2b1b336ec35420|ntfy": "2026-12-17T16:11:52Z",
+  "news:ae2b1b336ec35420|pub:radarkpop-bts-news": "2026-12-17T16:11:52Z",
+  "news:ae2b1b336ec35420|foro": "2026-12-17T16:11:52Z",
+  "news:ba55a8c816593189|feed": "2026-12-17T16:11:52Z",
+  "news:ba55a8c816593189|ntfy": "2026-12-17T16:11:52Z",
+  "news:ba55a8c816593189|pub:radarkpop-bts-news": "2026-12-17T16:11:52Z",
+  "news:ba55a8c816593189|foro": "2026-12-17T16:11:52Z",
+  "news:281a216b40bf57bb|feed": "2026-12-17T16:11:52Z",
+  "news:281a216b40bf57bb|ntfy": "2026-12-17T16:11:52Z",
+  "news:281a216b40bf57bb|pub:radarkpop-bts-news": "2026-12-17T16:11:52Z",
+  "news:281a216b40bf57bb|foro": "2026-12-17T16:11:52Z",
+  "news:e94fd772221978fa|feed": "2026-12-17T16:11:52Z",
+  "news:e94fd772221978fa|ntfy": "2026-12-17T16:11:52Z",
+  "news:e94fd772221978fa|pub:radarkpop-seventeen-news": "2026-12-17T16:11:52Z",
+  "news:e94fd772221978fa|foro": "2026-12-17T16:11:52Z",
+  "news:8e3ff4f97680b36b|feed": "2026-12-17T16:11:52Z",
+  "news:b5f13cf851ae0dd5|feed": "2026-12-17T16:11:52Z",
+  "news:0843d61d76d4f177|feed": "2026-12-17T16:11:52Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4217,7 +4218,6 @@
   }
  },
  "news_seen": [
-  "c558e6443ab0fda9",
   "c5772a3681957e8f",
   "c57c72fab3ba9938",
   "c59bf92582688e74",
@@ -4713,6 +4713,7 @@
   "e908d5628180edf8",
   "e92311b9b33e2f70",
   "e924263197407fb9",
+  "e94fd772221978fa",
   "e978423ee35a421f",
   "e99ac58337c231b1",
   "e9af62ea0b5cb07d",
@@ -5243,6 +5244,81 @@
     "world"
    ],
    "t": "2026-12-17T09:37:50Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "conciertos",
+    "cuatro",
+    "dentro",
+    "gira",
+    "inicia",
+    "mundial",
+    "singapur"
+   ],
+   "t": "2026-12-17T16:09:40Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "asia",
+    "captar",
+    "carrera",
+    "desata",
+    "gasto",
+    "gira",
+    "historica",
+    "turistico"
+   ],
+   "t": "2026-12-17T16:09:40Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "cinepolis",
+    "jakarta",
+    "live",
+    "tour",
+    "viewing",
+    "world"
+   ],
+   "t": "2026-12-17T16:09:40Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "000",
+    "aku",
+    "anos",
+    "cinta",
+    "concierto",
+    "despues",
+    "espectadores",
+    "extasis",
+    "jimin",
+    "kamu",
+    "malasia"
+   ],
+   "t": "2026-12-17T16:09:40Z"
+  },
+  {
+   "g": "seventeen",
+   "w": [
+    "bts",
+    "corea",
+    "giras",
+    "ingresos",
+    "mundial",
+    "nivel",
+    "ocupo",
+    "puesto",
+    "solo",
+    "superado",
+    "sur"
+   ],
+   "t": "2026-12-17T16:09:40Z"
   }
  ],
  "discord_threads": {
