@@ -1,6 +1,17 @@
 {
- "updated_at": "2026-12-16T22:48:35Z",
+ "updated_at": "2026-12-17T03:01:50Z",
  "alerts": [
+  {
+   "type": "stop_today",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Hoy BTS abre en Singapur",
+   "body": "National Stadium, Singapur. Hora aproximada, confirma en la boletería.",
+   "title_en": "Today BTS opens in Singapore",
+   "body_en": "National Stadium, Singapore. Approximate time, check with the box office.",
+   "when": "2026-12-17T03:01:50Z",
+   "url": null
+  },
   {
    "type": "video",
    "group": "seventeen",
@@ -694,17 +705,6 @@
    "body_en": "#윤마치 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @MRCHyouregonnaloveme (YouTube)",
    "when": "2026-12-13T06:00:31Z",
    "url": "https://www.youtube.com/watch?v=xKWjRSSkrzQ"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "level: extreme #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "level: extreme #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-13T04:00:08Z",
-   "url": "https://www.youtube.com/watch?v=nFtdiHcM-Lg"
   }
  ]
 }
