@@ -1,20 +1,5 @@
 {
  "sent": {
-  "news:9c294fdfc8dcf2f8|ntfy": "2026-11-02T16:16:50Z",
-  "news:9c294fdfc8dcf2f8|pub:radarkpop-bts-news": "2026-11-02T16:16:50Z",
-  "news:9c294fdfc8dcf2f8|foro": "2026-11-02T16:16:50Z",
-  "news:b50ae40864f184e3|ntfy": "2026-11-02T16:31:19Z",
-  "news:b50ae40864f184e3|pub:radarkpop-bts-news": "2026-11-02T16:31:19Z",
-  "news:b50ae40864f184e3|foro": "2026-11-02T16:31:19Z",
-  "news:f7c4a0da1b3ba2bc|ntfy": "2026-11-02T18:46:27Z",
-  "news:f7c4a0da1b3ba2bc|pub:radarkpop-bts-news": "2026-11-02T18:46:27Z",
-  "news:f7c4a0da1b3ba2bc|foro": "2026-11-02T18:46:27Z",
-  "news:14bd89d46fcb73ba|ntfy": "2026-11-02T19:16:27Z",
-  "news:14bd89d46fcb73ba|pub:radarkpop-bts-news": "2026-11-02T19:16:27Z",
-  "news:14bd89d46fcb73ba|foro": "2026-11-02T19:16:27Z",
-  "news:fca102204bef1f4e|ntfy": "2026-11-02T20:01:18Z",
-  "news:fca102204bef1f4e|pub:radarkpop-bts-news": "2026-11-02T20:01:18Z",
-  "news:fca102204bef1f4e|foro": "2026-11-02T20:01:18Z",
   "news:d5a0f89445b7e0a9|ntfy": "2026-11-02T22:01:17Z",
   "news:d5a0f89445b7e0a9|pub:radarkpop-bts-news": "2026-11-02T22:01:17Z",
   "news:d5a0f89445b7e0a9|foro": "2026-11-02T22:01:17Z",
@@ -2946,7 +2931,11 @@
   "news:e94fd772221978fa|foro": "2026-12-17T16:11:52Z",
   "news:8e3ff4f97680b36b|feed": "2026-12-17T16:11:52Z",
   "news:b5f13cf851ae0dd5|feed": "2026-12-17T16:11:52Z",
-  "news:0843d61d76d4f177|feed": "2026-12-17T16:11:52Z"
+  "news:0843d61d76d4f177|feed": "2026-12-17T16:11:52Z",
+  "news:bb8971044704d4e3|feed": "2026-12-17T20:40:20Z",
+  "news:bb8971044704d4e3|ntfy": "2026-12-17T20:40:20Z",
+  "news:bb8971044704d4e3|pub:radarkpop-lngshot-news": "2026-12-17T20:40:20Z",
+  "news:bb8971044704d4e3|foro": "2026-12-17T20:40:20Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4218,7 +4207,6 @@
   }
  },
  "news_seen": [
-  "c5772a3681957e8f",
   "c57c72fab3ba9938",
   "c59bf92582688e74",
   "c5afc1f1fb804aa0",
@@ -4987,6 +4975,7 @@
   "fdd10439f68077d2",
   "fddcc05c1a36b5c4",
   "fddfe5d268d69d65",
+  "fde69393858be74c",
   "fded445d7afc4a94",
   "fdf0a1f68f16fc99",
   "fe0c742a7bb314e3",
@@ -5319,6 +5308,21 @@
     "sur"
    ],
    "t": "2026-12-17T16:09:40Z"
+  },
+  {
+   "g": "lngshot",
+   "w": [
+    "boletos",
+    "cancela",
+    "concierto",
+    "fanaticos",
+    "hospedaje",
+    "jackson",
+    "reembolsa",
+    "vuelos",
+    "wang"
+   ],
+   "t": "2026-12-17T20:38:10Z"
   }
  ],
  "discord_threads": {

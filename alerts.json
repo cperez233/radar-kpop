@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-17T16:09:40Z",
+ "updated_at": "2026-12-17T20:38:10Z",
  "alerts": [
+  {
+   "type": "latam",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Latinoamérica: LNGSHOT",
+   "body": "Jackson Wang cancela concierto y reembolsa boletos, vuelos y hospedaje de sus fanáticos - El Sol de México (Google Noticias)",
+   "title_en": "Latin America: LNGSHOT",
+   "body_en": "Jackson Wang cancels concert and refunds tickets, flights and accommodation to his fans - El Sol de México (Google News)",
+   "when": "2026-12-17T17:42:45Z",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWWtxLUN3emVIWU9LRmFUbGtmQzd1Y0Jlalhxc1lUVm5ZVDItNk0zclhHTWphdU1xQ3MtZDRHdTNtN2s4TUhHMnlZd1BneU5YenVWRTNkRF9tZnpmZ1l6N0N0b24tRmFvQkxvS3J5alFTM0Y4Yi1qZWQ3SVRBcmxSYXYzbWd5bW1sSDdvRVNHVFZvc2hFZEZOTVdXNVo1Nlctd0hSdl85amRhUzJaRnNjMzNUektUY001aUpkZU95NU9GT3Z4LUFXeGxLSktCOHFCZmRxaW1yM1RYZ1k?oc=5",
+   "src_lang": "es",
+   "body_orig": "Jackson Wang cancela concierto y reembolsa boletos, vuelos y hospedaje de sus fanáticos - El Sol de México (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "tour",
    "group": "bts",
@@ -703,17 +717,6 @@
    "body_en": "책임회피🙅‍♂️ 책임happy🥳 #StrayKids #스트레이키즈 #방찬 #BangChan #YouMakeStrayKidsStay (YouTube)",
    "when": "2026-12-14T09:00:15Z",
    "url": "https://www.youtube.com/watch?v=WebZHrMdApk"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[KUUTE MANTE POP-UP] S.COUPS HAS LANDED 🛸 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[KUUTE MANTE POP-UP] S.COUPS HAS LANDED 🛸 (YouTube)",
-   "when": "2026-12-14T05:00:07Z",
-   "url": "https://www.youtube.com/watch?v=zQsRUJcJcCg"
   }
  ]
 }
