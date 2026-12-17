@@ -1,11 +1,5 @@
 {
  "sent": {
-  "official:seventeen:comeback:2026-11-02|ntfy": "2026-11-02T04:01:13Z",
-  "official:seventeen:comeback:2026-11-02|pub:radarkpop-seventeen-music": "2026-11-02T04:01:13Z",
-  "official:seventeen:comeback:2026-11-02|foro": "2026-11-02T04:01:13Z",
-  "news:ca44a3a51355801d|ntfy": "2026-11-02T05:01:04Z",
-  "news:ca44a3a51355801d|pub:radarkpop-bts-news": "2026-11-02T05:01:04Z",
-  "news:ca44a3a51355801d|foro": "2026-11-02T05:01:04Z",
   "news:6672f2b2e6bd08fa|ntfy": "2026-11-02T10:16:37Z",
   "news:6672f2b2e6bd08fa|pub:radarkpop-skz-news": "2026-11-02T10:16:37Z",
   "news:6672f2b2e6bd08fa|foro": "2026-11-02T10:16:37Z",
@@ -2927,7 +2921,31 @@
   "today:bts:bts-20261217-singapore|ntfy": "2026-12-17T03:05:53Z",
   "today:bts:bts-20261217-singapore|pub:radarkpop-bts-shows": "2026-12-17T03:05:53Z",
   "today:bts:bts-20261217-singapore|pub:radarkpop-pais-singapur": "2026-12-17T03:05:53Z",
-  "today:bts:bts-20261217-singapore|foro": "2026-12-17T03:05:53Z"
+  "today:bts:bts-20261217-singapore|foro": "2026-12-17T03:05:53Z",
+  "rel:skz:2026-12-17|feed": "2026-12-17T09:39:58Z",
+  "rel:skz:2026-12-17|ntfy": "2026-12-17T09:39:58Z",
+  "rel:skz:2026-12-17|pub:radarkpop-skz-music": "2026-12-17T09:39:58Z",
+  "rel:skz:2026-12-17|foro": "2026-12-17T09:39:58Z",
+  "news:bb754805da7ccdfc|feed": "2026-12-17T09:39:58Z",
+  "news:bb754805da7ccdfc|ntfy": "2026-12-17T09:39:58Z",
+  "news:bb754805da7ccdfc|pub:radarkpop-bts-news": "2026-12-17T09:39:58Z",
+  "news:bb754805da7ccdfc|foro": "2026-12-17T09:39:58Z",
+  "news:c1a259ea92434c92|feed": "2026-12-17T09:39:58Z",
+  "news:c1a259ea92434c92|ntfy": "2026-12-17T09:39:58Z",
+  "news:c1a259ea92434c92|pub:radarkpop-bts-news": "2026-12-17T09:39:58Z",
+  "news:c1a259ea92434c92|foro": "2026-12-17T09:39:58Z",
+  "news:a8453e2a942ae65f|feed": "2026-12-17T09:39:58Z",
+  "news:a8453e2a942ae65f|ntfy": "2026-12-17T09:39:58Z",
+  "news:a8453e2a942ae65f|pub:radarkpop-bts-news": "2026-12-17T09:39:58Z",
+  "news:a8453e2a942ae65f|foro": "2026-12-17T09:39:58Z",
+  "news:2e44e652989d76c0|feed": "2026-12-17T09:39:58Z",
+  "news:2e44e652989d76c0|ntfy": "2026-12-17T09:39:58Z",
+  "news:2e44e652989d76c0|pub:radarkpop-skz-news": "2026-12-17T09:39:58Z",
+  "news:2e44e652989d76c0|foro": "2026-12-17T09:39:58Z",
+  "news:b8de6d6e9084d26c|feed": "2026-12-17T09:39:58Z",
+  "news:64a8ac18672361a2|feed": "2026-12-17T09:39:58Z",
+  "news:b5fdb6be05766159|feed": "2026-12-17T09:39:58Z",
+  "news:512f5c90985a7fe7|feed": "2026-12-17T09:39:58Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -5002,52 +5020,6 @@
  ],
  "news_topics": [
   {
-   "g": "bts",
-   "w": [
-    "campin",
-    "cancha",
-    "concierto",
-    "extraccion",
-    "florida",
-    "grama",
-    "habilitan",
-    "primera",
-    "tras"
-   ],
-   "t": "2026-12-15T08:34:18Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "000",
-    "aku",
-    "anos",
-    "cinta",
-    "concierto",
-    "despues",
-    "espectadores",
-    "extasis",
-    "jimin",
-    "kamu",
-    "malasia"
-   ],
-   "t": "2026-12-15T08:34:18Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "ciudad",
-    "live",
-    "pop",
-    "proyeccion",
-    "run",
-    "tour",
-    "viewing",
-    "world"
-   ],
-   "t": "2026-12-15T08:34:18Z"
-  },
-  {
    "g": "seventeen",
    "w": [
     "follow",
@@ -5186,6 +5158,91 @@
     "vez"
    ],
    "t": "2026-12-16T22:48:35Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "campin",
+    "cancha",
+    "concierto",
+    "extraccion",
+    "florida",
+    "grama",
+    "habilitan",
+    "primera",
+    "tras"
+   ],
+   "t": "2026-12-17T09:37:50Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "310",
+    "400",
+    "dirige",
+    "economico",
+    "impacto",
+    "millones",
+    "singapur",
+    "tour",
+    "wones",
+    "world"
+   ],
+   "t": "2026-12-17T09:37:50Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "actuaciones",
+    "anuncian",
+    "arirang",
+    "concierto",
+    "dos",
+    "gira",
+    "jersey",
+    "mundial",
+    "nueva",
+    "pelicula"
+   ],
+   "t": "2026-12-17T09:37:50Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "137",
+    "abarrotan",
+    "aumentan",
+    "concierto",
+    "hoteleras",
+    "reservas",
+    "singapur",
+    "turistas"
+   ],
+   "t": "2026-12-17T09:37:50Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "album",
+    "digital",
+    "lanza",
+    "nuevo"
+   ],
+   "t": "2026-12-17T09:37:50Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "ciudad",
+    "live",
+    "pop",
+    "proyeccion",
+    "run",
+    "tour",
+    "viewing",
+    "world"
+   ],
+   "t": "2026-12-17T09:37:50Z"
   }
  ],
  "discord_threads": {

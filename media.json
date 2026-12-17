@@ -1,7 +1,127 @@
 {
- "updated_at": "2026-12-17T02:52:19Z",
+ "updated_at": "2026-12-17T09:29:32Z",
  "sample": false,
  "items": [
+  {
+   "type": "music",
+   "group": "skz",
+   "title": "SKZ-REPLAY 2026 Pt.2",
+   "kind": "Album",
+   "date": "2026-12-17",
+   "url": "https://music.apple.com/us/album/skz-replay-2026-pt-2/6844828720",
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/28/3a/8b283a10-46ec-fb86-b8d1-1ffc4d67f386/8809928959849_Cover.jpg/300x300bb.jpg",
+   "ytm_v": 6,
+   "tracks": [
+    {
+     "n": "Irreplaceable",
+     "ms": 187000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/03/1c/94031cfd-3330-1461-7910-ba9435fb2ad8/mzaf_15122032738176315693.plus.aac.p.m4a"
+    },
+    {
+     "n": "Christmas Love (Korean Version)",
+     "ms": 183000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/17/91/641791cb-b01c-3798-231a-941d72d2b8f9/mzaf_17613088550000736071.plus.aac.p.m4a"
+    },
+    {
+     "n": "VOLCANO",
+     "ms": 211000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/de/b5/16deb5d8-cf77-0c9d-a02d-d02b51da17b5/mzaf_8521857330246596177.plus.aac.p.m4a"
+    },
+    {
+     "n": "Snain",
+     "ms": 203000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/30/f9/9230f919-f2b0-46f2-077e-c6f3b6af7401/mzaf_4326284969470678892.plus.aac.p.m4a"
+    },
+    {
+     "n": "Hold On",
+     "ms": 213000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/63/0a/95630afd-33ef-b703-34ae-9f81e0ead2bb/mzaf_9333815185534164333.plus.aac.p.m4a"
+    },
+    {
+     "n": "Contradicting",
+     "ms": 198000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/f1/eb/75f1eb14-7f3b-bc88-8f7b-1e18ea416fd2/mzaf_16253962921342607841.plus.aac.p.m4a"
+    },
+    {
+     "n": "Miserable (You & Me)",
+     "ms": 155000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/1f/ed/c31fedf4-3487-d3bb-0f70-1eb0e51ddfcd/mzaf_17194430709609412427.plus.aac.p.m4a"
+    },
+    {
+     "n": "Want so BAD",
+     "ms": 202000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/ce/ec/b9ceecf1-38a0-227d-ed4a-1c6218b9b3bd/mzaf_10456298312471440946.plus.aac.p.m4a"
+    },
+    {
+     "n": "untitled",
+     "ms": 183000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/42/22/34422254-ffa9-f6ac-dc42-790349f1be31/mzaf_13922477552455138097.plus.aac.p.m4a"
+    },
+    {
+     "n": "Black Hole",
+     "ms": 217000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/a4/b7/3ca4b74d-5889-a8c8-48d4-7db4e5855477/mzaf_3345602597779101653.plus.aac.p.m4a"
+    },
+    {
+     "n": "Eternity",
+     "ms": 190000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/a0/f7/dea0f745-5439-de52-ca8d-135b81b66beb/mzaf_1389787641414187487.plus.aac.p.m4a"
+    },
+    {
+     "n": "13",
+     "ms": 229000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/c1/c8/1fc1c871-0d77-1a37-d8c4-cb266852951d/mzaf_9543763354121841845.plus.aac.p.m4a"
+    },
+    {
+     "n": "long for you",
+     "ms": 143000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/d2/4e/26d24efc-c115-5b50-fec7-3a7f0c167729/mzaf_11019969623896166111.plus.aac.p.m4a"
+    },
+    {
+     "n": "hey you",
+     "ms": 167000,
+     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/ee/17/daee178d-6dec-129f-67c3-a0df92c1bff4/mzaf_9031439663005733210.plus.aac.p.m4a"
+    }
+   ],
+   "ytm_try": "2026-12-17T09",
+   "spotify": "https://open.spotify.com/album/2ay9eYq6jeYv76mGoyw7gA"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "title": "STAY와 함께한 순간, Irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay",
+   "date": "2026-12-17",
+   "published": "2026-12-17T09:00:40Z",
+   "url": "https://www.youtube.com/watch?v=ec53wGo-N-w",
+   "image": "https://i.ytimg.com/vi/ec53wGo-N-w/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "title": "Our memories are irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay",
+   "date": "2026-12-17",
+   "published": "2026-12-17T05:32:01Z",
+   "url": "https://www.youtube.com/watch?v=7G-h8jEkRwY",
+   "image": "https://i.ytimg.com/vi/7G-h8jEkRwY/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "title": "세븐틴 무리 대결 #정답행 #EP5",
+   "date": "2026-12-17",
+   "published": "2026-12-17T08:00:23Z",
+   "url": "https://www.youtube.com/watch?v=PGPvXqb_tKI",
+   "image": "https://i.ytimg.com/vi/PGPvXqb_tKI/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "title": "no wonder coers are busy too #CORTIS #코르티스",
+   "date": "2026-12-17",
+   "published": "2026-12-17T04:00:25Z",
+   "url": "https://www.youtube.com/watch?v=qzTaXtdWYvg",
+   "image": "https://i.ytimg.com/vi/qzTaXtdWYvg/hqdefault.jpg"
+  },
   {
    "type": "video",
    "group": "bts",
@@ -19,15 +139,6 @@
    "published": "2026-12-16T10:59:34Z",
    "url": "https://www.youtube.com/watch?v=wgo4J1dxdYQ",
    "image": "https://i.ytimg.com/vi/wgo4J1dxdYQ/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "title": "Cause I want you back #StrayKids #스트레이키즈 #현진 #한 #YouMakeStrayKidsStay",
-   "date": "2026-12-16",
-   "published": "2026-12-16T09:00:38Z",
-   "url": "https://www.youtube.com/watch?v=wy4NilefxD4",
-   "image": "https://i.ytimg.com/vi/wy4NilefxD4/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -67,15 +178,6 @@
   },
   {
    "type": "video",
-   "group": "seventeen",
-   "title": "😘 kiss kiss shy shy 🤭 #JxJ #정한X조슈아#DREAMSCAPE",
-   "date": "2026-12-16",
-   "published": "2026-12-16T08:00:12Z",
-   "url": "https://www.youtube.com/watch?v=cZQriHxENFs",
-   "image": "https://i.ytimg.com/vi/cZQriHxENFs/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "enhypen",
    "title": "Billboard HOT 100?! CHEERS TO US, ENGENE💝#EN_IWantYou #THE_SIN_PARALLEL_WORLD #ENHYPEN",
    "date": "2026-12-16",
@@ -91,15 +193,6 @@
    "published": "2026-12-16T12:00:00Z",
    "url": "https://www.youtube.com/watch?v=EL48JWD4XwY",
    "image": "https://i.ytimg.com/vi/EL48JWD4XwY/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "title": "#에이핑크 #정은지 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @eunji3116",
-   "date": "2026-12-15",
-   "published": "2026-12-15T13:00:38Z",
-   "url": "https://www.youtube.com/watch?v=Q0FMMsBZeRA",
-   "image": "https://i.ytimg.com/vi/Q0FMMsBZeRA/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -136,15 +229,6 @@
    "published": "2026-12-15T11:59:58Z",
    "url": "https://www.youtube.com/watch?v=7pxN5xVQiN0",
    "image": "https://i.ytimg.com/vi/7pxN5xVQiN0/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "title": "오늘 연습곡 패션 #댄스부 #코어고 #CORTIS #코르티스 #CORTIS_FaSHioN",
-   "date": "2026-12-15",
-   "published": "2026-12-15T10:00:03Z",
-   "url": "https://www.youtube.com/watch?v=U7Aq_tWtdgE",
-   "image": "https://i.ytimg.com/vi/U7Aq_tWtdgE/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -240,7 +324,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/64/5e/d9645eaa-a9a6-96cc-96e6-34ba3fa8e250/mzaf_3699861929949260841.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-17T02"
+   "ytm_try": "2026-12-17T09"
   },
   {
    "type": "music",
@@ -289,7 +373,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-17T02"
+   "ytm_try": "2026-12-17T09"
   },
   {
    "type": "music",
@@ -307,7 +391,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/da/cc/badacc4d-875c-edcd-5004-39e477c9baa9/mzaf_6290537565215650350.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-17T02",
+   "ytm_try": "2026-12-17T09",
    "sp_try": "2026-12-17"
   },
   {
@@ -327,7 +411,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ee/a1/0feea18a-66e3-5364-919e-f56685c0d2d2/mzaf_2926928018918726965.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-17T02"
+   "ytm_try": "2026-12-17T09"
   },
   {
    "type": "music",
@@ -356,7 +440,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-17T02"
+   "ytm_try": "2026-12-17T09"
   },
   {
    "type": "music",
@@ -374,7 +458,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c9/79/6ac97982-749a-b44d-dbd4-25a4bad8d1a1/mzaf_130015778819592854.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-17T02",
+   "ytm_try": "2026-12-17T09",
    "sp_try": "2026-12-17"
   },
   {
@@ -414,7 +498,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-17T02"
+   "ytm_try": "2026-12-17T09"
   },
   {
    "type": "video",
@@ -579,7 +663,7 @@
    "url": "https://music.apple.com/us/album/twice-best-album-best-2015-2025-japanese-ver/6803033398",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/25/63/d4256363-1db3-8798-504b-17a90e7d463b/1200214831288.jpg/300x300bb.jpg",
    "ytm_v": 6,
-   "ytm_try": "2026-12-17T02",
+   "ytm_try": "2026-12-17T09",
    "sp_try": "2026-12-17"
   },
   {
@@ -645,76 +729,6 @@
    "published": "2026-08-17T09:00:25Z",
    "url": "https://www.youtube.com/watch?v=uw4OYow_v7Y",
    "image": "https://i.ytimg.com/vi/uw4OYow_v7Y/hqdefault.jpg"
-  },
-  {
-   "type": "music",
-   "group": "skz",
-   "title": "THIS & THAT (Cool Edition)",
-   "kind": "Album",
-   "date": "2026-08-08",
-   "url": "https://music.apple.com/us/album/this-that-cool-edition/6798751931",
-   "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/af/6b/f2af6b59-fbd0-60d7-0855-883cda56bf5f/8809928956862_Cover.jpg/300x300bb.jpg",
-   "ytm_v": 6,
-   "spotify": "https://open.spotify.com/album/46TYlDjLrEsOLFgxfxNiUy",
-   "ytm": "https://music.youtube.com/watch?v=4OVOdIwxL10",
-   "tracks": [
-    {
-     "n": "RUN IT",
-     "ms": 209000,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/33/f1/dc33f188-ab89-7c69-2437-5c71c653816b/mzaf_11934182596393887958.plus.aac.p.m4a"
-    },
-    {
-     "n": "This & That",
-     "ms": 185000,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/09/92/c2099226-c4ea-4053-ef4e-be837b51aa8d/mzaf_14673732276245679222.plus.aac.p.m4a"
-    },
-    {
-     "n": "After You",
-     "ms": 172000,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/93/de/5993debe-2fff-6a48-b5d2-22547af4d4cc/mzaf_15627982315485300752.plus.aac.p.m4a"
-    },
-    {
-     "n": "FARMING",
-     "ms": 151000,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/f9/90/31f99065-2aab-d787-52bb-8da12f8d8fb8/mzaf_12946595193662261865.plus.aac.p.m4a"
-    },
-    {
-     "n": "I Do",
-     "ms": 173000,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/2b/2b/d32b2be2-7c7b-1409-d571-3e8e77e670d8/mzaf_16191487713227929623.plus.aac.p.m4a"
-    },
-    {
-     "n": "Way Out",
-     "ms": 174000,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/0e/d2/8d0ed2bd-30e5-2b2a-0716-2129f1767734/mzaf_9518530407190634876.plus.aac.p.m4a"
-    },
-    {
-     "n": "Back Then",
-     "ms": 225000,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/13/a4/5513a4ad-67ea-39ff-b8a7-3d234ca73c64/mzaf_18219416302189077089.plus.aac.p.m4a"
-    },
-    {
-     "n": "This & That (Festival Version)",
-     "ms": 222000,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/28/92/f52892df-3465-d06e-f64a-265970d621b7/mzaf_654085591295568034.plus.aac.p.m4a"
-    },
-    {
-     "n": "This & That (Cool Version)",
-     "ms": 153635,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/94/19/789419d9-9132-b7a9-09e5-286afb50b239/mzaf_4857456517269391676.plus.aac.p.m4a"
-    },
-    {
-     "n": "This & That (Instrumental)",
-     "ms": 185000,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/ca/9f/a7ca9fb3-35ef-d94e-984c-6870f020887b/mzaf_565158353347639386.plus.aac.p.m4a"
-    },
-    {
-     "n": "This & That (Cool Edition Voice Memo)",
-     "ms": 103855,
-     "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/bd/c4/b1bdc434-07d5-1da0-bbe1-b5b585aa230c/mzaf_39664860882368930.plus.aac.p.m4a"
-    }
-   ],
-   "ytm_try": "2026-10-17T19"
   },
   {
    "type": "video",
@@ -1282,7 +1296,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/6e/b6/ca6eb65d-1886-b446-6d6c-e5af212f44f6/mzaf_6521200481313476122.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-17T02"
+   "ytm_try": "2026-12-17T09"
   },
   {
    "type": "music",
