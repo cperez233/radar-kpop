@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:50:38Z",
+  "updated_at": "2026-12-18T21:01:06Z",
   "source": "kworb.net (Spotify), YouTube Data API",
   "groups": {
     "bts": {
@@ -47,10 +47,10 @@
       "yt_subs": 102000000
     },
     "lngshot": {
-      "streams": 460085302,
+      "streams": 466939759,
       "top_song": {
         "title": "Moonwalkin'",
-        "streams": 130740615,
+        "streams": 131917018,
         "url": "https://open.spotify.com/track/46V2ciN6F5bxjQWityNhkY"
       },
       "listeners": 5165539,
@@ -99,15 +99,15 @@
         "streams": 312671637,
         "url": "https://open.spotify.com/track/34YVCoqIm08nbsxFSPL0Uh"
       },
-      "yt_subs": 8400000
+      "yt_subs": 8410000
     },
     "ateez": {
       "listeners": 8199766,
       "listeners_peak": 8282681,
-      "streams": 4458824157,
+      "streams": 4465817482,
       "top_song": {
         "title": "BOUNCY - K-HOT CHILLI PEPPERS",
-        "streams": 206149484,
+        "streams": 206377827,
         "url": "https://open.spotify.com/track/5VGdz8LeTx2M8LHe9iUSQU"
       },
       "yt_subs": 6060000
