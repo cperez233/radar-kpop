@@ -1,6 +1,39 @@
 {
- "updated_at": "2026-12-18T11:11:05Z",
+ "updated_at": "2026-12-18T16:55:20Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "THIS IS GOING #Bananas ⚡️ #LNGSHOT #SWISH (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "THIS IS GOING #Bananas ⚡️ #LNGSHOT #SWISH (YouTube)",
+   "when": "2026-12-18T14:30:27Z",
+   "url": "https://www.youtube.com/watch?v=vtWUdPh-EL4"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "[DK TIME] 도겸 - Nothing’s Gonna Change My Love for You COVER (원곡 : George Benson) (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "[DK TIME] 도겸 - Nothing’s Gonna Change My Love for You COVER (원곡 : George Benson) (YouTube)",
+   "when": "2026-12-18T12:59:59Z",
+   "url": "https://www.youtube.com/watch?v=LJYg2gew3NA"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "코어 몰래 팝업 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "코어 몰래 팝업 (YouTube)",
+   "when": "2026-12-18T11:59:57Z",
+   "url": "https://www.youtube.com/watch?v=hklg3BxP-cQ"
+  },
   {
    "type": "video",
    "group": "skz",
@@ -681,48 +714,6 @@
    "body_en": "here's a little gift 4 u🎁 #LNGSHOT #RYUL (YouTube)",
    "when": "2026-12-15T03:00:26Z",
    "url": "https://www.youtube.com/watch?v=jaEoOCopxcM"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "\"AKU CINTA KAMU♥\" Jimin de BTS, 11 años después, en concierto en Malasia: 92.000 espectadores \"en éxtasis\" - 스타뉴스 (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "\"AKU CINTA KAMU♥\" Jimin from BTS, 11 years later, in concert in Malaysia: 92,000 spectators \"in ecstasy\" - 스타뉴스 (Google News)",
-   "when": "2026-12-14T23:23:15Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BeHNYaXdURF8tMXZpbFlpV3V1dTEzN1VNVG4zYk9NUXNLYVUxQkQ5RTFWbGlaMEpjNm1TRTN3VTZ6SzVnd2xxNzZfRTk1cnNZYXI0NjZrMDhzTkNLbTdDUWZ6SFAxZll0RUNoWm9GaERFWWdReWtjUw?oc=5",
-   "src_lang": "es",
-   "body_orig": "\"AKU CINTA KAMU♥\" Jimin de BTS, 11 años después, en concierto en Malasia: 92.000 espectadores \"en éxtasis\" - 스타뉴스 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "Tras extracción de grama para El Campín por concierto de BTS, habilitan primera cancha en La Florida - Noticias Caracol (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "After grass extraction for El Campín for a BTS concert, they enable the first field in La Florida - Caracol News (Google News)",
-   "when": "2026-12-14T21:48:02Z",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTmJZOHdWdkc1RFJ0OEV2cVRHZDVqT0dwWXluanBPeW9MVHZTWkI2T09XdzJvWGpQZjhMVml4eFZEZjVMOTMxTWcwSUZTemg0YVJYb2hNRFdiRXUtVkJpM2ZIT0dFVWxNVjVEWDF1SDJvLW1xamxRV0FRX1lIbjI5UWdURm5fWWdGS1B3WGxFS25fbzBDUklud3JLMUs5Y3hic0ZXZW9nek0zVWxmeXlKZ3NCUGdYOWw4SWRoR01FbjVCbE1HWHc2WkRsblZqVDcwM3JHYTBSQ1pNelk1UmI3bDNsN0swRzDSAfQBQVVfeXFMUEs1Ri1GV1E0YWlOclBlLWkwMHZhQlBnZDZwSkQ3WjkySW5qN2Rsd0Q5VE5TbmhpTlFkcm1aLW83ZHh2NmlETEZ1aFR5bnlsNWdIOV9YTC1LX1JyRGRaOUQ1TVduTTJIeF9aUGdZSVQyRVB5T29WTmFxb1VVcDIzQ0hhWUdzWGw1NEFqdGtmNWNqXzBQVzRVNTQ2eG1KS2dlVWdqSlJYLTRfdzJlbURtdlFJMFJqNk0xeDNaWkJKMDBVRGhQdld1M0FCMVFEeVZieDRWSkdwXzg2U1gzV0d3ZVl5OThVckxoa0tITDNxNEd3d0htRQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "Tras extracción de grama para El Campín por concierto de BTS, habilitan primera cancha en La Florida - Noticias Caracol (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Gira: Stray Kids",
-   "body": "K-pop en la Ciudad: proyección de “Stray Kids RUN IT World Tour Live Viewing” - Municipalidad de San Miguel de Tucumán (Google Noticias)",
-   "title_en": "Tour: Stray Kids",
-   "body_en": "K-pop in the City: screening of “Stray Kids RUN IT World Tour Live Viewing” - Municipality of San Miguel de Tucumán (Google News)",
-   "when": "2026-12-14T16:42:28Z",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUl9vUkN0VFhOdXhjNjczUUFTVXpqWVNYUnlnR3NjME4xcVNUZFN6ek5YYzhaLXd2amZOSmdqV1BtRjFfTkxPLTJqc1g5d0VFTUdzenJZSERQbFVQTjJvNGVlbURXcTVUWjVTNnlHM2dScERPQ0JkS0xJajZoOFU5amdfVVdlSllpNUJRZGdoN003VmN5U2lvMEtXT3o1VGtTNXJjZG5BVnF2WnljamVaWDRzT1Z1TE52MmhFOXR3?oc=5",
-   "src_lang": "es",
-   "body_orig": "K-pop en la Ciudad: proyección de “Stray Kids RUN IT World Tour Live Viewing” - Municipalidad de San Miguel de Tucumán (Google Noticias)",
-   "auto": true
   }
  ]
 }

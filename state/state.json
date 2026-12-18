@@ -1,17 +1,5 @@
 {
  "sent": {
-  "official:cortis:tour:2026-11-03|ntfy": "2026-11-03T12:01:12Z",
-  "official:cortis:tour:2026-11-03|pub:radarkpop-cortis-shows": "2026-11-03T12:01:12Z",
-  "official:cortis:tour:2026-11-03|foro": "2026-11-03T12:01:12Z",
-  "official:skz:tour:2026-11-03|ntfy": "2026-11-03T14:01:22Z",
-  "official:skz:tour:2026-11-03|pub:radarkpop-skz-shows": "2026-11-03T14:01:22Z",
-  "official:skz:tour:2026-11-03|foro": "2026-11-03T14:01:22Z",
-  "news:0d14b551da073dec|ntfy": "2026-11-03T15:01:25Z",
-  "news:0d14b551da073dec|pub:radarkpop-skz-news": "2026-11-03T15:01:25Z",
-  "news:0d14b551da073dec|foro": "2026-11-03T15:01:25Z",
-  "news:3056d348582c6b34|ntfy": "2026-11-03T15:31:09Z",
-  "news:3056d348582c6b34|pub:radarkpop-bts-news": "2026-11-03T15:31:09Z",
-  "news:3056d348582c6b34|foro": "2026-11-03T15:31:09Z",
   "news:488cf825a374b797|ntfy": "2026-11-03T18:17:05Z",
   "news:488cf825a374b797|pub:radarkpop-bts-news": "2026-11-03T18:17:05Z",
   "news:488cf825a374b797|foro": "2026-11-03T18:17:05Z",
@@ -2917,7 +2905,10 @@
   "news:2fcde2b939770e8d|feed": "2026-12-18T11:13:13Z",
   "news:e5621890a1486043|feed": "2026-12-18T11:13:13Z",
   "news:3bf38f5db30d4d7e|feed": "2026-12-18T11:13:13Z",
-  "news:6d3e322f2194e22b|feed": "2026-12-18T11:13:13Z"
+  "news:6d3e322f2194e22b|feed": "2026-12-18T11:13:13Z",
+  "news:925570afe3e64bcc|feed": "2026-12-18T16:57:50Z",
+  "news:16e750ba56a4b532|feed": "2026-12-18T16:57:50Z",
+  "news:cf9182f988fca640|feed": "2026-12-18T16:57:50Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4189,7 +4180,6 @@
   }
  },
  "news_seen": [
-  "c5c49059d0432e67",
   "c5c59a9ec5728000",
   "c5d847ca15c61b7c",
   "c5fb1ca15730cd20",
@@ -4345,6 +4335,7 @@
   "cf7a2c7c50c0bcc3",
   "cf8004556f016740",
   "cf8b9f4730133ab8",
+  "cf9182f988fca640",
   "cf99bbe6d91e4eab",
   "cfa384031ef9ad58",
   "cfbd2b899461f14e",
@@ -4991,96 +4982,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "anuncia",
-    "arirang",
-    "conciertos",
-    "fechas",
-    "gira",
-    "habra",
-    "japon",
-    "mexico",
-    "nueve"
-   ],
-   "t": "2026-12-16T15:24:08Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "2026",
-    "impacta",
-    "japon",
-    "musica",
-    "tour",
-    "world"
-   ],
-   "t": "2026-12-16T15:24:08Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "favoritos",
-    "futuro",
-    "gira",
-    "jung",
-    "kook",
-    "lugares",
-    "preguntas",
-    "responde",
-    "sobre",
-    "tokio"
-   ],
-   "t": "2026-12-16T15:24:08Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "900",
-    "cheil",
-    "conquista",
-    "deja",
-    "gira",
-    "jugada",
-    "junto",
-    "millones",
-    "movil",
-    "mundial",
-    "visualizaciones"
-   ],
-   "t": "2026-12-16T15:24:08Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "2018",
-    "actores",
-    "love",
-    "personajes",
-    "reparto",
-    "seoul",
-    "tour",
-    "world",
-    "yourself"
-   ],
-   "t": "2026-12-16T15:24:08Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "bateria",
-    "caos",
-    "concierto",
-    "cuando",
-    "desato",
-    "entre",
-    "exploto",
-    "externa",
-    "publico"
-   ],
-   "t": "2026-12-16T15:24:08Z"
-  },
   {
    "g": "bts",
    "w": [

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T11:03:25Z",
+ "updated_at": "2026-12-18T16:47:56Z",
  "sample": false,
  "items": [
   {
@@ -19,6 +19,24 @@
    "published": "2026-12-18T09:00:28Z",
    "url": "https://www.youtube.com/watch?v=vf7skgFvSMI",
    "image": "https://i.ytimg.com/vi/vf7skgFvSMI/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "title": "THIS IS GOING #Bananas ⚡️ #LNGSHOT #SWISH",
+   "date": "2026-12-18",
+   "published": "2026-12-18T14:30:27Z",
+   "url": "https://www.youtube.com/watch?v=vtWUdPh-EL4",
+   "image": "https://i.ytimg.com/vi/vtWUdPh-EL4/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "title": "[DK TIME] 도겸 - Nothing’s Gonna Change My Love for You COVER (원곡 : George Benson)",
+   "date": "2026-12-18",
+   "published": "2026-12-18T12:59:59Z",
+   "url": "https://www.youtube.com/watch?v=LJYg2gew3NA",
+   "image": "https://i.ytimg.com/vi/LJYg2gew3NA/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -46,6 +64,15 @@
    "published": "2026-12-18T09:38:28Z",
    "url": "https://www.youtube.com/watch?v=kr3_BAo8gPI",
    "image": "https://i.ytimg.com/vi/kr3_BAo8gPI/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "title": "코어 몰래 팝업",
+   "date": "2026-12-18",
+   "published": "2026-12-18T11:59:57Z",
+   "url": "https://www.youtube.com/watch?v=hklg3BxP-cQ",
+   "image": "https://i.ytimg.com/vi/hklg3BxP-cQ/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -138,7 +165,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/ee/17/daee178d-6dec-129f-67c3-a0df92c1bff4/mzaf_9031439663005733210.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-18T11"
+   "ytm_try": "2026-12-18T16"
   },
   {
    "type": "video",
@@ -166,15 +193,6 @@
    "published": "2026-12-17T10:00:08Z",
    "url": "https://www.youtube.com/watch?v=b0AsFsTkISA",
    "image": "https://i.ytimg.com/vi/b0AsFsTkISA/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "title": "세븐틴 무리 대결 #정답행 #EP5",
-   "date": "2026-12-17",
-   "published": "2026-12-17T08:00:23Z",
-   "url": "https://www.youtube.com/watch?v=PGPvXqb_tKI",
-   "image": "https://i.ytimg.com/vi/PGPvXqb_tKI/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -223,30 +241,12 @@
   },
   {
    "type": "video",
-   "group": "lngshot",
-   "title": "right on time ᵒᵒʰ ᵒᵒʰ ♪ #LNGSHOT #WannaGo #SWISH",
-   "date": "2026-12-16",
-   "published": "2026-12-16T03:00:00Z",
-   "url": "https://www.youtube.com/watch?v=SEXhe5hGchM",
-   "image": "https://i.ytimg.com/vi/SEXhe5hGchM/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "enhypen",
    "title": "Billboard HOT 100?! CHEERS TO US, ENGENE💝#EN_IWantYou #THE_SIN_PARALLEL_WORLD #ENHYPEN",
    "date": "2026-12-16",
    "published": "2026-12-16T09:33:21Z",
    "url": "https://www.youtube.com/watch?v=eieWXqRPCOg",
    "image": "https://i.ytimg.com/vi/eieWXqRPCOg/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "title": "@내친구들 #CORTIS #코르티스",
-   "date": "2026-12-16",
-   "published": "2026-12-16T12:00:00Z",
-   "url": "https://www.youtube.com/watch?v=EL48JWD4XwY",
-   "image": "https://i.ytimg.com/vi/EL48JWD4XwY/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -324,7 +324,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/64/5e/d9645eaa-a9a6-96cc-96e6-34ba3fa8e250/mzaf_3699861929949260841.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-18T11"
+   "ytm_try": "2026-12-18T16"
   },
   {
    "type": "music",
@@ -373,7 +373,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-18T11"
+   "ytm_try": "2026-12-18T16"
   },
   {
    "type": "music",
@@ -391,7 +391,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/da/cc/badacc4d-875c-edcd-5004-39e477c9baa9/mzaf_6290537565215650350.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-18T11",
+   "ytm_try": "2026-12-18T16",
    "sp_try": "2026-12-18"
   },
   {
@@ -411,7 +411,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ee/a1/0feea18a-66e3-5364-919e-f56685c0d2d2/mzaf_2926928018918726965.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-18T11"
+   "ytm_try": "2026-12-18T16"
   },
   {
    "type": "music",
@@ -440,7 +440,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-18T11"
+   "ytm_try": "2026-12-18T16"
   },
   {
    "type": "music",
@@ -458,7 +458,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c9/79/6ac97982-749a-b44d-dbd4-25a4bad8d1a1/mzaf_130015778819592854.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-18T11",
+   "ytm_try": "2026-12-18T16",
    "sp_try": "2026-12-18"
   },
   {
@@ -498,7 +498,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-18T11"
+   "ytm_try": "2026-12-18T16"
   },
   {
    "type": "video",
@@ -663,7 +663,7 @@
    "url": "https://music.apple.com/us/album/twice-best-album-best-2015-2025-japanese-ver/6803033398",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/25/63/d4256363-1db3-8798-504b-17a90e7d463b/1200214831288.jpg/300x300bb.jpg",
    "ytm_v": 6,
-   "ytm_try": "2026-12-18T11",
+   "ytm_try": "2026-12-18T16",
    "sp_try": "2026-12-18"
   },
   {
@@ -1296,7 +1296,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/6e/b6/ca6eb65d-1886-b446-6d6c-e5af212f44f6/mzaf_6521200481313476122.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-18T11"
+   "ytm_try": "2026-12-18T16"
   },
   {
    "type": "music",
