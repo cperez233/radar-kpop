@@ -1,26 +1,5 @@
 {
  "sent": {
-  "news:d5a0f89445b7e0a9|ntfy": "2026-11-02T22:01:17Z",
-  "news:d5a0f89445b7e0a9|pub:radarkpop-bts-news": "2026-11-02T22:01:17Z",
-  "news:d5a0f89445b7e0a9|foro": "2026-11-02T22:01:17Z",
-  "news:58fe34385b96a895|ntfy": "2026-11-02T22:16:12Z",
-  "news:58fe34385b96a895|pub:radarkpop-bts-news": "2026-11-02T22:16:12Z",
-  "news:58fe34385b96a895|foro": "2026-11-02T22:16:12Z",
-  "news:2aa08a7fe54e2d1f|ntfy": "2026-11-02T23:47:05Z",
-  "news:2aa08a7fe54e2d1f|pub:radarkpop-cortis-news": "2026-11-02T23:47:05Z",
-  "news:2aa08a7fe54e2d1f|foro": "2026-11-02T23:47:05Z",
-  "official:twice:comeback:2026-11-03|ntfy": "2026-11-03T00:01:16Z",
-  "official:twice:comeback:2026-11-03|pub:radarkpop-twice-music": "2026-11-03T00:01:16Z",
-  "official:twice:comeback:2026-11-03|foro": "2026-11-03T00:01:16Z",
-  "official:lngshot:comeback:2026-11-03|ntfy": "2026-11-03T00:01:16Z",
-  "official:lngshot:comeback:2026-11-03|pub:radarkpop-lngshot-music": "2026-11-03T00:01:16Z",
-  "official:lngshot:comeback:2026-11-03|foro": "2026-11-03T00:01:16Z",
-  "official:seventeen:comeback:2026-11-03|ntfy": "2026-11-03T00:01:16Z",
-  "official:seventeen:comeback:2026-11-03|pub:radarkpop-seventeen-music": "2026-11-03T00:01:16Z",
-  "official:seventeen:comeback:2026-11-03|foro": "2026-11-03T00:01:16Z",
-  "official:ateez:comeback:2026-11-03|ntfy": "2026-11-03T00:01:16Z",
-  "official:ateez:comeback:2026-11-03|pub:radarkpop-ateez-music": "2026-11-03T00:01:16Z",
-  "official:ateez:comeback:2026-11-03|foro": "2026-11-03T00:01:16Z",
   "news:ed865c1b58456054|ntfy": "2026-11-03T02:46:50Z",
   "news:ed865c1b58456054|pub:radarkpop-bts-news": "2026-11-03T02:46:50Z",
   "news:ed865c1b58456054|foro": "2026-11-03T02:46:50Z",
@@ -2935,7 +2914,11 @@
   "news:bb8971044704d4e3|feed": "2026-12-17T20:40:20Z",
   "news:bb8971044704d4e3|ntfy": "2026-12-17T20:40:20Z",
   "news:bb8971044704d4e3|pub:radarkpop-lngshot-news": "2026-12-17T20:40:20Z",
-  "news:bb8971044704d4e3|foro": "2026-12-17T20:40:20Z"
+  "news:bb8971044704d4e3|foro": "2026-12-17T20:40:20Z",
+  "news:e54135c3cbea4680|feed": "2026-12-18T00:05:15Z",
+  "news:e54135c3cbea4680|ntfy": "2026-12-18T00:05:15Z",
+  "news:e54135c3cbea4680|pub:radarkpop-bts-news": "2026-12-18T00:05:15Z",
+  "news:e54135c3cbea4680|foro": "2026-12-18T00:05:15Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4207,7 +4190,6 @@
   }
  },
  "news_seen": [
-  "c57c72fab3ba9938",
   "c59bf92582688e74",
   "c5afc1f1fb804aa0",
   "c5c49059d0432e67",
@@ -4660,6 +4642,7 @@
   "e500ea2f4c6c2819",
   "e5185867176037ec",
   "e53d9a455b431e35",
+  "e54135c3cbea4680",
   "e54b82dbd77b53aa",
   "e563cb39a6876844",
   "e571d889e4ec2e79",
@@ -5323,6 +5306,17 @@
     "wang"
    ],
    "t": "2026-12-17T20:38:10Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2026",
+    "ano",
+    "cinepolis",
+    "concierto",
+    "despide"
+   ],
+   "t": "2026-12-18T00:03:01Z"
   }
  ],
  "discord_threads": {

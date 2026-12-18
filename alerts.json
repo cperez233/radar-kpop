@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-17T20:38:10Z",
+ "updated_at": "2026-12-18T00:03:01Z",
  "alerts": [
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "Concierto de BTS en Cinépolis despide el año 2026 - Robotto.mx (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS concert at Cinépolis to close out 2026 - Robotto.mx (Google News)",
+   "when": "2026-12-17T19:15:36Z",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHM1WVBCQTg4UUtiS1h1dnB4WG9uNkJvUXdqS2FjOFl4UVRfOW5yZ2NBZDJZVnMyTXZ5aXVNaWItSzZCUVUyeUJpSS0zQW9RV0pzVC00WWJ4UW82S3Q4a0llM3JEc3pLazlzMkhzWWtQMGlMNklHS1ZTSVpQVzZSVXBtV1pMXzg?oc=5",
+   "src_lang": "es",
+   "body_orig": "Concierto de BTS en Cinépolis despide el año 2026 - Robotto.mx (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "latam",
    "group": "lngshot",
@@ -706,17 +720,6 @@
    "src_lang": "ko",
    "body_orig": "Concierto de BTS en Malasia: supera el récord de Coldplay y alcanza la cifra histórica más alta con 92.000 asistentes [K-EYES] - 스타뉴스 (Google Noticias)",
    "auto": true
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "책임회피🙅‍♂️ 책임happy🥳 #StrayKids #스트레이키즈 #방찬 #BangChan #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "책임회피🙅‍♂️ 책임happy🥳 #StrayKids #스트레이키즈 #방찬 #BangChan #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-14T09:00:15Z",
-   "url": "https://www.youtube.com/watch?v=WebZHrMdApk"
   }
  ]
 }
