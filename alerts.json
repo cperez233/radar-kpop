@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-18T00:03:01Z",
+ "updated_at": "2026-12-18T04:57:57Z",
  "alerts": [
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "La gira \"Arirang\" de BTS supera el billón de wones en ventas y mejora los resultados de HYBE - 재경일보 (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS's \"Arirang\" tour surpasses 1 trillion won in sales, improves HYBE's results - 재경일보 (Google News)",
+   "when": "2026-12-18T00:30:11Z",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DYXY4NU5mZmFQbWQ4bjlhNGFINDdGSnNMaVU1eGo0WTF4Q1I1SEZSSFNYQWFCUFVFbkFGYmVMQ0xTY2JKMzNwM0xRSk52TzJ1N3BJbHZKb0VkNG00NkVsTTlR?oc=5",
+   "src_lang": "es",
+   "body_orig": "La gira \"Arirang\" de BTS supera el billón de wones en ventas y mejora los resultados de HYBE - 재경일보 (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "tour",
    "group": "bts",
@@ -706,20 +720,6 @@
    "body_en": "[♥ Kids Room(하트키즈룸) Returns] Ep.02 Seungmin (YouTube)",
    "when": "2026-12-14T11:00:00Z",
    "url": "https://www.youtube.com/watch?v=zlBQHTxHjC0"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "Concierto de BTS en Malasia: supera el récord de Coldplay y alcanza la cifra histórica más alta con 92 000 asistentes [K-EYES] - Star News (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS Concert in Malaysia: Breaks Coldplay's Record and Reaches the Highest Number in History with 92,000 Attendees [K-EYES] - Star News (Google News)",
-   "when": "2026-12-14T09:06:13Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0N01fUnRTQVVLSXpWVjVzVllMUUF5SU1WVUEzdHYyOGNBcEMxM3c4bFRXNVByZ0VqWVFRRC1mX1gxTmdQWmtFSFBpSndyWnNjV2FTZzYyRWdqZGxGb1o5UzVOZDVCNmhuQXFVSVlSZ3lMMEZWcUhmVQ?oc=5",
-   "src_lang": "ko",
-   "body_orig": "Concierto de BTS en Malasia: supera el récord de Coldplay y alcanza la cifra histórica más alta con 92.000 asistentes [K-EYES] - 스타뉴스 (Google Noticias)",
-   "auto": true
   }
  ]
 }

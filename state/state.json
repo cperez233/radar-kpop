@@ -1,17 +1,5 @@
 {
  "sent": {
-  "news:ed865c1b58456054|ntfy": "2026-11-03T02:46:50Z",
-  "news:ed865c1b58456054|pub:radarkpop-bts-news": "2026-11-03T02:46:50Z",
-  "news:ed865c1b58456054|foro": "2026-11-03T02:46:50Z",
-  "news:320c70351f2d0401|ntfy": "2026-11-03T02:46:50Z",
-  "news:320c70351f2d0401|pub:radarkpop-bts-news": "2026-11-03T02:46:50Z",
-  "news:320c70351f2d0401|foro": "2026-11-03T02:46:50Z",
-  "news:e8f10e5fd3502615|ntfy": "2026-11-03T02:46:50Z",
-  "news:e8f10e5fd3502615|pub:radarkpop-bts-news": "2026-11-03T02:46:50Z",
-  "news:e8f10e5fd3502615|foro": "2026-11-03T02:46:50Z",
-  "news:acc4375ec5a04c05|ntfy": "2026-11-03T04:46:43Z",
-  "news:acc4375ec5a04c05|pub:radarkpop-bts-news": "2026-11-03T04:46:43Z",
-  "news:acc4375ec5a04c05|foro": "2026-11-03T04:46:43Z",
   "official:ateez:tour:2026-11-03|ntfy": "2026-11-03T09:01:11Z",
   "official:ateez:tour:2026-11-03|pub:radarkpop-ateez-shows": "2026-11-03T09:01:11Z",
   "official:ateez:tour:2026-11-03|foro": "2026-11-03T09:01:11Z",
@@ -2918,7 +2906,11 @@
   "news:e54135c3cbea4680|feed": "2026-12-18T00:05:15Z",
   "news:e54135c3cbea4680|ntfy": "2026-12-18T00:05:15Z",
   "news:e54135c3cbea4680|pub:radarkpop-bts-news": "2026-12-18T00:05:15Z",
-  "news:e54135c3cbea4680|foro": "2026-12-18T00:05:15Z"
+  "news:e54135c3cbea4680|foro": "2026-12-18T00:05:15Z",
+  "news:8317151b7ac0ab86|feed": "2026-12-18T05:00:46Z",
+  "news:8317151b7ac0ab86|ntfy": "2026-12-18T05:00:46Z",
+  "news:8317151b7ac0ab86|pub:radarkpop-bts-news": "2026-12-18T05:00:46Z",
+  "news:8317151b7ac0ab86|foro": "2026-12-18T05:00:46Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4993,37 +4985,6 @@
  ],
  "news_topics": [
   {
-   "g": "seventeen",
-   "w": [
-    "follow",
-    "japan",
-    "live",
-    "taquilla",
-    "tour",
-    "viewing"
-   ],
-   "t": "2026-12-16T04:01:41Z"
-  },
-  {
-   "g": "ateez",
-   "w": [
-    "200",
-    "aaa",
-    "agota",
-    "billboard",
-    "consecutivas",
-    "cuatro",
-    "entradas",
-    "europea",
-    "gira",
-    "logra",
-    "nominado",
-    "premio",
-    "semanas"
-   ],
-   "t": "2026-12-16T04:01:41Z"
-  },
-  {
    "g": "bts",
    "w": [
     "anuncia",
@@ -5317,6 +5278,52 @@
     "despide"
    ],
    "t": "2026-12-18T00:03:01Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "billon",
+    "gira",
+    "hybe",
+    "mejora",
+    "resultados",
+    "supera",
+    "ventas",
+    "wones"
+   ],
+   "t": "2026-12-18T04:57:57Z"
+  },
+  {
+   "g": "seventeen",
+   "w": [
+    "follow",
+    "japan",
+    "live",
+    "taquilla",
+    "tour",
+    "viewing"
+   ],
+   "t": "2026-12-18T04:57:57Z"
+  },
+  {
+   "g": "ateez",
+   "w": [
+    "200",
+    "aaa",
+    "agota",
+    "billboard",
+    "consecutivas",
+    "cuatro",
+    "entradas",
+    "europea",
+    "gira",
+    "logra",
+    "nominado",
+    "premio",
+    "semanas"
+   ],
+   "t": "2026-12-18T04:57:57Z"
   }
  ],
  "discord_threads": {
