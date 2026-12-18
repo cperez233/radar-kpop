@@ -1,6 +1,86 @@
 {
- "updated_at": "2026-12-18T04:57:57Z",
+ "updated_at": "2026-12-18T11:11:05Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "🐥.｡oO(🐈‍⬛) #StrayKids #스트레이키즈 #필릭스 #Felix #YouMakeStrayKidsStay (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "🐥.｡oO(🐈‍⬛) #StrayKids #스트레이키즈 #필릭스 #Felix #YouMakeStrayKidsStay (YouTube)",
+   "when": "2026-12-18T11:00:13Z",
+   "url": "https://www.youtube.com/watch?v=IomCA-YBKPs"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "데뷔 12년 차 세븐틴의 속마음 #정답행 #EP5 (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "데뷔 12년 차 세븐틴의 속마음 #정답행 #EP5 (YouTube)",
+   "when": "2026-12-18T11:00:01Z",
+   "url": "https://www.youtube.com/watch?v=Ds-iFXNdVuQ"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "삐그덕 삐그덕 #JUNGWON #SUNGHOON #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "삐그덕 삐그덕 #JUNGWON #SUNGHOON #ENHYPEN (YouTube)",
+   "when": "2026-12-18T09:38:28Z",
+   "url": "https://www.youtube.com/watch?v=kr3_BAo8gPI"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "La condición de Jungkook de BTS durante un concierto reciente genera grandes preocupaciones (Koreaboo)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS Jungkook’s Condition During Recent Concert Sparks Major Concerns (Koreaboo)",
+   "when": "2026-12-18T09:30:36Z",
+   "url": "https://www.koreaboo.com/news/bts-jungkook-condition-concert-sparks-concerns/",
+   "src_lang": "en",
+   "body_orig": "BTS Jungkook’s Condition During Recent Concert Sparks Major Concerns (Koreaboo)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Nuevo video: TWICE",
+   "body": "Yes, I am MOMO. Behind the Scenes (YouTube)",
+   "title_en": "New video: TWICE",
+   "body_en": "Yes, I am MOMO. Behind the Scenes (YouTube)",
+   "when": "2026-12-18T09:00:28Z",
+   "url": "https://www.youtube.com/watch?v=vf7skgFvSMI"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "mission: reach the hat 🎅 #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "mission: reach the hat 🎅 #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-18T09:00:10Z",
+   "url": "https://www.youtube.com/watch?v=bxY56v4is88"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "[KUUTE MANTE] NUMBERED BY S.COUPS & MINGYU 🖊️ (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "[KUUTE MANTE] NUMBERED BY S.COUPS & MINGYU 🖊️ (YouTube)",
+   "when": "2026-12-18T07:59:59Z",
+   "url": "https://www.youtube.com/watch?v=_2mbJhB9OB0"
+  },
   {
    "type": "tour",
    "group": "bts",
@@ -643,83 +723,6 @@
    "src_lang": "es",
    "body_orig": "K-pop en la Ciudad: proyección de “Stray Kids RUN IT World Tour Live Viewing” - Municipalidad de San Miguel de Tucumán (Google Noticias)",
    "auto": true
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "사랑하는 우리 둘이 언제나 이대로🍒 #Shorts (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "사랑하는 우리 둘이 언제나 이대로🍒 #Shorts (YouTube)",
-   "when": "2026-12-14T14:00:21Z",
-   "url": "https://www.youtube.com/watch?v=2tsTgnWstaU"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "#DAY6 #원필 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @DAY6Official (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "#DAY6 #원필 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @DAY6Official (YouTube)",
-   "when": "2026-12-14T13:00:28Z",
-   "url": "https://www.youtube.com/watch?v=rLG3Jrk5amM"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "𝙧𝙪𝙣𝙣𝙞𝙣’ 𝙧𝙪𝙣𝙣𝙞𝙣’… where you #WannaGo?🏃 #LNGSHOT #SWISH (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "𝙧𝙪𝙣𝙣𝙞𝙣’ 𝙧𝙪𝙣𝙣𝙞𝙣’… where you #WannaGo?🏃 #LNGSHOT #SWISH (YouTube)",
-   "when": "2026-12-14T13:00:13Z",
-   "url": "https://www.youtube.com/watch?v=-V2SF70A1a4"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "#RUN_IT_TAIPEI Recap 🏁 #StrayKids #스트레이키즈 #RUN_IT #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "#RUN_IT_TAIPEI Recap 🏁 #StrayKids #스트레이키즈 #RUN_IT #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-14T12:00:28Z",
-   "url": "https://www.youtube.com/watch?v=jHeFaF-axJQ"
-  },
-  {
-   "type": "video",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Nuevo video: BTS",
-   "body": "‘Body to Body’ (feat. ARMY) in Kuala Lumpur (YouTube)",
-   "title_en": "New video: BTS",
-   "body_en": "‘Body to Body’ (feat. ARMY) in Kuala Lumpur (YouTube)",
-   "when": "2026-12-14T11:00:21Z",
-   "url": "https://www.youtube.com/watch?v=MPM6cfKaYz4"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "LNGSHOT - Spotify CLOSER | Behind the Scenes (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "LNGSHOT - Spotify CLOSER | Behind the Scenes (YouTube)",
-   "when": "2026-12-14T11:00:01Z",
-   "url": "https://www.youtube.com/watch?v=rhr5Gn1BFEk"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "[♥ Kids Room(하트키즈룸) Returns] Ep.02 Seungmin (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "[♥ Kids Room(하트키즈룸) Returns] Ep.02 Seungmin (YouTube)",
-   "when": "2026-12-14T11:00:00Z",
-   "url": "https://www.youtube.com/watch?v=zlBQHTxHjC0"
   }
  ]
 }

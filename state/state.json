@@ -1,8 +1,5 @@
 {
  "sent": {
-  "official:ateez:tour:2026-11-03|ntfy": "2026-11-03T09:01:11Z",
-  "official:ateez:tour:2026-11-03|pub:radarkpop-ateez-shows": "2026-11-03T09:01:11Z",
-  "official:ateez:tour:2026-11-03|foro": "2026-11-03T09:01:11Z",
   "official:cortis:tour:2026-11-03|ntfy": "2026-11-03T12:01:12Z",
   "official:cortis:tour:2026-11-03|pub:radarkpop-cortis-shows": "2026-11-03T12:01:12Z",
   "official:cortis:tour:2026-11-03|foro": "2026-11-03T12:01:12Z",
@@ -2910,7 +2907,17 @@
   "news:8317151b7ac0ab86|feed": "2026-12-18T05:00:46Z",
   "news:8317151b7ac0ab86|ntfy": "2026-12-18T05:00:46Z",
   "news:8317151b7ac0ab86|pub:radarkpop-bts-news": "2026-12-18T05:00:46Z",
-  "news:8317151b7ac0ab86|foro": "2026-12-18T05:00:46Z"
+  "news:8317151b7ac0ab86|foro": "2026-12-18T05:00:46Z",
+  "news:4f20de8a8f4a740d|feed": "2026-12-18T11:13:13Z",
+  "news:4f20de8a8f4a740d|ntfy": "2026-12-18T11:13:13Z",
+  "news:4f20de8a8f4a740d|pub:radarkpop-bts-news": "2026-12-18T11:13:13Z",
+  "news:4f20de8a8f4a740d|foro": "2026-12-18T11:13:13Z",
+  "news:03ae9ef99199a102|feed": "2026-12-18T11:13:13Z",
+  "news:d28a2ab0a0c09ede|feed": "2026-12-18T11:13:13Z",
+  "news:2fcde2b939770e8d|feed": "2026-12-18T11:13:13Z",
+  "news:e5621890a1486043|feed": "2026-12-18T11:13:13Z",
+  "news:3bf38f5db30d4d7e|feed": "2026-12-18T11:13:13Z",
+  "news:6d3e322f2194e22b|feed": "2026-12-18T11:13:13Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4182,8 +4189,6 @@
   }
  },
  "news_seen": [
-  "c59bf92582688e74",
-  "c5afc1f1fb804aa0",
   "c5c49059d0432e67",
   "c5c59a9ec5728000",
   "c5d847ca15c61b7c",
@@ -4376,6 +4381,7 @@
   "d2578eff5c33f969",
   "d25e74a9a1f3e7fc",
   "d278a740e98b03f0",
+  "d28a2ab0a0c09ede",
   "d2987a971752159d",
   "d29eebea31790037",
   "d2a4b23ec1c606e3",
@@ -4636,6 +4642,7 @@
   "e53d9a455b431e35",
   "e54135c3cbea4680",
   "e54b82dbd77b53aa",
+  "e5621890a1486043",
   "e563cb39a6876844",
   "e571d889e4ec2e79",
   "e5768d48c71e00c1",
@@ -5324,6 +5331,20 @@
     "semanas"
    ],
    "t": "2026-12-18T04:57:57Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "concerns",
+    "concert",
+    "condition",
+    "during",
+    "jungkooks",
+    "major",
+    "recent",
+    "sparks"
+   ],
+   "t": "2026-12-18T11:11:05Z"
   }
  ],
  "discord_threads": {
