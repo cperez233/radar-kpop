@@ -1,8 +1,5 @@
 {
  "sent": {
-  "news:415aad538c852c89|feed": "2026-11-04T09:01:29Z",
-  "news:13fdc7c3f1b85f77|feed": "2026-11-04T09:01:29Z",
-  "news:0227af52a60514a4|feed": "2026-11-04T09:01:29Z",
   "news:fc951866a6422435|feed": "2026-11-04T11:31:57Z",
   "news:fc951866a6422435|ntfy": "2026-11-04T11:31:57Z",
   "news:fc951866a6422435|pub:radarkpop-bts-news": "2026-11-04T11:31:57Z",
@@ -2840,7 +2837,14 @@
   "news:bc205b443f1e492d|pub:radarkpop-skz-news": "2026-12-19T00:31:25Z",
   "news:bc205b443f1e492d|foro": "2026-12-19T00:31:25Z",
   "news:e5d09cc7b85528f3|feed": "2026-12-19T05:49:02Z",
-  "news:2c4c5d797bc86aff|feed": "2026-12-19T05:49:02Z"
+  "news:2c4c5d797bc86aff|feed": "2026-12-19T05:49:02Z",
+  "news:bf353e663b35dc99|feed": "2026-12-19T11:11:59Z",
+  "news:bf353e663b35dc99|ntfy": "2026-12-19T11:11:59Z",
+  "news:bf353e663b35dc99|pub:radarkpop-bts-news": "2026-12-19T11:11:59Z",
+  "news:bf353e663b35dc99|foro": "2026-12-19T11:11:59Z",
+  "news:6fff4e9460a8e960|feed": "2026-12-19T11:11:59Z",
+  "news:5512d0f0f8f004c2|feed": "2026-12-19T11:11:59Z",
+  "news:e6d2e43f2129afb8|feed": "2026-12-19T11:11:59Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4112,7 +4116,6 @@
   }
  },
  "news_seen": [
-  "c5fb1ca15730cd20",
   "c603a512ed439282",
   "c61238f80b0d0d8f",
   "c61aa9ac35565fc2",
@@ -4582,6 +4585,7 @@
   "e687b419d3678b96",
   "e699a2562a60b4b4",
   "e6b9097a11ccbd39",
+  "e6d2e43f2129afb8",
   "e6fe469faa63dc1e",
   "e708b146e58d1fd0",
   "e7242d5b21286f18",
@@ -4917,91 +4921,6 @@
   {
    "g": "bts",
    "w": [
-    "campin",
-    "cancha",
-    "concierto",
-    "extraccion",
-    "florida",
-    "grama",
-    "habilitan",
-    "primera",
-    "tras"
-   ],
-   "t": "2026-12-17T09:37:50Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "310",
-    "400",
-    "dirige",
-    "economico",
-    "impacto",
-    "millones",
-    "singapur",
-    "tour",
-    "wones",
-    "world"
-   ],
-   "t": "2026-12-17T09:37:50Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "actuaciones",
-    "anuncian",
-    "arirang",
-    "concierto",
-    "dos",
-    "gira",
-    "jersey",
-    "mundial",
-    "nueva",
-    "pelicula"
-   ],
-   "t": "2026-12-17T09:37:50Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "137",
-    "abarrotan",
-    "aumentan",
-    "concierto",
-    "hoteleras",
-    "reservas",
-    "singapur",
-    "turistas"
-   ],
-   "t": "2026-12-17T09:37:50Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "album",
-    "digital",
-    "lanza",
-    "nuevo"
-   ],
-   "t": "2026-12-17T09:37:50Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "ciudad",
-    "live",
-    "pop",
-    "proyeccion",
-    "run",
-    "tour",
-    "viewing",
-    "world"
-   ],
-   "t": "2026-12-17T09:37:50Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "arirang",
     "conciertos",
     "cuatro",
@@ -5187,6 +5106,58 @@
     "rompe"
    ],
    "t": "2026-12-19T00:29:17Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "310",
+    "400",
+    "dirige",
+    "economico",
+    "impacto",
+    "millones",
+    "singapur",
+    "tour",
+    "wones",
+    "world"
+   ],
+   "t": "2026-12-19T11:09:49Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "adelanto",
+    "arirang",
+    "concierto",
+    "jersey",
+    "nueva",
+    "revela"
+   ],
+   "t": "2026-12-19T11:09:49Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "album",
+    "digital",
+    "lanza",
+    "nuevo"
+   ],
+   "t": "2026-12-19T11:09:49Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "ciudad",
+    "live",
+    "pop",
+    "proyeccion",
+    "run",
+    "tour",
+    "viewing",
+    "world"
+   ],
+   "t": "2026-12-19T11:09:49Z"
   }
  ],
  "discord_threads": {
