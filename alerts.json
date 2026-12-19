@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T11:09:49Z",
+ "updated_at": "2026-12-19T19:47:23Z",
  "alerts": [
   {
    "type": "video",
@@ -251,6 +251,20 @@
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWWtxLUN3emVIWU9LRmFUbGtmQzd1Y0Jlalhxc1lUVm5ZVDItNk0zclhHTWphdU1xQ3MtZDRHdTNtN2s4TUhHMnlZd1BneU5YenVWRTNkRF9tZnpmZ1l6N0N0b24tRmFvQkxvS3J5alFTM0Y4Yi1qZWQ3SVRBcmxSYXYzbWd5bW1sSDdvRVNHVFZvc2hFZEZOTVdXNVo1Nlctd0hSdl85amRhUzJaRnNjMzNUektUY001aUpkZU95NU9GT3Z4LUFXeGxLSktCOHFCZmRxaW1yM1RYZ1k?oc=5",
    "src_lang": "es",
    "body_orig": "Jackson Wang cancela concierto y reembolsa boletos, vuelos y hospedaje de sus fanáticos - El Sol de México (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "La histórica gira de BTS desata una carrera por captar el gasto turístico en Asia - El Periódico (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS's historic tour sparks a race to capture tourist spending in Asia - El Periódico (Google News)",
+   "when": "2026-12-17T15:42:55Z",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNckZ5c0czWThQTkwtMHBLRVpFSmtuYWctQVpYVWRnWFhrb0JwVTdfVk42ekZ1NU9US2NJZFBSd2pKRDBBR2RzLW8zVTdGbEJDbnUzUkd5aFlEaDQwdjF4T19NYWhRWERsSEMxUkVFOVhBQXFzVW5CVnkxZjJkTEpjdkt4UEpNWDE5M1Z2TkRZSEhDNlZPVU9NR1hMMXhRbjTSAZ8BQVVfeXFMT0k4Wmg4X2JnTWhOczZDWVN5LUw2RmtjWW1FUUpCcm1FazFtdXJmZVZtckRIMDZQMDhrR2hOdGcxWEtXNkJ6d3NyNzJQNXduZTdiQ3RaVTRrQ09odURhVFFUQUJGMEdzWGVWbVphejN3bWFFUGJvSWx5SEg4VWhxVWJhQXZfQjREaktjTEtLYk80bUN1dHZGajlvc0FvSS1V?oc=5",
+   "src_lang": "es",
+   "body_orig": "La histórica gira de BTS desata una carrera por captar el gasto turístico en Asia - El Periódico (Google Noticias)",
    "auto": true
   },
   {
@@ -712,17 +726,6 @@
    "body_en": "[SKZ VLOG] Felix : Sunshine Vlog 11 (YouTube)",
    "when": "2026-12-15T11:00:04Z",
    "url": "https://www.youtube.com/watch?v=tT-khGd37Oo"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "도겸과 정한 〈정답 없는 여행〉 EP.5 Official Clip (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "도겸과 정한 〈정답 없는 여행〉 EP.5 Official Clip (YouTube)",
-   "when": "2026-12-15T10:59:59Z",
-   "url": "https://www.youtube.com/watch?v=pKU7SD1jeXU"
   }
  ]
 }

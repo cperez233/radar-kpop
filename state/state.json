@@ -1,21 +1,5 @@
 {
  "sent": {
-  "news:0aa812791c6c9fad|feed": "2026-11-04T18:16:23Z",
-  "news:0aa812791c6c9fad|ntfy": "2026-11-04T18:16:23Z",
-  "news:0aa812791c6c9fad|pub:radarkpop-bts-news": "2026-11-04T18:16:23Z",
-  "news:0aa812791c6c9fad|foro": "2026-11-04T18:16:23Z",
-  "news:3a1330bf5a3a4adb|feed": "2026-11-04T19:01:16Z",
-  "news:3a1330bf5a3a4adb|ntfy": "2026-11-04T19:01:16Z",
-  "news:3a1330bf5a3a4adb|pub:radarkpop-bts-news": "2026-11-04T19:01:16Z",
-  "news:3a1330bf5a3a4adb|foro": "2026-11-04T19:01:16Z",
-  "news:2135cb6f851ab708|feed": "2026-11-04T19:32:18Z",
-  "news:2135cb6f851ab708|ntfy": "2026-11-04T19:32:18Z",
-  "news:2135cb6f851ab708|pub:radarkpop-bts-news": "2026-11-04T19:32:18Z",
-  "news:2135cb6f851ab708|foro": "2026-11-04T19:32:18Z",
-  "news:1d7a35cf05f8ca50|feed": "2026-11-04T19:32:18Z",
-  "news:1d7a35cf05f8ca50|ntfy": "2026-11-04T19:32:18Z",
-  "news:1d7a35cf05f8ca50|pub:radarkpop-bts-news": "2026-11-04T19:32:18Z",
-  "news:1d7a35cf05f8ca50|foro": "2026-11-04T19:32:18Z",
   "news:76cafef18bc6c21a|feed": "2026-11-04T22:32:17Z",
   "news:76cafef18bc6c21a|ntfy": "2026-11-04T22:32:17Z",
   "news:76cafef18bc6c21a|pub:radarkpop-bts-news": "2026-11-04T22:32:17Z",
@@ -2835,7 +2819,11 @@
   "news:bf353e663b35dc99|foro": "2026-12-19T11:11:59Z",
   "news:6fff4e9460a8e960|feed": "2026-12-19T11:11:59Z",
   "news:5512d0f0f8f004c2|feed": "2026-12-19T11:11:59Z",
-  "news:e6d2e43f2129afb8|feed": "2026-12-19T11:11:59Z"
+  "news:e6d2e43f2129afb8|feed": "2026-12-19T11:11:59Z",
+  "news:5021737347694a37|feed": "2026-12-19T19:49:12Z",
+  "news:5021737347694a37|ntfy": "2026-12-19T19:49:12Z",
+  "news:5021737347694a37|pub:radarkpop-bts-news": "2026-12-19T19:49:12Z",
+  "news:5021737347694a37|foro": "2026-12-19T19:49:12Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4910,81 +4898,6 @@
  ],
  "news_topics": [
   {
-   "g": "bts",
-   "w": [
-    "arirang",
-    "conciertos",
-    "cuatro",
-    "dentro",
-    "gira",
-    "inicia",
-    "mundial",
-    "singapur"
-   ],
-   "t": "2026-12-17T16:09:40Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "asia",
-    "captar",
-    "carrera",
-    "desata",
-    "gasto",
-    "gira",
-    "historica",
-    "turistico"
-   ],
-   "t": "2026-12-17T16:09:40Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "arirang",
-    "cinepolis",
-    "jakarta",
-    "live",
-    "tour",
-    "viewing",
-    "world"
-   ],
-   "t": "2026-12-17T16:09:40Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "000",
-    "aku",
-    "anos",
-    "cinta",
-    "concierto",
-    "despues",
-    "espectadores",
-    "extasis",
-    "jimin",
-    "kamu",
-    "malasia"
-   ],
-   "t": "2026-12-17T16:09:40Z"
-  },
-  {
-   "g": "seventeen",
-   "w": [
-    "bts",
-    "corea",
-    "giras",
-    "ingresos",
-    "mundial",
-    "nivel",
-    "ocupo",
-    "puesto",
-    "solo",
-    "superado",
-    "sur"
-   ],
-   "t": "2026-12-17T16:09:40Z"
-  },
-  {
    "g": "lngshot",
    "w": [
     "boletos",
@@ -5149,6 +5062,47 @@
     "world"
    ],
    "t": "2026-12-19T11:09:49Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "conciertos",
+    "cuatro",
+    "dentro",
+    "gira",
+    "inicia",
+    "mundial",
+    "singapur"
+   ],
+   "t": "2026-12-19T19:47:23Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "asia",
+    "captar",
+    "carrera",
+    "desata",
+    "gasto",
+    "gira",
+    "historica",
+    "turistico"
+   ],
+   "t": "2026-12-19T19:47:23Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "cinepolis",
+    "jakarta",
+    "live",
+    "tour",
+    "viewing",
+    "world"
+   ],
+   "t": "2026-12-19T19:47:23Z"
   }
  ],
  "discord_threads": {
