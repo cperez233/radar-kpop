@@ -1,6 +1,34 @@
 {
- "updated_at": "2026-12-18T16:55:20Z",
+ "updated_at": "2026-12-19T00:29:17Z",
  "alerts": [
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS permitirá revivir su gira ‘ARIRANG’ desde siete perspectivas - LA NUEVA TENDENCIA - (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS will allow them to relive their 'ARIRANG' tour from seven perspectives - THE NEW TREND - (Google News)",
+   "when": "2026-12-19T00:08:26Z",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMllfWWQ0Zk55R2VjT1VLbWk5MjFTV0NYSExtODh1TTl6NDQ3eEpoQjlHSG5uZ0I2RnB4NGl1Y05QRlQxNXRJQ0VDX095eHc2cVQ0ZklWbVhSNTFuZjVDT1ZRUnNBTEYyMFRwSUhYdjNoSnRNU08tcUpaaVhJa2l0b1hfMHhsbkFWdGhMcjk4enlkYWZqSmpOSWs3T3lQRExkNHhlV2JNbHFmdw?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS permitirá revivir su gira ‘ARIRANG’ desde siete perspectivas - LA NUEVA TENDENCIA - (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "comeback",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Comeback: Stray Kids",
+   "body": "¡Stray Kids lo hace de nuevo! Su nuevo álbum conquista México y rompe récords - Tú en línea (Google Noticias)",
+   "title_en": "Comeback: Stray Kids",
+   "body_en": "Stray Kids does it again! Their new album conquers Mexico and breaks records - Tú online (Google News)",
+   "when": "2026-12-18T21:29:33Z",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcGdaS05qMDFuTm5IUDNIR1dPRDllZFF2QlNnRG1MUmIzX0g0MDRoLXp6bXRXX1JhLVBEYTlLZ3BHS1EtUWR0M204ZTNsdjZueE1MengxUFZwN3pnWTlvNVJoM3ZCeDFrT04tUEg3VHNvbWtCNEdlbm9mSnE0WHJ0SkhHZUpfamdncElhMDVaajVvb3FSb1ZIMi1sX0FGZk93ZkU2bXp4alh2YXNsZnZnbG5DRVdkd9IBwwFBVV95cUxNZkZxLVVSTmlFanRiR01PVE5idUpKd215Mmh2MUlMM25zeHY0TVBpOU43Nk9PWVRFdDh1TFJMNWpENEc4S0lxNGRET1RReU9nREtjZkVWYkx3SElsOUphR1M0Sm1nc2puX21iSG1aQkFyaWpGQTNxejktZzNnbkNkTDl5c21KN1l5LTFIMmRrT3hpQnpIajVxNXg2Sm1OUFR5bjRPeWpJWkJEYjNDaUV2SjR4WUgzSG1pSEl3Z3R1QWpYWGM?oc=5",
+   "src_lang": "es",
+   "body_orig": "¡Stray Kids lo hace de nuevo! Su nuevo álbum conquista México y rompe récords - Tú en línea (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "video",
    "group": "lngshot",
@@ -692,28 +720,6 @@
    "body_en": "baby keep us company🫶 #LNGSHOT #WannaGo #SWISH (YouTube)",
    "when": "2026-12-15T09:00:16Z",
    "url": "https://www.youtube.com/watch?v=GG8Ym2uxTnQ"
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "NINA 님과 해, 쩌는 짓 😎 #Shorts (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "NINA 님과 해, 쩌는 짓 😎 #Shorts (YouTube)",
-   "when": "2026-12-15T08:00:18Z",
-   "url": "https://www.youtube.com/watch?v=rOPLfaeLyrU"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "here's a little gift 4 u🎁 #LNGSHOT #RYUL (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "here's a little gift 4 u🎁 #LNGSHOT #RYUL (YouTube)",
-   "when": "2026-12-15T03:00:26Z",
-   "url": "https://www.youtube.com/watch?v=jaEoOCopxcM"
   }
  ]
 }

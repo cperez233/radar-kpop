@@ -1,31 +1,5 @@
 {
  "sent": {
-  "news:b4abf168efb586f7|feed": "2026-11-03T21:16:52Z",
-  "news:b4abf168efb586f7|ntfy": "2026-11-03T21:16:52Z",
-  "news:b4abf168efb586f7|pub:radarkpop-bts-news": "2026-11-03T21:16:52Z",
-  "news:b4abf168efb586f7|foro": "2026-11-03T21:16:52Z",
-  "news:581f071e170d6c3d|feed": "2026-11-03T22:01:19Z",
-  "news:581f071e170d6c3d|foro": "2026-11-03T22:01:19Z",
-  "news:0f6d07645cb9074c|feed": "2026-11-03T22:23:52Z",
-  "news:0f6d07645cb9074c|ntfy": "2026-11-03T22:23:52Z",
-  "news:0f6d07645cb9074c|pub:radarkpop-bts-news": "2026-11-03T22:23:52Z",
-  "news:0f6d07645cb9074c|foro": "2026-11-03T22:23:52Z",
-  "official:twice:comeback:2026-11-04|feed": "2026-11-04T00:01:16Z",
-  "official:twice:comeback:2026-11-04|ntfy": "2026-11-04T00:01:16Z",
-  "official:twice:comeback:2026-11-04|pub:radarkpop-twice-music": "2026-11-04T00:01:16Z",
-  "official:twice:comeback:2026-11-04|foro": "2026-11-04T00:01:16Z",
-  "official:lngshot:comeback:2026-11-04|feed": "2026-11-04T00:01:16Z",
-  "official:lngshot:comeback:2026-11-04|ntfy": "2026-11-04T00:01:16Z",
-  "official:lngshot:comeback:2026-11-04|pub:radarkpop-lngshot-music": "2026-11-04T00:01:16Z",
-  "official:lngshot:comeback:2026-11-04|foro": "2026-11-04T00:01:16Z",
-  "official:seventeen:comeback:2026-11-04|feed": "2026-11-04T00:01:16Z",
-  "official:seventeen:comeback:2026-11-04|ntfy": "2026-11-04T00:01:16Z",
-  "official:seventeen:comeback:2026-11-04|pub:radarkpop-seventeen-music": "2026-11-04T00:01:16Z",
-  "official:seventeen:comeback:2026-11-04|foro": "2026-11-04T00:01:16Z",
-  "official:ateez:comeback:2026-11-04|feed": "2026-11-04T00:01:16Z",
-  "official:ateez:comeback:2026-11-04|ntfy": "2026-11-04T00:01:16Z",
-  "official:ateez:comeback:2026-11-04|pub:radarkpop-ateez-music": "2026-11-04T00:01:16Z",
-  "official:ateez:comeback:2026-11-04|foro": "2026-11-04T00:01:16Z",
   "official:skz:tour:2026-11-04|feed": "2026-11-04T04:31:07Z",
   "official:skz:tour:2026-11-04|ntfy": "2026-11-04T04:31:07Z",
   "official:skz:tour:2026-11-04|pub:radarkpop-skz-shows": "2026-11-04T04:31:07Z",
@@ -2860,7 +2834,15 @@
   "news:6d3e322f2194e22b|feed": "2026-12-18T11:13:13Z",
   "news:925570afe3e64bcc|feed": "2026-12-18T16:57:50Z",
   "news:16e750ba56a4b532|feed": "2026-12-18T16:57:50Z",
-  "news:cf9182f988fca640|feed": "2026-12-18T16:57:50Z"
+  "news:cf9182f988fca640|feed": "2026-12-18T16:57:50Z",
+  "news:e4bc0d77f72e06b1|feed": "2026-12-19T00:31:25Z",
+  "news:e4bc0d77f72e06b1|ntfy": "2026-12-19T00:31:25Z",
+  "news:e4bc0d77f72e06b1|pub:radarkpop-bts-news": "2026-12-19T00:31:25Z",
+  "news:e4bc0d77f72e06b1|foro": "2026-12-19T00:31:25Z",
+  "news:bc205b443f1e492d|feed": "2026-12-19T00:31:25Z",
+  "news:bc205b443f1e492d|ntfy": "2026-12-19T00:31:25Z",
+  "news:bc205b443f1e492d|pub:radarkpop-skz-news": "2026-12-19T00:31:25Z",
+  "news:bc205b443f1e492d|foro": "2026-12-19T00:31:25Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4132,7 +4114,6 @@
   }
  },
  "news_seen": [
-  "c5c59a9ec5728000",
   "c5d847ca15c61b7c",
   "c5fb1ca15730cd20",
   "c603a512ed439282",
@@ -4579,6 +4560,7 @@
   "e48127db5014a6d6",
   "e4a94de0a8275670",
   "e4b9a4b815d44b14",
+  "e4bc0d77f72e06b1",
   "e4e812851bab9960",
   "e500ea2f4c6c2819",
   "e5185867176037ec",
@@ -4937,25 +4919,6 @@
   {
    "g": "bts",
    "w": [
-    "aramura",
-    "conciertos",
-    "estadio",
-    "fecha",
-    "gira",
-    "historia",
-    "japon",
-    "mundial",
-    "nacional",
-    "primera",
-    "revela",
-    "ultima",
-    "vez"
-   ],
-   "t": "2026-12-16T22:48:35Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "campin",
     "cancha",
     "concierto",
@@ -5198,6 +5161,34 @@
     "sparks"
    ],
    "t": "2026-12-18T11:11:05Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "desde",
+    "gira",
+    "nueva",
+    "permitira",
+    "perspectivas",
+    "revivir",
+    "siete",
+    "tendencia"
+   ],
+   "t": "2026-12-19T00:29:17Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "album",
+    "conquista",
+    "hace",
+    "mexico",
+    "nuevo",
+    "records",
+    "rompe"
+   ],
+   "t": "2026-12-19T00:29:17Z"
   }
  ],
  "discord_threads": {
