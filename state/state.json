@@ -1,9 +1,5 @@
 {
  "sent": {
-  "official:skz:tour:2026-11-04|feed": "2026-11-04T04:31:07Z",
-  "official:skz:tour:2026-11-04|ntfy": "2026-11-04T04:31:07Z",
-  "official:skz:tour:2026-11-04|pub:radarkpop-skz-shows": "2026-11-04T04:31:07Z",
-  "official:skz:tour:2026-11-04|foro": "2026-11-04T04:31:07Z",
   "news:415aad538c852c89|feed": "2026-11-04T09:01:29Z",
   "news:13fdc7c3f1b85f77|feed": "2026-11-04T09:01:29Z",
   "news:0227af52a60514a4|feed": "2026-11-04T09:01:29Z",
@@ -2842,7 +2838,9 @@
   "news:bc205b443f1e492d|feed": "2026-12-19T00:31:25Z",
   "news:bc205b443f1e492d|ntfy": "2026-12-19T00:31:25Z",
   "news:bc205b443f1e492d|pub:radarkpop-skz-news": "2026-12-19T00:31:25Z",
-  "news:bc205b443f1e492d|foro": "2026-12-19T00:31:25Z"
+  "news:bc205b443f1e492d|foro": "2026-12-19T00:31:25Z",
+  "news:e5d09cc7b85528f3|feed": "2026-12-19T05:49:02Z",
+  "news:2c4c5d797bc86aff|feed": "2026-12-19T05:49:02Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4114,7 +4112,6 @@
   }
  },
  "news_seen": [
-  "c5d847ca15c61b7c",
   "c5fb1ca15730cd20",
   "c603a512ed439282",
   "c61238f80b0d0d8f",
@@ -4574,6 +4571,7 @@
   "e5789247add0c92f",
   "e598d71578d4d304",
   "e5ad2bda2a82e939",
+  "e5d09cc7b85528f3",
   "e614778ee510832b",
   "e624bede38d02d96",
   "e627becdcae8b661",

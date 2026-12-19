@@ -1,6 +1,28 @@
 {
- "updated_at": "2026-12-19T00:29:17Z",
+ "updated_at": "2026-12-19T05:47:13Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "[kNOw맘대로(The kNOw Way)] Ep.13 (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "[kNOw맘대로(The kNOw Way)] Ep.13 (YouTube)",
+   "when": "2026-12-19T03:00:22Z",
+   "url": "https://www.youtube.com/watch?v=eReFLWYCJr8"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "we always lit #YEAHYEAH 🤞 #LNGSHOT (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "we always lit #YEAHYEAH 🤞 #LNGSHOT (YouTube)",
+   "when": "2026-12-19T03:00:00Z",
+   "url": "https://www.youtube.com/watch?v=XA3bWeBzAUc"
+  },
   {
    "type": "tour",
    "group": "bts",
@@ -698,28 +720,6 @@
    "body_en": "찍다가 쉬는 시간 끝남 #08 #09 #CORTIS #코르티스 #CORTIS_MONEYMONEYMONEY (YouTube)",
    "when": "2026-12-15T09:00:37Z",
    "url": "https://www.youtube.com/watch?v=N1Y6e-SHta4"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "Yes, I am MOMO. ASMR Interview (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "Yes, I am MOMO. ASMR Interview (YouTube)",
-   "when": "2026-12-15T09:00:35Z",
-   "url": "https://www.youtube.com/watch?v=eTAsw863bwE"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "baby keep us company🫶 #LNGSHOT #WannaGo #SWISH (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "baby keep us company🫶 #LNGSHOT #WannaGo #SWISH (YouTube)",
-   "when": "2026-12-15T09:00:16Z",
-   "url": "https://www.youtube.com/watch?v=GG8Ym2uxTnQ"
   }
  ]
 }
