@@ -1,26 +1,5 @@
 {
  "sent": {
-  "news:6672f2b2e6bd08fa|feed": "2026-11-04T22:46:02Z",
-  "official:skz:tour:2026-11-05|feed": "2026-11-05T00:01:15Z",
-  "official:skz:tour:2026-11-05|ntfy": "2026-11-05T00:01:15Z",
-  "official:skz:tour:2026-11-05|pub:radarkpop-skz-shows": "2026-11-05T00:01:15Z",
-  "official:skz:tour:2026-11-05|foro": "2026-11-05T00:01:15Z",
-  "official:twice:comeback:2026-11-05|feed": "2026-11-05T00:01:15Z",
-  "official:twice:comeback:2026-11-05|ntfy": "2026-11-05T00:01:15Z",
-  "official:twice:comeback:2026-11-05|pub:radarkpop-twice-music": "2026-11-05T00:01:15Z",
-  "official:twice:comeback:2026-11-05|foro": "2026-11-05T00:01:15Z",
-  "official:lngshot:comeback:2026-11-05|feed": "2026-11-05T00:01:15Z",
-  "official:lngshot:comeback:2026-11-05|ntfy": "2026-11-05T00:01:15Z",
-  "official:lngshot:comeback:2026-11-05|pub:radarkpop-lngshot-music": "2026-11-05T00:01:15Z",
-  "official:lngshot:comeback:2026-11-05|foro": "2026-11-05T00:01:15Z",
-  "official:seventeen:comeback:2026-11-05|feed": "2026-11-05T00:01:15Z",
-  "official:seventeen:comeback:2026-11-05|ntfy": "2026-11-05T00:01:15Z",
-  "official:seventeen:comeback:2026-11-05|pub:radarkpop-seventeen-music": "2026-11-05T00:01:15Z",
-  "official:seventeen:comeback:2026-11-05|foro": "2026-11-05T00:01:15Z",
-  "news:da32d48f351ae28f|feed": "2026-11-05T01:01:19Z",
-  "news:da32d48f351ae28f|ntfy": "2026-11-05T01:01:19Z",
-  "news:da32d48f351ae28f|pub:radarkpop-skz-news": "2026-11-05T01:01:19Z",
-  "news:da32d48f351ae28f|foro": "2026-11-05T01:01:19Z",
   "news:320c70351f2d0401|feed": "2026-11-05T03:01:13Z",
   "official:ateez:comeback:2026-11-05|feed": "2026-11-05T08:16:02Z",
   "official:ateez:comeback:2026-11-05|ntfy": "2026-11-05T08:16:02Z",
@@ -4892,17 +4871,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "2026",
-    "ano",
-    "cinepolis",
-    "concierto",
-    "despide"
-   ],
-   "t": "2026-12-18T00:03:01Z"
-  },
   {
    "g": "bts",
    "w": [
