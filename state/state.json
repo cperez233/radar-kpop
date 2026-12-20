@@ -1,6 +1,5 @@
 {
  "sent": {
-  "news:320c70351f2d0401|feed": "2026-11-05T03:01:13Z",
   "official:ateez:comeback:2026-11-05|feed": "2026-11-05T08:16:02Z",
   "official:ateez:comeback:2026-11-05|ntfy": "2026-11-05T08:16:02Z",
   "official:ateez:comeback:2026-11-05|pub:radarkpop-ateez-music": "2026-11-05T08:16:02Z",
@@ -2797,7 +2796,9 @@
   "news:5021737347694a37|feed": "2026-12-19T19:49:12Z",
   "news:5021737347694a37|ntfy": "2026-12-19T19:49:12Z",
   "news:5021737347694a37|pub:radarkpop-bts-news": "2026-12-19T19:49:12Z",
-  "news:5021737347694a37|foro": "2026-12-19T19:49:12Z"
+  "news:5021737347694a37|foro": "2026-12-19T19:49:12Z",
+  "news:4649adca9c2cd15d|feed": "2026-12-20T07:10:42Z",
+  "news:d6521d0a02820edb|feed": "2026-12-20T07:10:42Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4069,7 +4070,6 @@
   }
  },
  "news_seen": [
-  "c61238f80b0d0d8f",
   "c61aa9ac35565fc2",
   "c62b958ba3687995",
   "c62eebb2557c7a7f",
@@ -4321,6 +4321,7 @@
   "d615f4a4dd8e8af6",
   "d633e3e35085a60e",
   "d64d8cea243f3b5f",
+  "d6521d0a02820edb",
   "d6af5300a54d14ed",
   "d6af9298097706d6",
   "d6c1126cc8d452a7",
@@ -4871,52 +4872,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "arirang",
-    "billon",
-    "gira",
-    "hybe",
-    "mejora",
-    "resultados",
-    "supera",
-    "ventas",
-    "wones"
-   ],
-   "t": "2026-12-18T04:57:57Z"
-  },
-  {
-   "g": "seventeen",
-   "w": [
-    "follow",
-    "japan",
-    "live",
-    "taquilla",
-    "tour",
-    "viewing"
-   ],
-   "t": "2026-12-18T04:57:57Z"
-  },
-  {
-   "g": "ateez",
-   "w": [
-    "200",
-    "aaa",
-    "agota",
-    "billboard",
-    "consecutivas",
-    "cuatro",
-    "entradas",
-    "europea",
-    "gira",
-    "logra",
-    "nominado",
-    "premio",
-    "semanas"
-   ],
-   "t": "2026-12-18T04:57:57Z"
-  },
   {
    "g": "bts",
    "w": [

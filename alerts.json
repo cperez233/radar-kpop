@@ -1,6 +1,28 @@
 {
- "updated_at": "2026-12-19T19:47:23Z",
+ "updated_at": "2026-12-20T07:08:12Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "목표는 오직 퇴근 #StrayKids #스트레이키즈 #리노 #LeeKnow #kNOw맘대로 #ThekNOwWay #YouMakeStrayKidsStay (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "목표는 오직 퇴근 #StrayKids #스트레이키즈 #리노 #LeeKnow #kNOw맘대로 #ThekNOwWay #YouMakeStrayKidsStay (YouTube)",
+   "when": "2026-12-20T04:59:31Z",
+   "url": "https://www.youtube.com/watch?v=g_XLLKpVVXU"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "저만 이러는 거 아니죠 #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "저만 이러는 거 아니죠 #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-20T04:00:19Z",
+   "url": "https://www.youtube.com/watch?v=CFV_3aA45VA"
+  },
   {
    "type": "video",
    "group": "skz",
@@ -701,31 +723,6 @@
    "body_en": "난 오른손잡이야 (YouTube)",
    "when": "2026-12-15T11:59:58Z",
    "url": "https://www.youtube.com/watch?v=7pxN5xVQiN0"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "Jung Kook (BTS): responde preguntas sobre el futuro, la gira a sus lugares favoritos de Tokio - GQ España (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "Jung Kook (BTS): Answers questions about the future, tours his favorite places in Tokyo - GQ Spain (Google News)",
-   "when": "2026-12-15T11:36:24Z",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNODN0ajVrZk9zVUhyMTBDN3piS0EzdFpqWVBtTFYwOUM0bXJnM29SNE1zV09oZjVvNUtFQUhzYVNsa2dDc3BpVHpDbkNuQ3VwUElWTFNmV1FFUjZMZk9qYlZjTHRtbjVGemxWS25PR3NVenczblJlSktpRUdOQTNSNjFLTTdmOHRBU0NxR05lNzU1N1BFdktSRjM2VG1nN3RDY2pBX0laLWszVXFVY0UtT1pESmlOUUVqUW9QeDBQVjJEOWkzQVE?oc=5",
-   "src_lang": "es",
-   "body_orig": "Jung Kook (BTS): responde preguntas sobre el futuro, la gira a sus lugares favoritos de Tokio - GQ España (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "[SKZ VLOG] Felix : Sunshine Vlog 11 (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "[SKZ VLOG] Felix : Sunshine Vlog 11 (YouTube)",
-   "when": "2026-12-15T11:00:04Z",
-   "url": "https://www.youtube.com/watch?v=tT-khGd37Oo"
   }
  ]
 }
