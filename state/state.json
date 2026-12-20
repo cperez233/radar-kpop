@@ -1,25 +1,5 @@
 {
  "sent": {
-  "official:ateez:comeback:2026-11-05|feed": "2026-11-05T08:16:02Z",
-  "official:ateez:comeback:2026-11-05|ntfy": "2026-11-05T08:16:02Z",
-  "official:ateez:comeback:2026-11-05|pub:radarkpop-ateez-music": "2026-11-05T08:16:02Z",
-  "official:ateez:comeback:2026-11-05|foro": "2026-11-05T08:16:02Z",
-  "news:03718deef5683813|feed": "2026-11-05T08:31:48Z",
-  "news:03718deef5683813|ntfy": "2026-11-05T08:31:48Z",
-  "news:03718deef5683813|pub:radarkpop-bts-news": "2026-11-05T08:31:48Z",
-  "news:03718deef5683813|foro": "2026-11-05T08:31:48Z",
-  "news:d80e74e16f50f6fa|feed": "2026-11-05T09:01:09Z",
-  "news:b871e1efa582aeae|feed": "2026-11-05T10:01:04Z",
-  "news:379caad24fe5c8c5|feed": "2026-11-05T11:01:08Z",
-  "news:54ebed581a17161d|feed": "2026-11-05T12:01:12Z",
-  "news:11785bdbbcb62d85|feed": "2026-11-05T12:01:12Z",
-  "news:9d3639a140b1fd72|feed": "2026-11-05T12:16:05Z",
-  "new:ateez:ateez-tm-vvG1zZ_pKJ046f|feed": "2026-11-05T13:01:08Z",
-  "new:ateez:ateez-tm-vvG1zZ_pKJ046f|ntfy": "2026-11-05T13:01:08Z",
-  "new:ateez:ateez-tm-vvG1zZ_pKJ046f|pub:radarkpop-ateez-shows": "2026-11-05T13:01:08Z",
-  "new:ateez:ateez-tm-vvG1zZ_pKJ046f|pub:radarkpop-pais-eeuu": "2026-11-05T13:01:08Z",
-  "new:ateez:ateez-tm-vvG1zZ_pKJ046f|foro": "2026-11-05T13:01:08Z",
-  "news:b48a37129f83933f|feed": "2026-11-05T13:01:08Z",
   "news:bb17286b84c0b911|feed": "2026-11-05T14:01:15Z",
   "gone:ateez-tm-vvG1zZ_pKJ046f|feed": "2026-11-05T14:46:06Z",
   "gone:ateez-tm-vvG1zZ_pKJ046f|ntfy": "2026-11-05T14:46:06Z",
@@ -2798,7 +2778,14 @@
   "news:5021737347694a37|pub:radarkpop-bts-news": "2026-12-19T19:49:12Z",
   "news:5021737347694a37|foro": "2026-12-19T19:49:12Z",
   "news:4649adca9c2cd15d|feed": "2026-12-20T07:10:42Z",
-  "news:d6521d0a02820edb|feed": "2026-12-20T07:10:42Z"
+  "news:d6521d0a02820edb|feed": "2026-12-20T07:10:42Z",
+  "live:bts-20261220-singapore|feed": "2026-12-20T13:20:06Z",
+  "live:bts-20261220-singapore|ntfy": "2026-12-20T13:20:06Z",
+  "live:bts-20261220-singapore|pub:radarkpop-bts-shows": "2026-12-20T13:20:06Z",
+  "live:bts-20261220-singapore|foro": "2026-12-20T13:20:06Z",
+  "news:c68f2894361a2ebb|feed": "2026-12-20T13:20:06Z",
+  "news:9840f32f6587347b|feed": "2026-12-20T13:20:06Z",
+  "news:41723deb30d92acc|feed": "2026-12-20T13:20:06Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4070,7 +4057,6 @@
   }
  },
  "news_seen": [
-  "c61aa9ac35565fc2",
   "c62b958ba3687995",
   "c62eebb2557c7a7f",
   "c62f24c5c68f3e26",
@@ -4082,6 +4068,7 @@
   "c654671faaad0cd8",
   "c666c81e6c71d851",
   "c68e7c87af1ebd44",
+  "c68f2894361a2ebb",
   "c6a0d8e139091aa5",
   "c6a4c0fa19db881e",
   "c6b4983b79cc14fe",
@@ -4872,20 +4859,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "concerns",
-    "concert",
-    "condition",
-    "during",
-    "jungkooks",
-    "major",
-    "recent",
-    "sparks"
-   ],
-   "t": "2026-12-18T11:11:05Z"
-  },
   {
    "g": "bts",
    "w": [

@@ -1,6 +1,50 @@
 {
- "updated_at": "2026-12-20T07:08:12Z",
+ "updated_at": "2026-12-20T13:19:56Z",
  "alerts": [
+  {
+   "type": "live",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "BTS sube al escenario en Singapur",
+   "body": "National Stadium, Singapur. Hora aproximada, el show puede arrancar un poco antes o después.",
+   "title_en": "BTS goes on stage in Singapore",
+   "body_en": "National Stadium, Singapore. Approximate time, the show may start a little earlier or later.",
+   "when": "2026-12-20T13:19:56Z",
+   "url": null
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "🫰 #whatsinmydraft #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "🫰 #whatsinmydraft #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-20T12:00:34Z",
+   "url": "https://www.youtube.com/watch?v=wTbMCrvJ7sw"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "#주우재 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "#주우재 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER (YouTube)",
+   "when": "2026-12-20T11:58:41Z",
+   "url": "https://www.youtube.com/watch?v=cUiFDF96Kv8"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "이 마을에서는 이장님이 양정원임 | 정원 데이 오프🌴 - ENHYPEN (엔하이픈) (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "이 마을에서는 이장님이 양정원임 | 정원 데이 오프🌴 - ENHYPEN (엔하이픈) (YouTube)",
+   "when": "2026-12-20T10:00:05Z",
+   "url": "https://www.youtube.com/watch?v=y-HCmenO53w"
+  },
   {
    "type": "video",
    "group": "skz",
@@ -679,50 +723,6 @@
    "src_lang": "es",
    "body_orig": "BTS World Tour Impacta la Música en Japón 2026 - Reporte Asia (Google Noticias)",
    "auto": true
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "#에이핑크 #정은지 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @eunji3116 (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "#에이핑크 #정은지 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @eunji3116 (YouTube)",
-   "when": "2026-12-15T13:00:38Z",
-   "url": "https://www.youtube.com/watch?v=Q0FMMsBZeRA"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[MIN9YU:ON] 한 그릇 툭 | 불닭냉면 | 결코 지나칠 수 없는 레시피 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[MIN9YU:ON] 한 그릇 툭 | 불닭냉면 | 결코 지나칠 수 없는 레시피 (YouTube)",
-   "when": "2026-12-15T12:46:08Z",
-   "url": "https://www.youtube.com/watch?v=Y84Nx5-lrJY"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[하니랑 슈아랑] EP.3 DREAMAWAY 🎣 | 낚시 (HANISHUA EP.3 DREAMAWAY 🎣 | Fishing) (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[하니랑 슈아랑] EP.3 DREAMAWAY 🎣 | 낚시 (HANISHUA EP.3 DREAMAWAY 🎣 | Fishing) (YouTube)",
-   "when": "2026-12-15T11:59:59Z",
-   "url": "https://www.youtube.com/watch?v=x8uzzrxnb70"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "난 오른손잡이야 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "난 오른손잡이야 (YouTube)",
-   "when": "2026-12-15T11:59:58Z",
-   "url": "https://www.youtube.com/watch?v=7pxN5xVQiN0"
   }
  ]
 }
