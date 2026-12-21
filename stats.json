@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:26:05Z",
+  "updated_at": "2026-12-21T22:57:59Z",
   "source": "kworb.net (Spotify), YouTube Data API",
   "groups": {
     "bts": {
@@ -11,7 +11,7 @@
         "streams": 2402426666,
         "url": "https://open.spotify.com/track/5QDLhrAOJJdNAmCTJ8xMyW"
       },
-      "yt_subs": 86700000
+      "yt_subs": 86800000
     },
     "skz": {
       "listeners": 10380096,
@@ -99,7 +99,7 @@
         "streams": 316950667,
         "url": "https://open.spotify.com/track/34YVCoqIm08nbsxFSPL0Uh"
       },
-      "yt_subs": 8470000
+      "yt_subs": 8490000
     },
     "ateez": {
       "listeners": 8114318,
@@ -110,7 +110,7 @@
         "streams": 206600740,
         "url": "https://open.spotify.com/track/5VGdz8LeTx2M8LHe9iUSQU"
       },
-      "yt_subs": 6070000
+      "yt_subs": 6080000
     }
   }
 }

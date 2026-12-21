@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-21T16:05:59Z",
+ "updated_at": "2026-12-21T23:05:50Z",
  "alerts": [
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS World Tour \"Arirang\": los récords históricos que ha roto la sexta gira del grupo - EXA FM (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS World Tour \"Arirang\": The historic records broken by the group's sixth tour - EXA FM (Google News)",
+   "when": "2026-12-21T23:00:00Z",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1hDQWk3S1NTb0FkZVdaT1Z6eXA2X3ZoVWpaWHJIcWFOc0pPV2FXVkYweWgxZHBqajFOOXNYRnpOZXBZaHNHOExrMFJiWG5JMWx2a2RlY3RJeDNJVTZLaEQxUWJVOVNqYzdPWjljVXJlYWxJUzJld1hwcU9nSlBtdEgtbE5iRWlVcUNYcUxBU205YlJKRHB3NllyVHJRb1YwOFZsVGtvdTlTdWNzYTE4?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS World Tour \"Arirang\": los récords históricos que ha roto la sexta gira del grupo - EXA FM (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "weekly",
    "group": "radar",
@@ -709,17 +723,6 @@
    "body_en": "Our memories are irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay (YouTube)",
    "when": "2026-12-17T05:32:01Z",
    "url": "https://www.youtube.com/watch?v=7G-h8jEkRwY"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "no wonder coers are busy too #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "no wonder coers are busy too #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-17T04:00:25Z",
-   "url": "https://www.youtube.com/watch?v=qzTaXtdWYvg"
   }
  ]
 }

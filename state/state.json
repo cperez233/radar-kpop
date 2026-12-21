@@ -1,21 +1,5 @@
 {
  "sent": {
-  "news:53b9387c9e7087f9|feed": "2026-11-06T17:31:54Z",
-  "news:53b9387c9e7087f9|ntfy": "2026-11-06T17:31:54Z",
-  "news:53b9387c9e7087f9|pub:radarkpop-skz-news": "2026-11-06T17:31:54Z",
-  "news:53b9387c9e7087f9|foro": "2026-11-06T17:31:54Z",
-  "news:5049160e1ce83908|feed": "2026-11-06T19:46:06Z",
-  "news:5049160e1ce83908|ntfy": "2026-11-06T19:46:06Z",
-  "news:5049160e1ce83908|pub:radarkpop-bts-news": "2026-11-06T19:46:06Z",
-  "news:5049160e1ce83908|foro": "2026-11-06T19:46:06Z",
-  "news:fed90aa3089d3c33|feed": "2026-11-06T20:16:07Z",
-  "news:fed90aa3089d3c33|ntfy": "2026-11-06T20:16:07Z",
-  "news:fed90aa3089d3c33|pub:radarkpop-enhypen-news": "2026-11-06T20:16:07Z",
-  "news:fed90aa3089d3c33|foro": "2026-11-06T20:16:07Z",
-  "news:c4af2608ebd7f7ee|feed": "2026-11-06T21:31:55Z",
-  "news:c4af2608ebd7f7ee|ntfy": "2026-11-06T21:31:55Z",
-  "news:c4af2608ebd7f7ee|pub:radarkpop-bts-news": "2026-11-06T21:31:55Z",
-  "news:c4af2608ebd7f7ee|foro": "2026-11-06T21:31:55Z",
   "official:twice:comeback:2026-11-07|feed": "2026-11-07T00:01:33Z",
   "official:twice:comeback:2026-11-07|ntfy": "2026-11-07T00:01:33Z",
   "official:twice:comeback:2026-11-07|pub:radarkpop-twice-music": "2026-11-07T00:01:33Z",
@@ -2743,7 +2727,11 @@
   "news:2f1e1304974834b9|feed": "2026-12-21T16:06:09Z",
   "news:bce7e2896c2159d9|feed": "2026-12-21T16:06:09Z",
   "news:77c992cbfe913872|feed": "2026-12-21T16:06:09Z",
-  "news:0cee09c95eb29fa6|feed": "2026-12-21T16:06:09Z"
+  "news:0cee09c95eb29fa6|feed": "2026-12-21T16:06:09Z",
+  "news:10db90e45107b8ee|feed": "2026-12-21T23:07:58Z",
+  "news:10db90e45107b8ee|ntfy": "2026-12-21T23:07:58Z",
+  "news:10db90e45107b8ee|pub:radarkpop-bts-news": "2026-12-21T23:07:58Z",
+  "news:10db90e45107b8ee|foro": "2026-12-21T23:07:58Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4818,62 +4806,6 @@
  ],
  "news_topics": [
   {
-   "g": "bts",
-   "w": [
-    "arirang",
-    "conciertos",
-    "cuatro",
-    "dentro",
-    "gira",
-    "inicia",
-    "mundial",
-    "singapur"
-   ],
-   "t": "2026-12-19T19:47:23Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "asia",
-    "captar",
-    "carrera",
-    "desata",
-    "gasto",
-    "gira",
-    "historica",
-    "turistico"
-   ],
-   "t": "2026-12-19T19:47:23Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "arirang",
-    "cinepolis",
-    "jakarta",
-    "live",
-    "tour",
-    "viewing",
-    "world"
-   ],
-   "t": "2026-12-19T19:47:23Z"
-  },
-  {
-   "g": "lngshot",
-   "w": [
-    "boletos",
-    "cancela",
-    "concierto",
-    "fanaticos",
-    "hospedaje",
-    "jackson",
-    "reembolsa",
-    "vuelos",
-    "wang"
-   ],
-   "t": "2026-12-19T22:42:44Z"
-  },
-  {
    "g": "skz",
    "w": [
     "album",
@@ -4958,6 +4890,21 @@
     "world"
    ],
    "t": "2026-12-21T16:05:59Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "gira",
+    "grupo",
+    "historicos",
+    "records",
+    "roto",
+    "sexta",
+    "tour",
+    "world"
+   ],
+   "t": "2026-12-21T23:05:50Z"
   }
  ],
  "discord_threads": {
