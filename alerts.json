@@ -1,6 +1,50 @@
 {
- "updated_at": "2026-12-20T13:19:56Z",
+ "updated_at": "2026-12-21T06:33:51Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "LNGSHOT - 'Beep Beep' Live | Spotify CLOSER (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "LNGSHOT - 'Beep Beep' Live | Spotify CLOSER (YouTube)",
+   "when": "2026-12-21T05:59:52Z",
+   "url": "https://www.youtube.com/watch?v=WSbJBMbdmzI"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "LNGSHOT - 'Masterpiece' Live | Spotify CLOSER (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "LNGSHOT - 'Masterpiece' Live | Spotify CLOSER (YouTube)",
+   "when": "2026-12-21T05:59:47Z",
+   "url": "https://www.youtube.com/watch?v=-Hmp8diYUd0"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "LNGSHOT - 'Bananas' Live | Spotify CLOSER (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "LNGSHOT - 'Bananas' Live | Spotify CLOSER (YouTube)",
+   "when": "2026-12-21T05:59:39Z",
+   "url": "https://www.youtube.com/watch?v=hMoXJbx-TLg"
+  },
+  {
+   "type": "video",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Nuevo video: BTS",
+   "body": "V’s VLOG in Latin America (YouTube)",
+   "title_en": "New video: BTS",
+   "body_en": "V’s VLOG in Latin America (YouTube)",
+   "when": "2026-12-21T05:00:01Z",
+   "url": "https://www.youtube.com/watch?v=0R3e1gYgOXE"
+  },
   {
    "type": "live",
    "group": "bts",
@@ -669,59 +713,6 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQVg4SkxoakFUcXV0b19tWHd5dnd0Qmo5RXktMnlnZFpCSGk3WFhLR0h1YndtOFk2bmZmMWZRVEMyVFIxMUk5dmpnYjlfMTJoZUZ0T2tJMUJ4Ty1sWFBORXZQbVg1a1pOOTRvQXRNNWI5UXYtNTdBOGotMDhoM3lOXzR2dElSb04ya0JWclJsS3ZCSnJP?oc=5",
    "src_lang": "en",
    "body_orig": "Taquilla de Seventeen Tour 'Follow' to Japan: Live Viewing - eCartelera (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "La jugada de Cheil junto a la gira mundial de BTS: «deja el móvil» y conquista 1900 millones de visualizaciones… ¿por qué? - Cineplay (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "La jugada de Cheil junto a la gira mundial de BTS: «deja el móvil» y conquista 1.900 millones de visualizaciones… ¿por qué? - Cineplay (Google Noticias)",
-   "when": "2026-12-15T23:42:35Z",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RdmUyTEF4VjlfZTliaFNPQ2RZQThIbmZvd3ZMYm5BLXAwNm5HVF90OHZCSndYT2NZeEhURjZxSGZRWHRpdUZ6TjRPVzQzcHQzQUpOUGtmWVlyaWs?oc=5",
-   "src_lang": "ko",
-   "body_orig": "La jugada de Cheil junto a la gira mundial de BTS: «deja el móvil» y conquista 1.900 millones de visualizaciones… ¿por qué? - 씨네플레이 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Gira: ATEEZ",
-   "body": "ATEEZ, nominado al \"Premio AAA\", logra cuatro semanas consecutivas en el Billboard 200 y agota entradas para su gira europea - 스타뉴스 (Google Noticias)",
-   "title_en": "Tour: ATEEZ",
-   "body_en": "\"AAA Award\" nominated ATEEZ achieves four consecutive weeks on Billboard 200 and sells out European tour - 스타뉴스 (Google News)",
-   "when": "2026-12-15T23:36:25Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDTzBBRDNudkcyTnRDa2t4enhpODd0eVBjTWpzY3VZRnhiZF9VdG1zNndZZV9pdXljYy1sVzhkam1XbTZKYWp2OFIwLWFvendydzJTMzUwcUJqbVVhRGt2ZVREX2pOUkgxZGo3bFJUNUo2d2l5VE9XbQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "ATEEZ, nominado al \"Premio AAA\", logra cuatro semanas consecutivas en el Billboard 200 y agota entradas para su gira europea - 스타뉴스 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "Don’t touch that #Shorts (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "Don’t touch that #Shorts (YouTube)",
-   "when": "2026-12-15T14:00:07Z",
-   "url": "https://www.youtube.com/watch?v=demUFcfDp8o"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS World Tour Impacta la Música en Japón 2026 - Reporte Asia (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS World Tour Makes an Impact on Music in Japan 2026 - Asia Report (Google News)",
-   "when": "2026-12-15T13:51:25Z",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdEhJX2xOazI3b1RkUEdFdUpsN2JzVmtjMDVvbi1RR2hLcnhLR1E0T3BvenBLdlVSY3JJb01jU3VxX2g0Z0lHekVZRzhtV2ZvMDNCcFd0WnN5OU15c2RpRE8tQUlVU19sRjlvZXJiVVlaQUVGdm5hT0o3SXJCck9vSVpaVjdKVVQwMkZybUk0S0hual9sQUt1bjBaSQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS World Tour Impacta la Música en Japón 2026 - Reporte Asia (Google Noticias)",
    "auto": true
   }
  ]
