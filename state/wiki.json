@@ -50,11 +50,11 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-16T15:13:26Z",
- "last_run": "2026-12-21T06:25:23Z",
+ "last_run": "2026-12-21T15:59:34Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-12-20T17:49:07Z",
-   "revid": 1392527165,
+   "fetched": "2026-12-21T15:59:34Z",
+   "revid": 1392696184,
    "rows": [
     {
      "cancelled": false,
@@ -302,7 +302,7 @@
     {
      "cancelled": false,
      "city": "Tokyo",
-     "city_link": null,
+     "city_link": "Tokyo",
      "country": "Japan",
      "date": "2027-04-08",
      "venue": "MUFG Stadium",
@@ -311,7 +311,7 @@
     {
      "cancelled": false,
      "city": "Tokyo",
-     "city_link": null,
+     "city_link": "Tokyo",
      "country": "Japan",
      "date": "2027-04-10",
      "venue": "MUFG Stadium",
@@ -320,7 +320,7 @@
     {
      "cancelled": false,
      "city": "Tokyo",
-     "city_link": null,
+     "city_link": "Tokyo",
      "country": "Japan",
      "date": "2027-04-11",
      "venue": "MUFG Stadium",
@@ -329,7 +329,7 @@
     {
      "cancelled": false,
      "city": "Tokyo",
-     "city_link": null,
+     "city_link": "Tokyo",
      "country": "Japan",
      "date": "2027-04-24",
      "venue": "MUFG Stadium",
@@ -338,7 +338,7 @@
     {
      "cancelled": false,
      "city": "Tokyo",
-     "city_link": null,
+     "city_link": "Tokyo",
      "country": "Japan",
      "date": "2027-04-25",
      "venue": "MUFG Stadium",
@@ -347,7 +347,7 @@
     {
      "cancelled": false,
      "city": "Tokyo",
-     "city_link": null,
+     "city_link": "Tokyo",
      "country": "Japan",
      "date": "2027-04-27",
      "venue": "MUFG Stadium",
@@ -356,7 +356,7 @@
     {
      "cancelled": false,
      "city": "Tokyo",
-     "city_link": null,
+     "city_link": "Tokyo",
      "country": "Japan",
      "date": "2027-04-28",
      "venue": "MUFG Stadium",
@@ -372,8 +372,8 @@
    "title": "Cortis"
   },
   "Deadline World Tour": {
-   "fetched": "2026-11-22T01:05:33Z",
-   "revid": 1387005833,
+   "fetched": "2026-12-21T15:59:34Z",
+   "revid": 1392687479,
    "rows": [],
    "title": "Deadline World Tour"
   },
