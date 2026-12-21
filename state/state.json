@@ -1,28 +1,5 @@
 {
  "sent": {
-  "news:581f071e170d6c3d|ntfy": "2026-11-05T22:16:03Z",
-  "news:581f071e170d6c3d|pub:radarkpop-bts-news": "2026-11-05T22:16:03Z",
-  "today:skz:skz-wiki-20261106-tokio|feed": "2026-11-05T23:01:07Z",
-  "today:skz:skz-wiki-20261106-tokio|ntfy": "2026-11-05T23:01:07Z",
-  "today:skz:skz-wiki-20261106-tokio|pub:radarkpop-skz-shows": "2026-11-05T23:01:07Z",
-  "today:skz:skz-wiki-20261106-tokio|pub:radarkpop-pais-japon": "2026-11-05T23:01:07Z",
-  "today:skz:skz-wiki-20261106-tokio|foro": "2026-11-05T23:01:07Z",
-  "official:skz:tour:2026-11-06|feed": "2026-11-06T00:01:35Z",
-  "official:skz:tour:2026-11-06|ntfy": "2026-11-06T00:01:35Z",
-  "official:skz:tour:2026-11-06|pub:radarkpop-skz-shows": "2026-11-06T00:01:35Z",
-  "official:skz:tour:2026-11-06|foro": "2026-11-06T00:01:35Z",
-  "official:twice:comeback:2026-11-06|feed": "2026-11-06T00:01:35Z",
-  "official:twice:comeback:2026-11-06|ntfy": "2026-11-06T00:01:35Z",
-  "official:twice:comeback:2026-11-06|pub:radarkpop-twice-music": "2026-11-06T00:01:35Z",
-  "official:twice:comeback:2026-11-06|foro": "2026-11-06T00:01:35Z",
-  "official:lngshot:comeback:2026-11-06|feed": "2026-11-06T00:01:35Z",
-  "official:lngshot:comeback:2026-11-06|ntfy": "2026-11-06T00:01:35Z",
-  "official:lngshot:comeback:2026-11-06|pub:radarkpop-lngshot-music": "2026-11-06T00:01:35Z",
-  "official:lngshot:comeback:2026-11-06|foro": "2026-11-06T00:01:35Z",
-  "official:seventeen:comeback:2026-11-06|feed": "2026-11-06T00:01:35Z",
-  "official:seventeen:comeback:2026-11-06|ntfy": "2026-11-06T00:01:35Z",
-  "official:seventeen:comeback:2026-11-06|pub:radarkpop-seventeen-music": "2026-11-06T00:01:35Z",
-  "official:seventeen:comeback:2026-11-06|foro": "2026-11-06T00:01:35Z",
   "news:501fea6559e56d2f|feed": "2026-11-06T01:01:12Z",
   "news:501fea6559e56d2f|ntfy": "2026-11-06T01:01:12Z",
   "news:501fea6559e56d2f|pub:radarkpop-bts-news": "2026-11-06T01:01:12Z",
@@ -4847,34 +4824,6 @@
   {
    "g": "bts",
    "w": [
-    "arirang",
-    "desde",
-    "gira",
-    "nueva",
-    "permitira",
-    "perspectivas",
-    "revivir",
-    "siete",
-    "tendencia"
-   ],
-   "t": "2026-12-19T00:29:17Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "album",
-    "conquista",
-    "hace",
-    "mexico",
-    "nuevo",
-    "records",
-    "rompe"
-   ],
-   "t": "2026-12-19T00:29:17Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "310",
     "400",
     "dirige",
@@ -4979,6 +4928,19 @@
     "wang"
    ],
    "t": "2026-12-19T22:42:44Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "album",
+    "conquista",
+    "hace",
+    "mexico",
+    "nuevo",
+    "records",
+    "rompe"
+   ],
+   "t": "2026-12-21T00:45:17Z"
   }
  ],
  "discord_threads": {
