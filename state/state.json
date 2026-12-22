@@ -1,15 +1,5 @@
 {
  "sent": {
-  "official:skz:tour:2026-11-07|feed": "2026-11-07T05:01:07Z",
-  "official:skz:tour:2026-11-07|ntfy": "2026-11-07T05:01:07Z",
-  "official:skz:tour:2026-11-07|pub:radarkpop-skz-shows": "2026-11-07T05:01:07Z",
-  "official:skz:tour:2026-11-07|foro": "2026-11-07T05:01:07Z",
-  "news:a3a17ce2d5e1954f|feed": "2026-11-07T06:01:01Z",
-  "news:49b338be53f04dd7|feed": "2026-11-07T09:01:06Z",
-  "rel:ateez:2026-11-07|feed": "2026-11-07T09:31:46Z",
-  "rel:ateez:2026-11-07|ntfy": "2026-11-07T09:31:46Z",
-  "rel:ateez:2026-11-07|pub:radarkpop-ateez-music": "2026-11-07T09:31:46Z",
-  "rel:ateez:2026-11-07|foro": "2026-11-07T09:31:46Z",
   "news:dcb3677f0dc21a32|feed": "2026-11-07T12:01:05Z",
   "news:0f0b9cba0ee3a53a|feed": "2026-11-07T13:01:20Z",
   "news:f33a32af7da766a8|feed": "2026-11-07T14:01:07Z",
@@ -2719,7 +2709,21 @@
   "news:0529ea9b6da8740a|ntfy": "2026-12-22T03:58:08Z",
   "news:0529ea9b6da8740a|pub:radarkpop-bts-news": "2026-12-22T03:58:08Z",
   "news:0529ea9b6da8740a|foro": "2026-12-22T03:58:08Z",
-  "news:63cb0c696687aba2|feed": "2026-12-22T03:58:08Z"
+  "news:63cb0c696687aba2|feed": "2026-12-22T03:58:08Z",
+  "live:bts-20261222-singapore|feed": "2026-12-22T11:24:09Z",
+  "live:bts-20261222-singapore|ntfy": "2026-12-22T11:24:09Z",
+  "live:bts-20261222-singapore|pub:radarkpop-bts-shows": "2026-12-22T11:24:09Z",
+  "live:bts-20261222-singapore|foro": "2026-12-22T11:24:09Z",
+  "news:0fc4f50d5c56c550|feed": "2026-12-22T11:24:09Z",
+  "news:0fc4f50d5c56c550|ntfy": "2026-12-22T11:24:09Z",
+  "news:0fc4f50d5c56c550|pub:radarkpop-bts-news": "2026-12-22T11:24:09Z",
+  "news:0fc4f50d5c56c550|foro": "2026-12-22T11:24:09Z",
+  "news:069c9fbc29c70083|feed": "2026-12-22T11:24:09Z",
+  "news:fad352fc8b985960|feed": "2026-12-22T11:24:09Z",
+  "news:027a5685474cef9e|feed": "2026-12-22T11:24:09Z",
+  "news:95f22c62ccccb736|feed": "2026-12-22T11:24:09Z",
+  "news:5db3a2d9d453f220|feed": "2026-12-22T11:24:09Z",
+  "news:1cae267ac8191090|feed": "2026-12-22T11:24:09Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3991,7 +3995,6 @@
   }
  },
  "news_seen": [
-  "c6413dde12774574",
   "c643b56965722404",
   "c645379a823bc667",
   "c649425d7ee08bf6",
@@ -4715,6 +4718,7 @@
   "faa7af492a043829",
   "fac794f3d222b864",
   "fac8d72d2afce45b",
+  "fad352fc8b985960",
   "fad5ceccc2dcb007",
   "fae06552a128218b",
   "faedd97704a736f1",
@@ -4904,6 +4908,20 @@
     "lucrativas"
    ],
    "t": "2026-12-22T03:56:16Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "accused",
+    "concert",
+    "fourth",
+    "gen",
+    "group",
+    "idol",
+    "mocking",
+    "top"
+   ],
+   "t": "2026-12-22T11:21:58Z"
   }
  ],
  "discord_threads": {

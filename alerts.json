@@ -1,6 +1,97 @@
 {
- "updated_at": "2026-12-22T03:56:16Z",
+ "updated_at": "2026-12-22T11:21:58Z",
  "alerts": [
+  {
+   "type": "live",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "BTS sube al escenario en Singapur",
+   "body": "National Stadium, Singapur. Hora aproximada, el show puede arrancar un poco antes o después.",
+   "title_en": "BTS goes on stage in Singapore",
+   "body_en": "National Stadium, Singapore. Approximate time, the show may start a little earlier or later.",
+   "when": "2026-12-22T11:21:58Z",
+   "url": null
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "Stray Kids \"Irreplaceable\" Recording Scene (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "Stray Kids \"Irreplaceable\" Recording Scene (YouTube)",
+   "when": "2026-12-22T11:00:05Z",
+   "url": "https://www.youtube.com/watch?v=oaDdJhTY35E"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "도겸과 정한 〈정답 없는 여행〉 EP.6 Official Clip (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "도겸과 정한 〈정답 없는 여행〉 EP.6 Official Clip (YouTube)",
+   "when": "2026-12-22T11:00:03Z",
+   "url": "https://www.youtube.com/watch?v=fDTeLCDLDAg"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "#NMIXX #릴리 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @NMIXXOfficial (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "#NMIXX #릴리 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @NMIXXOfficial (YouTube)",
+   "when": "2026-12-22T10:00:22Z",
+   "url": "https://www.youtube.com/watch?v=Zw8OjIKfpUU"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "4SHOHOHO!🎅 | Carol Remixes (Beep Beep, Saucin', Next 2 U) is ready to unwrap on our YouTube! (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "4SHOHOHO!🎅 | Carol Remixes (Beep Beep, Saucin', Next 2 U) is ready to unwrap on our YouTube! (YouTube)",
+   "when": "2026-12-22T10:00:18Z",
+   "url": "https://www.youtube.com/watch?v=VkU5Ink-pJ4"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "4SHOHOHO!🎅 | Carol Remixes (Beep Beep, Saucin', Next 2 U) is ready to unwrap on our YouTube! (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "4SHOHOHO!🎅 | Carol Remixes (Beep Beep, Saucin', Next 2 U) is ready to unwrap on our YouTube! (YouTube)",
+   "when": "2026-12-22T10:00:12Z",
+   "url": "https://www.youtube.com/watch?v=AfyG5IwY6Lo"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "4SHOHOHO!🎅 | Carol Remixes (Beep Beep, Saucin', Next 2 U) is ready to unwrap on our YouTube! (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "4SHOHOHO!🎅 | Carol Remixes (Beep Beep, Saucin', Next 2 U) is ready to unwrap on our YouTube! (YouTube)",
+   "when": "2026-12-22T10:00:06Z",
+   "url": "https://www.youtube.com/watch?v=caBqLNfR684"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS es acusado de burlarse del principal grupo ídolo de cuarta generación en un concierto (Koreaboo)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS Accused Of Mocking Top Fourth-Gen Idol Group At Concert (Koreaboo)",
+   "when": "2026-12-22T09:15:20Z",
+   "url": "https://www.koreaboo.com/news/bts-accused-mocking-top-fourth-gen-group-concert/",
+   "src_lang": "en",
+   "body_orig": "BTS Accused Of Mocking Top Fourth-Gen Idol Group At Concert (Koreaboo)",
+   "auto": true
+  },
   {
    "type": "video",
    "group": "lngshot",
@@ -623,106 +714,6 @@
    "body_en": "ATEEZ(에이티즈) log_logbook#244 (YouTube)",
    "when": "2026-12-17T10:00:23Z",
    "url": "https://www.youtube.com/watch?v=ycXOH2b32sQ"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "Go #Bananas w/#김종국 @GYMJONGKOOK 🍌 #LNGSHOT #SWISH (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "Go #Bananas w/#김종국 @GYMJONGKOOK 🍌 #LNGSHOT #SWISH (YouTube)",
-   "when": "2026-12-17T10:00:08Z",
-   "url": "https://www.youtube.com/watch?v=b0AsFsTkISA"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "[EPISODE] 'THE SIN : PARALLEL WORLD' 챌린지 비하인드 - ENHYPEN (엔하이픈) (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "[EPISODE] 'THE SIN : PARALLEL WORLD' 챌린지 비하인드 - ENHYPEN (엔하이픈) (YouTube)",
-   "when": "2026-12-17T09:59:55Z",
-   "url": "https://www.youtube.com/watch?v=_w_Gpf17egE"
-  },
-  {
-   "type": "comeback",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "💿 Hoy sale «SKZ-REPLAY 2026 Pt.2» de Stray Kids",
-   "body": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
-   "title_en": "💿 Stray Kids's «SKZ-REPLAY 2026 Pt.2» is out today",
-   "body_en": "You can listen to it now! (Or in a few hours, depending on your time zone.)",
-   "when": "2026-12-17T09:37:50Z",
-   "url": "https://music.apple.com/us/album/skz-replay-2026-pt-2/6844828720",
-   "src_lang": "es",
-   "body_orig": "¡Ya puedes escucharlo! (o en unas horas, según tu zona horaria)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "STAY와 함께한 순간, Irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "STAY와 함께한 순간, Irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-17T09:00:40Z",
-   "url": "https://www.youtube.com/watch?v=ec53wGo-N-w"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "Turistas abarrotan Singapur por el concierto de BTS: las reservas hoteleras aumentan un 137 % - Jaekyung Ilbo (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "Tourists flock to Singapore for BTS concert: Hotel bookings surge by 137% - Chosun Biz (Google News)",
-   "when": "2026-12-17T09:00:27Z",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jb0NCQWMwUEN6QzNDSzdiS2Fhei1hWjE5T2NMQW15Vk10U0wyMVRVeDhLYzZGQ3lDM1RESUNKenFaZDFlcjBEcXJWb2ZnUV9GNW8wcnZlMmtoYjZMaTdYUmVB?oc=5",
-   "src_lang": "ko",
-   "body_orig": "Turistas abarrotan Singapur por el concierto de BTS: las reservas hoteleras aumentan un 137% - 재경일보 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "세븐틴 무리 대결 #정답행 #EP5 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "세븐틴 무리 대결 #정답행 #EP5 (YouTube)",
-   "when": "2026-12-17T08:00:23Z",
-   "url": "https://www.youtube.com/watch?v=PGPvXqb_tKI"
-  },
-  {
-   "type": "tour",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Gira: SEVENTEEN",
-   "body": "Seventeen ocupó el puesto 37 a nivel mundial en ingresos por giras, solo superado por BTS en Corea del Sur. - Vietnam.vn (Google Noticias)",
-   "title_en": "Tour: SEVENTEEN",
-   "body_en": "Seventeen ranked 37th worldwide in tour earnings, second only to BTS in South Korea. - Vietnam.vn (Google News)",
-   "when": "2026-12-17T07:53:38Z",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVR0amQxUHZTWVk3YnpaRFRRay0yX2lKRDdEZkd6TmR2MDByZ2pXeExTVzVTcFI5bTd0S1hrRk5ZcnlIMS1iMEJlQVBhaWptdW4yTVR2a0xSaGRxS09RQXdraHZwbzVjbndsZGRBTmg2SkhVS01QMmdkekI1eDVPelpTLV9nOHJKd3RuaXM0dWZ3dHdudnBzajY0WGpNa2FjdTVwdjVUaWZKakU?oc=5",
-   "src_lang": "es",
-   "body_orig": "Seventeen ocupó el puesto 37 a nivel mundial en ingresos por giras, solo superado por BTS en Corea del Sur. - Vietnam.vn (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "comeback",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Comeback: Stray Kids",
-   "body": "Stray Kids lanza un nuevo álbum digital - Agencia de Noticias Yonhap (Google Noticias)",
-   "title_en": "Comeback: Stray Kids",
-   "body_en": "Stray Kids release a new digital album - Yonhap News Agency (Google News)",
-   "when": "2026-12-17T06:36:55Z",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TT0RGOG5NbWFGMC0xbHhvVU0tQUt3Mjh5cFRYT2F4T2R4UnB6dW1SSy1pajVLMkZtWWJVSUVxemc5Z0JjUUlXbjhpbEVjR0g5MEFBYUsyVVlmQQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "Stray Kids lanza un nuevo álbum digital - Agencia de Noticias Yonhap (Google Noticias)",
-   "auto": true
   }
  ]
 }
