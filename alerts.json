@@ -1,6 +1,34 @@
 {
- "updated_at": "2026-12-22T18:09:43Z",
+ "updated_at": "2026-12-22T23:19:09Z",
  "alerts": [
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "IShowSpeed abrió el último concierto de BTS en Singapur y vuelve a encontrarse con la banda - El Universo (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "IShowSpeed opened for BTS's latest concert in Singapore and reunites with the band - El Universo (Google News)",
+   "when": "2026-12-22T21:39:24Z",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMjh6UlVfcUlPeXZ3YV9MVlBiS2xQb3pXX0N4N2NuajZjSUlnbzZzd0d5S2xiUVRZREFZNm9Md29YeUNUaXVXNVNrRUVaMnRKUUhDa3Z2MkVTdHVMYlE1NDhVcWJyX1pPbERRTWl2dkQ4aF9TaHhMd3FLVmo1TmhZZWQtMkYwaGc0VGxldXdzLWZjVkR1TWZELU1jZFJJT1BfRmM2TmRpZkt6LTROX1o4eUhuRHZ0TzBuMU9reHRTTTlrRkpuWEhQZUVGR2QzVXhCQkZYLUtERmdQMVVuZjhV0gHzAUFVX3lxTFBJSjBxSGdJMGxsSnVEaS1Ta0pBN0Zyano1MnZwb3dTOGpvQmdtbFN3MTVDcHRqLWgxbTBkVjBCZkxsaHJZd0tRTE5wNWVuVERZWmo3TWtPZ0ZwODl6SzIza0pLRVJ3ekd0Rzl3MnFQZzVpUUdINHFrVzRwX0dqT0ZseEJNVmpkd1dpM0ExeDRqZGk4Rl8zOTMxSEVnSlB0eGc5enpOTi02WDJleGVDQThqSGJWM3JiUGJWLWpPVDZ3a25CVnk5T3RjQXUwOWx6X2pkbkdVaXNSZWNxQmtSeW53aVlyV3FtSFF6TTludWNKYkZkdw?oc=5",
+   "src_lang": "es",
+   "body_orig": "IShowSpeed abrió el último concierto de BTS en Singapur y vuelve a encontrarse con la banda - El Universo (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "latam",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Latinoamérica: BTS",
+   "body": "iShowSpeed sorprende en el Arirang World Tour de BTS en Singapur - El Sol de México (Google Noticias)",
+   "title_en": "Latin America: BTS",
+   "body_en": "iShowSpeed surprises at BTS's Arirang World Tour in Singapore - El Sol de México (Google News)",
+   "when": "2026-12-22T19:17:29Z",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXBKRUVSc0hjUEkzQzhSR0l3akFycHFCTWtWZmt5bnpOdVN6QVoyWVk0a0lOazVsN2Z5VHdiUV9WbVpGcWlnbUJUdmd6bXBpVm1kYl81Q1RJTkN1T2JHTDZHWFhlaHEyQUZud1U0SzZrUl9lQWF4azlFXzV5MU1iaGVCcUZpWWFMQlpZandDWWFNb0x6dXVyTUtBM2swUS1KTXpnZXdWT0lOalFBZkx0cXB5aGswLUtLRFhsczRR?oc=5",
+   "src_lang": "es",
+   "body_orig": "iShowSpeed sorprende en el Arirang World Tour de BTS en Singapur - El Sol de México (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "next_stop",
    "group": "bts",
@@ -683,34 +711,6 @@
    "body_en": "[KUUTE MANTE] NUMBERED BY S.COUPS & MINGYU 🖊️ (YouTube)",
    "when": "2026-12-18T07:59:59Z",
    "url": "https://www.youtube.com/watch?v=_2mbJhB9OB0"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "La gira \"Arirang\" de BTS supera el billón de wones en ventas y mejora los resultados de HYBE - 재경일보 (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS's \"Arirang\" tour surpasses 1 trillion won in sales, improves HYBE's results - 재경일보 (Google News)",
-   "when": "2026-12-18T00:30:11Z",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DYXY4NU5mZmFQbWQ4bjlhNGFINDdGSnNMaVU1eGo0WTF4Q1I1SEZSSFNYQWFCUFVFbkFGYmVMQ0xTY2JKMzNwM0xRSk52TzJ1N3BJbHZKb0VkNG00NkVsTTlR?oc=5",
-   "src_lang": "es",
-   "body_orig": "La gira \"Arirang\" de BTS supera el billón de wones en ventas y mejora los resultados de HYBE - 재경일보 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS revela adelanto de su concierto ARIRANG en Nueva Jersey - Revista Única (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS reveals preview of their ARIRANG concert in New Jersey - Revista Única (Google News)",
-   "when": "2026-12-17T21:49:35Z",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSm44S2hwMUdicnZXVlNNcnpRX1EtVEsyY19mZVlCcVV6LXM3UkdrSWQxcEFjSkRHN3B1MlJJYkxwVkRydEZXSG93SXdSTlRLcmZ5S0VENHhHREZ1RmxvUEJkVXpITlQ1LTd4bjJha1dkdzB0aVhOQUROWUdCamRSM3VEMUd5OERWRFVueDlPMHFNUQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS revela adelanto de su concierto ARIRANG en Nueva Jersey - Revista Única (Google Noticias)",
-   "auto": true
   }
  ]
 }

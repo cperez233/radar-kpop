@@ -1,13 +1,5 @@
 {
  "sent": {
-  "news:72064c5537d8cf72|feed": "2026-11-07T18:46:07Z",
-  "news:72064c5537d8cf72|ntfy": "2026-11-07T18:46:07Z",
-  "news:72064c5537d8cf72|pub:radarkpop-bts-news": "2026-11-07T18:46:07Z",
-  "news:72064c5537d8cf72|foro": "2026-11-07T18:46:07Z",
-  "news:0cf9c6ea370c3b32|feed": "2026-11-07T21:46:02Z",
-  "news:0cf9c6ea370c3b32|ntfy": "2026-11-07T21:46:02Z",
-  "news:0cf9c6ea370c3b32|pub:radarkpop-enhypen-news": "2026-11-07T21:46:02Z",
-  "news:0cf9c6ea370c3b32|foro": "2026-11-07T21:46:02Z",
   "official:twice:comeback:2026-11-08|feed": "2026-11-08T00:01:24Z",
   "official:twice:comeback:2026-11-08|ntfy": "2026-11-08T00:01:24Z",
   "official:twice:comeback:2026-11-08|pub:radarkpop-twice-music": "2026-11-08T00:01:24Z",
@@ -2741,7 +2733,15 @@
   "news:ae0f1ab903b3be1a|ntfy": "2026-12-22T18:11:52Z",
   "news:ae0f1ab903b3be1a|pub:radarkpop-bts-news": "2026-12-22T18:11:52Z",
   "news:ae0f1ab903b3be1a|foro": "2026-12-22T18:11:52Z",
-  "news:ab337536505b6553|feed": "2026-12-22T18:11:52Z"
+  "news:ab337536505b6553|feed": "2026-12-22T18:11:52Z",
+  "news:cab184209c1f9293|feed": "2026-12-22T23:20:57Z",
+  "news:cab184209c1f9293|ntfy": "2026-12-22T23:20:57Z",
+  "news:cab184209c1f9293|pub:radarkpop-bts-news": "2026-12-22T23:20:57Z",
+  "news:cab184209c1f9293|foro": "2026-12-22T23:20:57Z",
+  "news:fea4ed7e2db3dfce|feed": "2026-12-22T23:20:57Z",
+  "news:fea4ed7e2db3dfce|ntfy": "2026-12-22T23:20:57Z",
+  "news:fea4ed7e2db3dfce|pub:radarkpop-bts-news": "2026-12-22T23:20:57Z",
+  "news:fea4ed7e2db3dfce|foro": "2026-12-22T23:20:57Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4013,8 +4013,6 @@
   }
  },
  "news_seen": [
-  "c643b56965722404",
-  "c645379a823bc667",
   "c649425d7ee08bf6",
   "c64d81c5f87c5a28",
   "c654671faaad0cd8",
@@ -4077,6 +4075,7 @@
   "ca5e5d8c1eb6eee7",
   "caa4b632f363810b",
   "caaea576c51cd560",
+  "cab184209c1f9293",
   "cab9432f7584720e",
   "cac9e2c2834d016f",
   "cad24e12ef042879",
@@ -4790,6 +4789,7 @@
   "fe521a8354b82d57",
   "fe5d5ad9f0e86598",
   "fe976a0a49f20371",
+  "fea4ed7e2db3dfce",
   "fea57120d0712dc9",
   "fea5af9c7eee9880",
   "fea86a4fb479fd6e",
@@ -4996,6 +4996,32 @@
     "sorprende"
    ],
    "t": "2026-12-22T18:09:43Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "abrio",
+    "banda",
+    "concierto",
+    "encontrarse",
+    "ishowspeed",
+    "singapur",
+    "ultimo",
+    "vuelve"
+   ],
+   "t": "2026-12-22T23:19:09Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "ishowspeed",
+    "singapur",
+    "sorprende",
+    "tour",
+    "world"
+   ],
+   "t": "2026-12-22T23:19:09Z"
   }
  ],
  "discord_threads": {
