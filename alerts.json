@@ -1,6 +1,31 @@
 {
- "updated_at": "2026-12-21T23:05:50Z",
+ "updated_at": "2026-12-22T03:56:16Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "LNGSHOT - 'Beep Beep (Carol Remix)' Official Audio (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "LNGSHOT - 'Beep Beep (Carol Remix)' Official Audio (YouTube)",
+   "when": "2026-12-22T03:00:09Z",
+   "url": "https://www.youtube.com/watch?v=7GTAcYGse1w"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS lidera lista de giras más lucrativas de 2026 - DIARIO VIRAL (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS tops list of most lucrative tours of 2026 - DIARIO VIRAL (Google News)",
+   "when": "2026-12-21T23:32:08Z",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTHlBQTNFQUJOdUtCSVVVbTJ4SXpkN0tmdW1Fb0xLMDFuWnRZOUlaMFVDR3BSWWR1SUh5eUxLM0ZGelBiY1FFVXV3MmZvUkhLdWE2cDZjbGlScHcwNXlELVNnS2Z4Q0gzUjNLbnBhb21GMzR4VFh3ZlBqelhwU19CYThRRHN4WHRuVXhma2lNbGU?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS lidera lista de giras más lucrativas de 2026 - DIARIO VIRAL (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "tour",
    "group": "bts",
@@ -698,31 +723,6 @@
    "src_lang": "es",
    "body_orig": "Stray Kids lanza un nuevo álbum digital - Agencia de Noticias Yonhap (Google Noticias)",
    "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS, en su «World Tour», se dirige a Singapur: «Impacto económico de 310 400 millones de wones» - Star News (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS, en su 'World Tour', se dirige a Singapur: \"Impacto económico de 310.400 millones de wones\" - Star News (Google Noticias)",
-   "when": "2026-12-17T06:06:09Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LRnMzNWZUc2h2V1N3ODRVMVo0c0pZRXZraHNySDBzdUwzRWRsNzgteUFpdkU1TDVEMGxBUTZhTjg1WWw5M0RwRkZEUlQ4MDZWYVV0NlZGY0ZvNGduVExoTnpORFpsTUJrWFpEMW9qdTR4azFvc09XWA?oc=5",
-   "src_lang": "ko",
-   "body_orig": "BTS, en su 'World Tour', se dirige a Singapur: \"Impacto económico de 310.400 millones de wones\" - 스타뉴스 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "Our memories are irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "Our memories are irreplaceable #StrayKids #SKZREPLAY2026_Pt2 #Irreplaceable #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-17T05:32:01Z",
-   "url": "https://www.youtube.com/watch?v=7G-h8jEkRwY"
   }
  ]
 }
