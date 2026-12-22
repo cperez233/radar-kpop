@@ -1,8 +1,5 @@
 {
  "sent": {
-  "news:dcb3677f0dc21a32|feed": "2026-11-07T12:01:05Z",
-  "news:0f0b9cba0ee3a53a|feed": "2026-11-07T13:01:20Z",
-  "news:f33a32af7da766a8|feed": "2026-11-07T14:01:07Z",
   "news:72064c5537d8cf72|feed": "2026-11-07T18:46:07Z",
   "news:72064c5537d8cf72|ntfy": "2026-11-07T18:46:07Z",
   "news:72064c5537d8cf72|pub:radarkpop-bts-news": "2026-11-07T18:46:07Z",
@@ -2723,7 +2720,28 @@
   "news:027a5685474cef9e|feed": "2026-12-22T11:24:09Z",
   "news:95f22c62ccccb736|feed": "2026-12-22T11:24:09Z",
   "news:5db3a2d9d453f220|feed": "2026-12-22T11:24:09Z",
-  "news:1cae267ac8191090|feed": "2026-12-22T11:24:09Z"
+  "news:1cae267ac8191090|feed": "2026-12-22T11:24:09Z",
+  "next:bts:bts-20261222-singapore|feed": "2026-12-22T18:11:52Z",
+  "next:bts:bts-20261222-singapore|ntfy": "2026-12-22T18:11:52Z",
+  "next:bts:bts-20261222-singapore|pub:radarkpop-bts-shows": "2026-12-22T18:11:52Z",
+  "next:bts:bts-20261222-singapore|foro": "2026-12-22T18:11:52Z",
+  "news:521be8d975dff5e0|feed": "2026-12-22T18:11:52Z",
+  "news:521be8d975dff5e0|ntfy": "2026-12-22T18:11:52Z",
+  "news:521be8d975dff5e0|pub:radarkpop-bts-news": "2026-12-22T18:11:52Z",
+  "news:521be8d975dff5e0|foro": "2026-12-22T18:11:52Z",
+  "news:9e4c490b691aa25a|feed": "2026-12-22T18:11:52Z",
+  "news:9e4c490b691aa25a|ntfy": "2026-12-22T18:11:52Z",
+  "news:9e4c490b691aa25a|pub:radarkpop-bts-news": "2026-12-22T18:11:52Z",
+  "news:9e4c490b691aa25a|foro": "2026-12-22T18:11:52Z",
+  "news:001fb194ab9a39c2|feed": "2026-12-22T18:11:52Z",
+  "news:001fb194ab9a39c2|ntfy": "2026-12-22T18:11:52Z",
+  "news:001fb194ab9a39c2|pub:radarkpop-bts-news": "2026-12-22T18:11:52Z",
+  "news:001fb194ab9a39c2|foro": "2026-12-22T18:11:52Z",
+  "news:ae0f1ab903b3be1a|feed": "2026-12-22T18:11:52Z",
+  "news:ae0f1ab903b3be1a|ntfy": "2026-12-22T18:11:52Z",
+  "news:ae0f1ab903b3be1a|pub:radarkpop-bts-news": "2026-12-22T18:11:52Z",
+  "news:ae0f1ab903b3be1a|foro": "2026-12-22T18:11:52Z",
+  "news:ab337536505b6553|feed": "2026-12-22T18:11:52Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4922,6 +4940,62 @@
     "top"
    ],
    "t": "2026-12-22T11:21:58Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "acrobacia",
+    "concierto",
+    "dar",
+    "famoso",
+    "inesperada",
+    "inicio",
+    "miradas",
+    "momento",
+    "ojo",
+    "robo",
+    "streamer"
+   ],
+   "t": "2026-12-22T18:09:43Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2026",
+    "arirang",
+    "conciertos",
+    "gira",
+    "noticias",
+    "taquillera",
+    "tuvo",
+    "vivo"
+   ],
+   "t": "2026-12-22T18:09:43Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "argentina",
+    "banda",
+    "dia",
+    "durante",
+    "fue",
+    "gira",
+    "libre",
+    "mostro",
+    "mundial"
+   ],
+   "t": "2026-12-22T18:09:43Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "aparicion",
+    "concierto",
+    "ishowspeed",
+    "sorprende"
+   ],
+   "t": "2026-12-22T18:09:43Z"
   }
  ],
  "discord_threads": {
