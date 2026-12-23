@@ -1,6 +1,39 @@
 {
- "updated_at": "2026-12-23T10:51:41Z",
+ "updated_at": "2026-12-23T17:46:22Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "本当にクリーミーです~ 🍵 이너피스한 시간 그리고 야끼니꾸 🥩 | 일본 전통 문화 체험 브이로그 - ENHYPEN (엔하이픈) (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "本当にクリーミーです~ 🍵 이너피스한 시간 그리고 야끼니꾸 🥩 | 일본 전통 문화 체험 브이로그 - ENHYPEN (엔하이픈) (YouTube)",
+   "when": "2026-12-23T13:00:01Z",
+   "url": "https://www.youtube.com/watch?v=_Mn-i1nTtLY"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "fight for your freedom 💪 #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "fight for your freedom 💪 #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-23T12:00:21Z",
+   "url": "https://www.youtube.com/watch?v=ghCRWT4u5xw"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "크리스가 사라졌다 (Where is Chris) #1｜[SKZ CODE] Ep.108 (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "크리스가 사라졌다 (Where is Chris) #1｜[SKZ CODE] Ep.108 (YouTube)",
+   "when": "2026-12-23T11:00:20Z",
+   "url": "https://www.youtube.com/watch?v=rpxQdc8yzkg"
+  },
   {
    "type": "video",
    "group": "lngshot",
@@ -498,6 +531,20 @@
    "url": "https://www.youtube.com/watch?v=Gh-IuhT40pY"
   },
   {
+   "type": "latam",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Latinoamérica: Stray Kids",
+   "body": "Stray Kids World Tour VER EN VIVO: Foto Stray Kids, Bang Chan, Lee Know, Changbin, Hyunjin, Felix, Seungmin, I.N - SensaCine México (Google Noticias)",
+   "title_en": "Latin America: Stray Kids",
+   "body_en": "Stray Kids World Tour LIVE VIEWING : Foto Stray Kids , Bang Chan, Lee Know, Changbin , Hyunjin , Felix , Seungmin , I.N - SensaCine México (Google Noticias)",
+   "when": "2026-12-21T06:59:46Z",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHNxcTJPa0o2NmVYajRuQTBua3BWOHNUNTYwOHpEYVFKX0NhRVFMRkVsVHdnTVpsNmF5Xzl2bk1nUUYwMUVaMTBaczRYMmtldEhFNE5yQ3lCd2hsZzU3WkFhTm1jUnhMaTFtLXZxdkpNc1k3Y1J1WnIzNm1JdXo0Z0RDdWtMRV9zRHhVc3ozenU?oc=5",
+   "src_lang": "en",
+   "body_orig": "Stray Kids World Tour LIVE VIEWING : Foto Stray Kids , Bang Chan, Lee Know, Changbin , Hyunjin , Felix , Seungmin , I.N - SensaCine México (Google Noticias)",
+   "auto": true
+  },
+  {
    "type": "video",
    "group": "lngshot",
    "group_name": "LNGSHOT",
@@ -664,56 +711,6 @@
    "body_en": "[kNOw맘대로(The kNOw Way)] Ep.13 (YouTube)",
    "when": "2026-12-19T03:00:22Z",
    "url": "https://www.youtube.com/watch?v=eReFLWYCJr8"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "we always lit #YEAHYEAH 🤞 #LNGSHOT (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "we always lit #YEAHYEAH 🤞 #LNGSHOT (YouTube)",
-   "when": "2026-12-19T03:00:00Z",
-   "url": "https://www.youtube.com/watch?v=XA3bWeBzAUc"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS permitirá revivir su gira ‘ARIRANG’ desde siete perspectivas - LA NUEVA TENDENCIA - (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS will allow them to relive their 'ARIRANG' tour from seven perspectives - THE NEW TREND - (Google News)",
-   "when": "2026-12-19T00:08:26Z",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMllfWWQ0Zk55R2VjT1VLbWk5MjFTV0NYSExtODh1TTl6NDQ3eEpoQjlHSG5uZ0I2RnB4NGl1Y05QRlQxNXRJQ0VDX095eHc2cVQ0ZklWbVhSNTFuZjVDT1ZRUnNBTEYyMFRwSUhYdjNoSnRNU08tcUpaaVhJa2l0b1hfMHhsbkFWdGhMcjk4enlkYWZqSmpOSWs3T3lQRExkNHhlV2JNbHFmdw?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS permitirá revivir su gira ‘ARIRANG’ desde siete perspectivas - LA NUEVA TENDENCIA - (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "comeback",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Comeback: Stray Kids",
-   "body": "¡Stray Kids lo hace de nuevo! Su nuevo álbum conquista México y rompe récords - Tú en línea (Google Noticias)",
-   "title_en": "Comeback: Stray Kids",
-   "body_en": "Stray Kids does it again! Their new album conquers Mexico and breaks records - Tú online (Google News)",
-   "when": "2026-12-18T21:29:33Z",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcGdaS05qMDFuTm5IUDNIR1dPRDllZFF2QlNnRG1MUmIzX0g0MDRoLXp6bXRXX1JhLVBEYTlLZ3BHS1EtUWR0M204ZTNsdjZueE1MengxUFZwN3pnWTlvNVJoM3ZCeDFrT04tUEg3VHNvbWtCNEdlbm9mSnE0WHJ0SkhHZUpfamdncElhMDVaajVvb3FSb1ZIMi1sX0FGZk93ZkU2bXp4alh2YXNsZnZnbG5DRVdkd9IBwwFBVV95cUxNZkZxLVVSTmlFanRiR01PVE5idUpKd215Mmh2MUlMM25zeHY0TVBpOU43Nk9PWVRFdDh1TFJMNWpENEc4S0lxNGRET1RReU9nREtjZkVWYkx3SElsOUphR1M0Sm1nc2puX21iSG1aQkFyaWpGQTNxejktZzNnbkNkTDl5c21KN1l5LTFIMmRrT3hpQnpIajVxNXg2Sm1OUFR5bjRPeWpJWkJEYjNDaUV2SjR4WUgzSG1pSEl3Z3R1QWpYWGM?oc=5",
-   "src_lang": "es",
-   "body_orig": "¡Stray Kids lo hace de nuevo! Su nuevo álbum conquista México y rompe récords - Tú en línea (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "THIS IS GOING #Bananas ⚡️ #LNGSHOT #SWISH (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "THIS IS GOING #Bananas ⚡️ #LNGSHOT #SWISH (YouTube)",
-   "when": "2026-12-18T14:30:27Z",
-   "url": "https://www.youtube.com/watch?v=vtWUdPh-EL4"
   }
  ]
 }

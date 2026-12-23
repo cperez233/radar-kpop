@@ -1,14 +1,5 @@
 {
  "sent": {
-  "next:skz:skz-wiki-20261108-tokio|feed": "2026-11-08T13:01:07Z",
-  "next:skz:skz-wiki-20261108-tokio|ntfy": "2026-11-08T13:01:07Z",
-  "next:skz:skz-wiki-20261108-tokio|pub:radarkpop-skz-shows": "2026-11-08T13:01:07Z",
-  "next:skz:skz-wiki-20261108-tokio|foro": "2026-11-08T13:01:07Z",
-  "news:d2e0ad8b24758420|feed": "2026-11-08T14:01:08Z",
-  "bday:twice:momo:2026|feed": "2026-11-08T15:01:04Z",
-  "bday:twice:momo:2026|ntfy": "2026-11-08T15:01:04Z",
-  "bday:twice:momo:2026|pub:radarkpop-twice-members": "2026-11-08T15:01:04Z",
-  "bday:twice:momo:2026|foro": "2026-11-08T15:01:04Z",
   "news:5240a739c6f505dc|feed": "2026-11-08T19:54:18Z",
   "news:5240a739c6f505dc|ntfy": "2026-11-08T19:54:18Z",
   "news:5240a739c6f505dc|pub:radarkpop-bts-news": "2026-11-08T19:54:18Z",
@@ -2739,7 +2730,14 @@
   "news:d95630851d657607|feed": "2026-12-23T10:53:30Z",
   "news:05ce7a37dfa93ad0|feed": "2026-12-23T10:53:30Z",
   "news:b2db0fb83dba8dcc|feed": "2026-12-23T10:53:30Z",
-  "news:34420de24d5c3cba|feed": "2026-12-23T10:53:30Z"
+  "news:34420de24d5c3cba|feed": "2026-12-23T10:53:30Z",
+  "news:9694c1ce7f5107e5|feed": "2026-12-23T17:48:51Z",
+  "news:9694c1ce7f5107e5|ntfy": "2026-12-23T17:48:51Z",
+  "news:9694c1ce7f5107e5|pub:radarkpop-skz-news": "2026-12-23T17:48:51Z",
+  "news:9694c1ce7f5107e5|foro": "2026-12-23T17:48:51Z",
+  "news:1abbbcfb0589f1bd|feed": "2026-12-23T17:48:51Z",
+  "news:4347b2322983f29e|feed": "2026-12-23T17:48:51Z",
+  "news:1cf826fdc83d1886|feed": "2026-12-23T17:48:51Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4816,79 +4814,6 @@
   {
    "g": "bts",
    "w": [
-    "actions",
-    "brutal",
-    "concert",
-    "criticism",
-    "during",
-    "his",
-    "hit",
-    "member",
-    "recent"
-   ],
-   "t": "2026-12-21T16:05:59Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "actions",
-    "aespas",
-    "concerts",
-    "dating",
-    "jungkooks",
-    "linked",
-    "recent",
-    "rumors",
-    "winter"
-   ],
-   "t": "2026-12-21T16:05:59Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "2026",
-    "bruno",
-    "giras",
-    "lucrativas",
-    "mars",
-    "mundo"
-   ],
-   "t": "2026-12-21T16:05:59Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "2026",
-    "bad",
-    "bunny",
-    "destacan",
-    "giras",
-    "taquilleras"
-   ],
-   "t": "2026-12-21T16:05:59Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "bang",
-    "chan",
-    "changbin",
-    "felix",
-    "foto",
-    "hyunjin",
-    "know",
-    "lee",
-    "live",
-    "seungmin",
-    "tour",
-    "viewing",
-    "world"
-   ],
-   "t": "2026-12-21T16:05:59Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "arirang",
     "gira",
     "grupo",
@@ -5031,6 +4956,37 @@
     "singapur"
    ],
    "t": "2026-12-23T03:30:14Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2026",
+    "bruno",
+    "giras",
+    "lucrativas",
+    "mars",
+    "mundo"
+   ],
+   "t": "2026-12-23T17:46:22Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "bang",
+    "chan",
+    "changbin",
+    "felix",
+    "foto",
+    "hyunjin",
+    "know",
+    "lee",
+    "live",
+    "seungmin",
+    "tour",
+    "viewing",
+    "world"
+   ],
+   "t": "2026-12-23T17:46:22Z"
   }
  ],
  "discord_threads": {

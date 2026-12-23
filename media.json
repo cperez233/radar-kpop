@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:43:57Z",
+ "updated_at": "2026-12-23T17:38:22Z",
  "sample": false,
  "items": [
   {
@@ -19,6 +19,15 @@
    "published": "2026-12-23T05:55:27Z",
    "url": "https://www.youtube.com/watch?v=mJ5UV2rmv3w",
    "image": "https://i.ytimg.com/vi/mJ5UV2rmv3w/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "title": "크리스가 사라졌다 (Where is Chris) #1｜[SKZ CODE] Ep.108",
+   "date": "2026-12-23",
+   "published": "2026-12-23T11:00:20Z",
+   "url": "https://www.youtube.com/watch?v=rpxQdc8yzkg",
+   "image": "https://i.ytimg.com/vi/rpxQdc8yzkg/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -50,11 +59,29 @@
   {
    "type": "video",
    "group": "enhypen",
+   "title": "本当にクリーミーです~ 🍵 이너피스한 시간 그리고 야끼니꾸 🥩 | 일본 전통 문화 체험 브이로그 - ENHYPEN (엔하이픈)",
+   "date": "2026-12-23",
+   "published": "2026-12-23T13:00:01Z",
+   "url": "https://www.youtube.com/watch?v=_Mn-i1nTtLY",
+   "image": "https://i.ytimg.com/vi/_Mn-i1nTtLY/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
    "title": "#JAKE #prada @Prada",
    "date": "2026-12-23",
    "published": "2026-12-23T10:00:08Z",
    "url": "https://www.youtube.com/watch?v=utecXlbfrYE",
    "image": "https://i.ytimg.com/vi/utecXlbfrYE/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "title": "fight for your freedom 💪 #CORTIS #코르티스",
+   "date": "2026-12-23",
+   "published": "2026-12-23T12:00:21Z",
+   "url": "https://www.youtube.com/watch?v=ghCRWT4u5xw",
+   "image": "https://i.ytimg.com/vi/ghCRWT4u5xw/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -118,7 +145,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/38/c0/b438c0b1-c345-a172-14fc-757acf302887/mzaf_9159848860457120494.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-23T10"
+   "ytm_try": "2026-12-23T17"
   },
   {
    "type": "video",
@@ -131,30 +158,12 @@
   },
   {
    "type": "video",
-   "group": "skz",
-   "title": "[♥ Kids Room(하트키즈룸) Returns] Ep.03 Felix",
-   "date": "2026-12-21",
-   "published": "2026-12-21T11:00:07Z",
-   "url": "https://www.youtube.com/watch?v=ny-sO5hqFRE",
-   "image": "https://i.ytimg.com/vi/ny-sO5hqFRE/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "enhypen",
    "title": "VVIP #SUNOO #ENHYPEN",
    "date": "2026-12-21",
    "published": "2026-12-21T12:05:44Z",
    "url": "https://www.youtube.com/watch?v=5YE-P-YxFeE",
    "image": "https://i.ytimg.com/vi/5YE-P-YxFeE/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "title": "ENGENE 爱你哟♡｜BLOOD팀 vs SAGA팀 중국어 게임 대결 - ENHYPEN (엔하이픈)",
-   "date": "2026-12-21",
-   "published": "2026-12-21T10:00:05Z",
-   "url": "https://www.youtube.com/watch?v=jIp1fJ4DQRo",
-   "image": "https://i.ytimg.com/vi/jIp1fJ4DQRo/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -182,15 +191,6 @@
    "published": "2026-12-21T09:59:31Z",
    "url": "https://www.youtube.com/watch?v=5NLhG-nexiw",
    "image": "https://i.ytimg.com/vi/5NLhG-nexiw/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "title": "🫰 #whatsinmydraft #CORTIS #코르티스",
-   "date": "2026-12-20",
-   "published": "2026-12-20T12:00:34Z",
-   "url": "https://www.youtube.com/watch?v=wTbMCrvJ7sw",
-   "image": "https://i.ytimg.com/vi/wTbMCrvJ7sw/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -310,7 +310,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/ee/17/daee178d-6dec-129f-67c3-a0df92c1bff4/mzaf_9031439663005733210.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-23T10"
+   "ytm_try": "2026-12-23T17"
   },
   {
    "type": "video",
@@ -343,7 +343,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/64/5e/d9645eaa-a9a6-96cc-96e6-34ba3fa8e250/mzaf_3699861929949260841.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-23T10"
+   "ytm_try": "2026-12-23T17"
   },
   {
    "type": "music",
@@ -392,7 +392,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-23T10"
+   "ytm_try": "2026-12-23T17"
   },
   {
    "type": "music",
@@ -410,7 +410,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/da/cc/badacc4d-875c-edcd-5004-39e477c9baa9/mzaf_6290537565215650350.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-23T10",
+   "ytm_try": "2026-12-23T17",
    "sp_try": "2026-12-23"
   },
   {
@@ -430,7 +430,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ee/a1/0feea18a-66e3-5364-919e-f56685c0d2d2/mzaf_2926928018918726965.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-23T10"
+   "ytm_try": "2026-12-23T17"
   },
   {
    "type": "music",
@@ -459,7 +459,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-23T10"
+   "ytm_try": "2026-12-23T17"
   },
   {
    "type": "music",
@@ -477,7 +477,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c9/79/6ac97982-749a-b44d-dbd4-25a4bad8d1a1/mzaf_130015778819592854.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-23T10",
+   "ytm_try": "2026-12-23T17",
    "sp_try": "2026-12-23"
   },
   {
@@ -517,7 +517,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2026-12-23T10"
+   "ytm_try": "2026-12-23T17"
   },
   {
    "type": "video",
@@ -682,7 +682,7 @@
    "url": "https://music.apple.com/us/album/twice-best-album-best-2015-2025-japanese-ver/6803033398",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/25/63/d4256363-1db3-8798-504b-17a90e7d463b/1200214831288.jpg/300x300bb.jpg",
    "ytm_v": 6,
-   "ytm_try": "2026-12-23T10",
+   "ytm_try": "2026-12-23T17",
    "sp_try": "2026-12-23"
   },
   {
@@ -1295,7 +1295,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/6e/b6/ca6eb65d-1886-b446-6d6c-e5af212f44f6/mzaf_6521200481313476122.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2026-12-23T10"
+   "ytm_try": "2026-12-23T17"
   },
   {
    "type": "music",

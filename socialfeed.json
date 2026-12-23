@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:50:36Z",
+ "updated_at": "2026-12-23T17:45:20Z",
  "groups": {
   "bts": {
    "x": [
@@ -2121,6 +2121,11 @@
    },
    "tiktok": [
     {
+     "title": "fight for your freedom 💪 #CORTIS #코르티스",
+     "url": "https://www.tiktok.com/@cortis_bighit/video/7722468827426032897",
+     "when": "2026-12-23T12:03:07Z"
+    },
+    {
      "title": "style testing pt.2 #CORTIS #코르티스",
      "url": "https://www.tiktok.com/@cortis_bighit/video/7721679354123668742",
      "when": "2026-12-21T08:59:34Z"
@@ -2139,11 +2144,6 @@
      "title": "mission: reach the hat 🎅 #CORTIS #코르티스",
      "url": "https://www.tiktok.com/@cortis_bighit/video/7720565906660773126",
      "when": "2026-12-18T08:58:49Z"
-    },
-    {
-     "title": "no wonder coers are busy too #CORTIS #코르티스",
-     "url": "https://www.tiktok.com/@cortis_bighit/video/7720117479632162054",
-     "when": "2026-12-17T03:58:41Z"
     }
    ],
    "instagram": [
@@ -2269,5 +2269,5 @@
   }
  },
  "ig_cursor": 2,
- "ig_pause_until": "2026-12-23T16:50:36Z"
+ "ig_pause_until": "2026-12-23T23:45:20Z"
 }
