@@ -1,6 +1,48 @@
 {
- "updated_at": "2026-12-23T17:46:22Z",
+ "updated_at": "2026-12-23T22:22:24Z",
  "alerts": [
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "¿En qué países serán los conciertos de BTS en 2027? Aún hay fechas del tour 'ARIRANG' - LOS40 (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "In which countries will BTS concerts be held in 2027? There are still dates for the 'ARIRANG' tour - LOS40 (Google News)",
+   "when": "2026-12-23T18:19:00Z",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXQzZHZ2MmtsV2laUFRNVWM3N3dySWU2WFY1X2tmajJJU2M1bnk4eDdtamdYZlktRlBVZ3dTVEczVHVYblhDUWdzajgwaVNXMGFUUXBsZklDS0dpU2VKa3I3ZkZRY0c3a3UySks4RUtWcGhLdmx3bWpEcC16Sk9KQTNWWUI1cm1LYXcxVng0enJHak9ZYl9BVXVpM0N2djZ0aG9iR2p5MS1qZHhjajBqYUR0NUfSAcgBQVVfeXFMTXFxcC1JVlpfX0VSU0p4Z0FEVnQ1ZDJiaGViQ25PUjJxOGRmMktFNm85bE9qbk5mZm5Ec1ZKak1aX3lwSkFhQnM0UVdGTHVaQ2pxY1NqQUp3OUNEYVhZX19UT0FNRFo5ZGtDYmNTcW91Y2pWQmRBWmFoQzhFcHBlQ3RTVlZEZHF3VDROcTFkZU53dWVIbUxERzhGR3p3Rmw5dW9LNWR0VUZ4Y0lmcEpaV1M3clpBVDZ5M2hXM0xvWlN4WjhWaEViMWU?oc=5",
+   "src_lang": "es",
+   "body_orig": "¿En qué países serán los conciertos de BTS en 2027? Aún hay fechas del tour 'ARIRANG' - LOS40 (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "El concierto de BTS en Tailandia podría enfrentarse a acciones legales. - Vietnam.vn (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS concert in Thailand could face legal action. - Vietnam.vn (Google News)",
+   "when": "2026-12-23T16:52:02Z",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWtnSEJhaGpLTFU2Nnl4UTdWak1Zbll0T2l0RWVDV0dhamY2TC11dlRuWG5XcG5uRTdOc3FzdEZ2c0I0MzhGbW15WTF3d3hJVTRtNHhxQkZBaTd0N1VXclJETkFPRWx3RFNFNUpWUWNLR1hsVU5TR1ZiT0RvZ0FWNXhVMFB1R3VpYmFubDJR?oc=5",
+   "src_lang": "es",
+   "body_orig": "El concierto de BTS en Tailandia podría enfrentarse a acciones legales. - Vietnam.vn (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Gira: Stray Kids",
+   "body": "Stray Kids en el IMPACT Arena cerca de Bangkok - entradas para dos conciertos de K-pop de la gira mundial RUN IT - KarloBag.eu (Google Noticias)",
+   "title_en": "Tour: Stray Kids",
+   "body_en": "Stray Kids at the IMPACT Arena near Bangkok - tickets for two K-pop concerts from the RUN IT world tour - KarloBag.eu (Google News)",
+   "when": "2026-12-23T16:29:23Z",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNGNsMklUS1V4bWhZRG5PY1NSRFZQa3R1ZHZvelEtNnlpdEpqUjBHVDJwMWZ1Y1dWWTg0dE1QWThDYW9od0txN21BTDNDTWZzMnY0alBBblFMSDltdDdJNk9VdVBmZU5ma083U3lOblJRUXJVajZXSl9UdW13eWpTSGVkUnphOHFTUnp0X0ItMHB2NHBaX2Jmc2VzeGp2N2RMMEE?oc=5",
+   "src_lang": "es",
+   "body_orig": "Stray Kids en el IMPACT Arena cerca de Bangkok - entradas para dos conciertos de K-pop de la gira mundial RUN IT - KarloBag.eu (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "video",
    "group": "enhypen",
@@ -678,39 +720,6 @@
    "body_en": "#ITZY #리아 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @ITZY (YouTube)",
    "when": "2026-12-19T11:00:07Z",
    "url": "https://www.youtube.com/watch?v=yoGzowYb2Ag"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "LNGSHOT in MMA 2026 | Behind the Scenes (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "LNGSHOT in MMA 2026 | Behind the Scenes (YouTube)",
-   "when": "2026-12-19T11:00:01Z",
-   "url": "https://www.youtube.com/watch?v=zK3ObGyuAog"
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "ATEEZ(에이티즈) log_logbook#245 (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "ATEEZ(에이티즈) log_logbook#245 (YouTube)",
-   "when": "2026-12-19T09:59:26Z",
-   "url": "https://www.youtube.com/watch?v=RHqX2YK_Yx8"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "[kNOw맘대로(The kNOw Way)] Ep.13 (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "[kNOw맘대로(The kNOw Way)] Ep.13 (YouTube)",
-   "when": "2026-12-19T03:00:22Z",
-   "url": "https://www.youtube.com/watch?v=eReFLWYCJr8"
   }
  ]
 }

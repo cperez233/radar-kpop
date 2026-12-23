@@ -1,9 +1,5 @@
 {
  "sent": {
-  "news:5240a739c6f505dc|feed": "2026-11-08T19:54:18Z",
-  "news:5240a739c6f505dc|ntfy": "2026-11-08T19:54:18Z",
-  "news:5240a739c6f505dc|pub:radarkpop-bts-news": "2026-11-08T19:54:18Z",
-  "news:5240a739c6f505dc|foro": "2026-11-08T19:54:18Z",
   "official:twice:comeback:2026-11-09|feed": "2026-11-09T00:01:18Z",
   "official:twice:comeback:2026-11-09|ntfy": "2026-11-09T00:01:18Z",
   "official:twice:comeback:2026-11-09|pub:radarkpop-twice-music": "2026-11-09T00:01:18Z",
@@ -2737,7 +2733,19 @@
   "news:9694c1ce7f5107e5|foro": "2026-12-23T17:48:51Z",
   "news:1abbbcfb0589f1bd|feed": "2026-12-23T17:48:51Z",
   "news:4347b2322983f29e|feed": "2026-12-23T17:48:51Z",
-  "news:1cf826fdc83d1886|feed": "2026-12-23T17:48:51Z"
+  "news:1cf826fdc83d1886|feed": "2026-12-23T17:48:51Z",
+  "news:71ec98f2974d83b6|feed": "2026-12-23T22:24:35Z",
+  "news:71ec98f2974d83b6|ntfy": "2026-12-23T22:24:35Z",
+  "news:71ec98f2974d83b6|pub:radarkpop-bts-news": "2026-12-23T22:24:35Z",
+  "news:71ec98f2974d83b6|foro": "2026-12-23T22:24:35Z",
+  "news:30d6fcb3e22e6846|feed": "2026-12-23T22:24:35Z",
+  "news:30d6fcb3e22e6846|ntfy": "2026-12-23T22:24:35Z",
+  "news:30d6fcb3e22e6846|pub:radarkpop-bts-news": "2026-12-23T22:24:35Z",
+  "news:30d6fcb3e22e6846|foro": "2026-12-23T22:24:35Z",
+  "news:26a3f6c5aa9b839a|feed": "2026-12-23T22:24:35Z",
+  "news:26a3f6c5aa9b839a|ntfy": "2026-12-23T22:24:35Z",
+  "news:26a3f6c5aa9b839a|pub:radarkpop-skz-news": "2026-12-23T22:24:35Z",
+  "news:26a3f6c5aa9b839a|foro": "2026-12-23T22:24:35Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4987,6 +4995,50 @@
     "world"
    ],
    "t": "2026-12-23T17:46:22Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2027",
+    "arirang",
+    "aun",
+    "conciertos",
+    "fechas",
+    "hay",
+    "paises",
+    "seran",
+    "tour"
+   ],
+   "t": "2026-12-23T22:22:24Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "acciones",
+    "concierto",
+    "enfrentarse",
+    "legales",
+    "podria",
+    "tailandia"
+   ],
+   "t": "2026-12-23T22:22:24Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "arena",
+    "bangkok",
+    "cerca",
+    "conciertos",
+    "dos",
+    "entradas",
+    "gira",
+    "impact",
+    "mundial",
+    "pop",
+    "run"
+   ],
+   "t": "2026-12-23T22:22:24Z"
   }
  ],
  "discord_threads": {
