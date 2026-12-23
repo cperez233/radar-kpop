@@ -50,21 +50,12 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-16T15:13:26Z",
- "last_run": "2026-12-23T03:21:36Z",
+ "last_run": "2026-12-23T10:43:34Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-12-22T23:11:12Z",
-   "revid": 1392872814,
+   "fetched": "2026-12-23T10:43:34Z",
+   "revid": 1392973839,
    "rows": [
-    {
-     "cancelled": false,
-     "city": "Kaohsiung",
-     "city_link": "Kaohsiung",
-     "country": "Taiwan",
-     "date": "2026-11-22",
-     "venue": "Kaohsiung National Stadium",
-     "venue_link": "Kaohsiung National Stadium"
-    },
     {
      "cancelled": false,
      "city": "Bangkok",
@@ -387,8 +378,8 @@
    "title": "New World Tour"
   },
   "Run It World Tour": {
-   "fetched": "2026-12-15T08:25:41Z",
-   "revid": 1391601250,
+   "fetched": "2026-12-23T10:43:34Z",
+   "revid": 1392950144,
    "rows": [
     {
      "cancelled": false,

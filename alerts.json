@@ -1,6 +1,72 @@
 {
- "updated_at": "2026-12-23T03:30:14Z",
+ "updated_at": "2026-12-23T10:51:41Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "Underneath the Christmas tree⋆⁺₊🎄⊹ #LNGSHOT #OHYUL #LOUIS (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "Underneath the Christmas tree⋆⁺₊🎄⊹ #LNGSHOT #OHYUL #LOUIS (YouTube)",
+   "when": "2026-12-23T10:00:20Z",
+   "url": "https://www.youtube.com/watch?v=zsalzM1sqe8"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "#JAKE #prada @Prada (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "#JAKE #prada @Prada (YouTube)",
+   "when": "2026-12-23T10:00:08Z",
+   "url": "https://www.youtube.com/watch?v=utecXlbfrYE"
+  },
+  {
+   "type": "video",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Nuevo video: ATEEZ",
+   "body": "ATEEZ(에이티즈) log_logbook#247 (YouTube)",
+   "title_en": "New video: ATEEZ",
+   "body_en": "ATEEZ(에이티즈) log_logbook#247 (YouTube)",
+   "when": "2026-12-23T09:59:46Z",
+   "url": "https://www.youtube.com/watch?v=HUEq49fS1xA"
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Nuevo video: TWICE",
+   "body": "I've never seen a past life regression this funny before | MOMO&SANA's Past Life Regression🔮 (YouTube)",
+   "title_en": "New video: TWICE",
+   "body_en": "I've never seen a past life regression this funny before | MOMO&SANA's Past Life Regression🔮 (YouTube)",
+   "when": "2026-12-23T08:00:17Z",
+   "url": "https://www.youtube.com/watch?v=qFOH5Y8kaJI"
+  },
+  {
+   "type": "video",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Nuevo video: BTS",
+   "body": "Watch this, watch this 👀 Full Speed ahead! #방탄소년단 #BTS️ (YouTube)",
+   "title_en": "New video: BTS",
+   "body_en": "Watch this, watch this 👀 Full Speed ahead! #방탄소년단 #BTS️ (YouTube)",
+   "when": "2026-12-23T05:56:53Z",
+   "url": "https://www.youtube.com/watch?v=c3Eh-nJ-MZA"
+  },
+  {
+   "type": "video",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Nuevo video: BTS",
+   "body": "BTS, IShowSpeed, Singapore, Let’s Go! #방탄소년단 #BTS (YouTube)",
+   "title_en": "New video: BTS",
+   "body_en": "BTS, IShowSpeed, Singapore, Let’s Go! #방탄소년단 #BTS (YouTube)",
+   "when": "2026-12-23T05:55:27Z",
+   "url": "https://www.youtube.com/watch?v=mJ5UV2rmv3w"
+  },
   {
    "type": "tour",
    "group": "bts",
@@ -648,75 +714,6 @@
    "body_en": "THIS IS GOING #Bananas ⚡️ #LNGSHOT #SWISH (YouTube)",
    "when": "2026-12-18T14:30:27Z",
    "url": "https://www.youtube.com/watch?v=vtWUdPh-EL4"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[DK TIME] 도겸 - Nothing’s Gonna Change My Love for You COVER (원곡 : George Benson) (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[DK TIME] 도겸 - Nothing’s Gonna Change My Love for You COVER (원곡 : George Benson) (YouTube)",
-   "when": "2026-12-18T12:59:59Z",
-   "url": "https://www.youtube.com/watch?v=LJYg2gew3NA"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "코어 몰래 팝업 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "코어 몰래 팝업 (YouTube)",
-   "when": "2026-12-18T11:59:57Z",
-   "url": "https://www.youtube.com/watch?v=hklg3BxP-cQ"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "🐥.｡oO(🐈‍⬛) #StrayKids #스트레이키즈 #필릭스 #Felix #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "🐥.｡oO(🐈‍⬛) #StrayKids #스트레이키즈 #필릭스 #Felix #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-18T11:00:13Z",
-   "url": "https://www.youtube.com/watch?v=IomCA-YBKPs"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "데뷔 12년 차 세븐틴의 속마음 #정답행 #EP5 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "데뷔 12년 차 세븐틴의 속마음 #정답행 #EP5 (YouTube)",
-   "when": "2026-12-18T11:00:01Z",
-   "url": "https://www.youtube.com/watch?v=Ds-iFXNdVuQ"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "삐그덕 삐그덕 #JUNGWON #SUNGHOON #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "삐그덕 삐그덕 #JUNGWON #SUNGHOON #ENHYPEN (YouTube)",
-   "when": "2026-12-18T09:38:28Z",
-   "url": "https://www.youtube.com/watch?v=kr3_BAo8gPI"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "La condición de Jungkook de BTS durante un concierto reciente genera grandes preocupaciones (Koreaboo)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS Jungkook’s Condition During Recent Concert Sparks Major Concerns (Koreaboo)",
-   "when": "2026-12-18T09:30:36Z",
-   "url": "https://www.koreaboo.com/news/bts-jungkook-condition-concert-sparks-concerns/",
-   "src_lang": "en",
-   "body_orig": "BTS Jungkook’s Condition During Recent Concert Sparks Major Concerns (Koreaboo)",
-   "auto": true
   }
  ]
 }

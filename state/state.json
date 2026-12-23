@@ -1,14 +1,5 @@
 {
  "sent": {
-  "news:e0c06417ac484c5c|feed": "2026-11-08T04:16:01Z",
-  "news:21ee5c893c36bb1f|feed": "2026-11-08T06:01:04Z",
-  "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zeGFqX29YQWNNLS00eHRRNXEtMjlIYlM2dnNsc0J2c3d2TGR4TkliTHF4ZWRkTTVlV3J5R0VRUGt5a3daT2pMZHplbi1nWVVhQno5eg?oc=5|feed": "2026-11-08T08:02:00Z",
-  "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zeGFqX29YQWNNLS00eHRRNXEtMjlIYlM2dnNsc0J2c3d2TGR4TkliTHF4ZWRkTTVlV3J5R0VRUGt5a3daT2pMZHplbi1nWVVhQno5eg?oc=5|ntfy": "2026-11-08T08:02:00Z",
-  "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zeGFqX29YQWNNLS00eHRRNXEtMjlIYlM2dnNsc0J2c3d2TGR4TkliTHF4ZWRkTTVlV3J5R0VRUGt5a3daT2pMZHplbi1nWVVhQno5eg?oc=5|pub:radarkpop-newjeans-members": "2026-11-08T08:02:00Z",
-  "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zeGFqX29YQWNNLS00eHRRNXEtMjlIYlM2dnNsc0J2c3d2TGR4TkliTHF4ZWRkTTVlV3J5R0VRUGt5a3daT2pMZHplbi1nWVVhQno5eg?oc=5|foro": "2026-11-08T08:02:00Z",
-  "news:df100409eedaa607|feed": "2026-11-08T08:16:06Z",
-  "news:5c6b38fd29daa2da|feed": "2026-11-08T10:04:20Z",
-  "news:1c46c73752ea6a32|feed": "2026-11-08T10:31:45Z",
   "next:skz:skz-wiki-20261108-tokio|feed": "2026-11-08T13:01:07Z",
   "next:skz:skz-wiki-20261108-tokio|ntfy": "2026-11-08T13:01:07Z",
   "next:skz:skz-wiki-20261108-tokio|pub:radarkpop-skz-shows": "2026-11-08T13:01:07Z",
@@ -2742,7 +2733,13 @@
   "news:123b72b8f01b96cc|ntfy": "2026-12-23T03:32:02Z",
   "news:123b72b8f01b96cc|pub:radarkpop-bts-news": "2026-12-23T03:32:02Z",
   "news:123b72b8f01b96cc|foro": "2026-12-23T03:32:02Z",
-  "news:990fc20ff357d1c4|feed": "2026-12-23T03:32:02Z"
+  "news:990fc20ff357d1c4|feed": "2026-12-23T03:32:02Z",
+  "news:05bf288a71881528|feed": "2026-12-23T10:53:30Z",
+  "news:5c78b507e98981fe|feed": "2026-12-23T10:53:30Z",
+  "news:d95630851d657607|feed": "2026-12-23T10:53:30Z",
+  "news:05ce7a37dfa93ad0|feed": "2026-12-23T10:53:30Z",
+  "news:b2db0fb83dba8dcc|feed": "2026-12-23T10:53:30Z",
+  "news:34420de24d5c3cba|feed": "2026-12-23T10:53:30Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4014,7 +4011,6 @@
   }
  },
  "news_seen": [
-  "c64d81c5f87c5a28",
   "c654671faaad0cd8",
   "c666c81e6c71d851",
   "c68e7c87af1ebd44",
@@ -4295,6 +4291,7 @@
   "d8f5c6dcbac8f6e7",
   "d9371f711cd1f7f3",
   "d93fbe7e6f917ac8",
+  "d95630851d657607",
   "d97c3ca3a6b77db1",
   "d9bd81b75e4716d6",
   "d9be261bffe66554",
