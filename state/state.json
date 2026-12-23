@@ -1,13 +1,5 @@
 {
  "sent": {
-  "official:twice:comeback:2026-11-08|feed": "2026-11-08T00:01:24Z",
-  "official:twice:comeback:2026-11-08|ntfy": "2026-11-08T00:01:24Z",
-  "official:twice:comeback:2026-11-08|pub:radarkpop-twice-music": "2026-11-08T00:01:24Z",
-  "official:twice:comeback:2026-11-08|foro": "2026-11-08T00:01:24Z",
-  "official:seventeen:comeback:2026-11-08|feed": "2026-11-08T00:01:24Z",
-  "official:seventeen:comeback:2026-11-08|ntfy": "2026-11-08T00:01:24Z",
-  "official:seventeen:comeback:2026-11-08|pub:radarkpop-seventeen-music": "2026-11-08T00:01:24Z",
-  "official:seventeen:comeback:2026-11-08|foro": "2026-11-08T00:01:24Z",
   "news:e0c06417ac484c5c|feed": "2026-11-08T04:16:01Z",
   "news:21ee5c893c36bb1f|feed": "2026-11-08T06:01:04Z",
   "roster:https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zeGFqX29YQWNNLS00eHRRNXEtMjlIYlM2dnNsc0J2c3d2TGR4TkliTHF4ZWRkTTVlV3J5R0VRUGt5a3daT2pMZHplbi1nWVVhQno5eg?oc=5|feed": "2026-11-08T08:02:00Z",
@@ -2741,7 +2733,16 @@
   "news:fea4ed7e2db3dfce|feed": "2026-12-22T23:20:57Z",
   "news:fea4ed7e2db3dfce|ntfy": "2026-12-22T23:20:57Z",
   "news:fea4ed7e2db3dfce|pub:radarkpop-bts-news": "2026-12-22T23:20:57Z",
-  "news:fea4ed7e2db3dfce|foro": "2026-12-22T23:20:57Z"
+  "news:fea4ed7e2db3dfce|foro": "2026-12-22T23:20:57Z",
+  "news:e974daf6b3605849|feed": "2026-12-23T03:32:02Z",
+  "news:e974daf6b3605849|ntfy": "2026-12-23T03:32:02Z",
+  "news:e974daf6b3605849|pub:radarkpop-bts-news": "2026-12-23T03:32:02Z",
+  "news:e974daf6b3605849|foro": "2026-12-23T03:32:02Z",
+  "news:123b72b8f01b96cc|feed": "2026-12-23T03:32:02Z",
+  "news:123b72b8f01b96cc|ntfy": "2026-12-23T03:32:02Z",
+  "news:123b72b8f01b96cc|pub:radarkpop-bts-news": "2026-12-23T03:32:02Z",
+  "news:123b72b8f01b96cc|foro": "2026-12-23T03:32:02Z",
+  "news:990fc20ff357d1c4|feed": "2026-12-23T03:32:02Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4013,7 +4014,6 @@
   }
  },
  "news_seen": [
-  "c649425d7ee08bf6",
   "c64d81c5f87c5a28",
   "c654671faaad0cd8",
   "c666c81e6c71d851",
@@ -4505,6 +4505,7 @@
   "e92311b9b33e2f70",
   "e924263197407fb9",
   "e94fd772221978fa",
+  "e974daf6b3605849",
   "e978423ee35a421f",
   "e99ac58337c231b1",
   "e9af62ea0b5cb07d",
@@ -4816,19 +4817,6 @@
  ],
  "news_topics": [
   {
-   "g": "skz",
-   "w": [
-    "album",
-    "conquista",
-    "hace",
-    "mexico",
-    "nuevo",
-    "records",
-    "rompe"
-   ],
-   "t": "2026-12-21T00:45:17Z"
-  },
-  {
    "g": "bts",
    "w": [
     "actions",
@@ -5022,6 +5010,30 @@
     "world"
    ],
    "t": "2026-12-22T23:19:09Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "abre",
+    "concierto",
+    "desata",
+    "entre",
+    "euforia",
+    "fans",
+    "ishowspeed",
+    "singapur"
+   ],
+   "t": "2026-12-23T03:30:14Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "concierto",
+    "ishowspeed",
+    "singapur"
+   ],
+   "t": "2026-12-23T03:30:14Z"
   }
  ],
  "discord_threads": {

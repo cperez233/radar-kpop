@@ -1,6 +1,31 @@
 {
- "updated_at": "2026-12-22T23:19:09Z",
+ "updated_at": "2026-12-23T03:30:14Z",
  "alerts": [
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "IShowSpeed y BTS en Singapur: concierto de ARIRANG - KarloBag.eu (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "IShowSpeed and BTS in Singapore: ARIRANG concert - KarloBag.eu (Google News)",
+   "when": "2026-12-23T03:12:31Z",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTW5yNzVyMkh4UXBnZkJNY280UVJ4WDdkdC01aXE5Tk95cnh0QUZGU1pyNDlaYkJxOTZjeTJJTUFQSllKRHN4bS10bWNYd2I0WEJNa3RkazNab3dxWU54ZnVvQmxfbW1MazBBcnh0UnRnQUhRR0ZLbWFuVHRURk1JYU9iX2FDRnFvX1FoS1htcWY3Ry1KbGV6RUJfUTJMQUFtN3BHVTJ3c3dscVpscVdLQWpNZ3pieE81?oc=5",
+   "src_lang": "es",
+   "body_orig": "IShowSpeed y BTS en Singapur: concierto de ARIRANG - KarloBag.eu (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "santa, is that you?🎅 from 4SHOHOHO to #BeepBeep (Carol Remix), keep it spinning! #LNGSHOT (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "santa, is that you?🎅 from 4SHOHOHO to #BeepBeep (Carol Remix), keep it spinning! #LNGSHOT (YouTube)",
+   "when": "2026-12-23T03:00:20Z",
+   "url": "https://www.youtube.com/watch?v=ApBhCOxgrXA"
+  },
   {
    "type": "tour",
    "group": "bts",
@@ -66,6 +91,20 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3VwX2xQUlF3bEJidmpaYjl6c0dKa1NlUnE1VFdYVnVZV3VlSnUwWllMRUxmZGszZTFCQ2F6cXlYSWNhZVFSZjNYZnpfV1N2MXRzM3k1RTNlRmJSeDY0WmI5M0plbUNqaGEwT0IwZWVhOHBOVlBXc0E4ano2SXVsUEdFcTdDX3FTMGRDOVdOS1J5S1c2T3RudlEyb3JOWWFu?oc=5",
    "src_lang": "es",
    "body_orig": "Con \"ARIRANG\", BTS tuvo la gira de conciertos más taquillera del 2026 - 88.9 Noticias | Noticias en Vivo | Información Que Sirve (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "iShowSpeed abre el concierto de BTS en Singapur y desata la euforia entre sus fans - LOS40 (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "iShowSpeed opens the BTS concert in Singapore and unleashes euphoria among their fans - LOS40 (Google News)",
+   "when": "2026-12-22T16:00:08Z",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0NCQVo3MFMzazA1WndENmx4YTYyWXM0emM0WWZyak1pR1hsd3BxQUxBaERmbDZKSHRQblRkYWRFQ1VjbFZsV2dXTFhiZUx5Y2xlWEtxN24xNFBaZ0Y2WWF0RzVQNnRSbnFuZkEyd3RoVVQ2bHlwemcxUFRqM2ZSN2dPTUJ6ME9aVzUxWktYNHc0WFJhZ0VQT3lsRDNNRl9EZlEtTHhMU2tXM1FPckdpT1FB0gHGAUFVX3lxTE5MazB6QlU0amdLM1dSc0syTlN2QVZELUxzcW5EV2J5YUVnajVjN2Y4bjNxUzBvMlVIRnUyMzRPRmtmeFlkbGFQV2o5cXVFYXU5QXFTYnhiWHp2endkM3dWNnBQSmRYM29WSU1lWFFXQVN6QXNwcGpvekJVbzh0NG5GQVRxNWZMc0MyVFJGdmZHa3FpNkxxMGZReVB5dFluUlJkRkd2T0owTERZV1E3MlpfWU1ucGJ6V1BsMzVhams4ZkVXZU9EQQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "iShowSpeed abre el concierto de BTS en Singapur y desata la euforia entre sus fans - LOS40 (Google Noticias)",
    "auto": true
   },
   {
@@ -678,39 +717,6 @@
    "src_lang": "en",
    "body_orig": "BTS Jungkook’s Condition During Recent Concert Sparks Major Concerns (Koreaboo)",
    "auto": true
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "Yes, I am MOMO. Behind the Scenes (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "Yes, I am MOMO. Behind the Scenes (YouTube)",
-   "when": "2026-12-18T09:00:28Z",
-   "url": "https://www.youtube.com/watch?v=vf7skgFvSMI"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "mission: reach the hat 🎅 #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "mission: reach the hat 🎅 #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-18T09:00:10Z",
-   "url": "https://www.youtube.com/watch?v=bxY56v4is88"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[KUUTE MANTE] NUMBERED BY S.COUPS & MINGYU 🖊️ (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[KUUTE MANTE] NUMBERED BY S.COUPS & MINGYU 🖊️ (YouTube)",
-   "when": "2026-12-18T07:59:59Z",
-   "url": "https://www.youtube.com/watch?v=_2mbJhB9OB0"
   }
  ]
 }
