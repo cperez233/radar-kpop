@@ -1,6 +1,130 @@
 {
- "updated_at": "2026-12-24T09:39:34Z",
+ "updated_at": "2026-12-24T17:00:26Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "꙳⋆🦌 ᴍᴇʀʀʏ ᴄʜʀɪsᴛᴍᴀs sᴛᴀʏ🌲˖ ࣪⊹ #StrayKids #스트레이키즈 #YouMakeStrayKidsStay (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "꙳⋆🦌 ᴍᴇʀʀʏ ᴄʜʀɪsᴛᴍᴀs sᴛᴀʏ🌲˖ ࣪⊹ #StrayKids #스트레이키즈 #YouMakeStrayKidsStay (YouTube)",
+   "when": "2026-12-24T15:01:49Z",
+   "url": "https://www.youtube.com/watch?v=cdR4MYwFXCs"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "Las 10 giras que más han recaudado en 2026: de BTS a Karol G - EuropaFM (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "The 10 tours that have grossed the most in 2026: from BTS to Karol G - EuropaFM (Google News)",
+   "when": "2026-12-24T14:48:58Z",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFk4WGtOeXRGNTBXRmxEeGFidFYwUjdWVFZTelNJSDhKZEhHdjZwTDRSaVk2X0RDMVVocWY2b1JjQ1ZvXzl2ekk5d1YybmtHU3h1bjhGVUpXQ2JHQ2tPZm1CQU5Oa1hDbTEzdlIwY0NxMXhpajluVVZUd2hJRi1WSFlVaS1NNmQ2SmpSRGUwaDk1a0tlbW1idU9wYksyM3lXTDJzTm4wd3BTSFo0bS0zczVnNmpMMVcwSGfSAboBQVVfeXFMT0otNjJ0VGNTQnZ5aDhYcGt5UUhJTXM1ZzFudW0tci1COXVvd3dCN0ZKaFpsMDNiemRyWTF3clc0a0htdjkybEpwbHhQbExVU0pUR0ZKWkZIMDFPZ3Y4cEpTVEZvV082RG5oNkY1Rm95TXRRVmNiSFpReVdwUTVUS0VLNUltMkJKOVNsV2RkbVl3R084TmpMSTlmUS03RXFpODFJeTFTN3BuSl9GVUZKekRGeHhnSXBGbTN3?oc=5",
+   "src_lang": "es",
+   "body_orig": "Las 10 giras que más han recaudado en 2026: de BTS a Karol G - EuropaFM (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "이거 24캐럿 골드 코르티스볼이거든요 #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "이거 24캐럿 골드 코르티스볼이거든요 #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-24T14:04:18Z",
+   "url": "https://www.youtube.com/watch?v=3-VKl3xwSF0"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "This is the one and only 24K gold CORTIS Ball #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "This is the one and only 24K gold CORTIS Ball #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-24T14:03:13Z",
+   "url": "https://www.youtube.com/watch?v=54RYI_Ui260"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "I have the one and only 24K gold CORTIS Ball #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "I have the one and only 24K gold CORTIS Ball #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-24T14:02:38Z",
+   "url": "https://www.youtube.com/watch?v=s5G6QpjLlxo"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "𝓟𝓻𝓲𝓷𝓬𝓮𝓼 👑 #SION #NCTWISH #JAKE #ENHYPEN @NCTWISH (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "𝓟𝓻𝓲𝓷𝓬𝓮𝓼 👑 #SION #NCTWISH #JAKE #ENHYPEN @NCTWISH (YouTube)",
+   "when": "2026-12-24T13:10:22Z",
+   "url": "https://www.youtube.com/watch?v=WacUEuwaNqs"
+  },
+  {
+   "type": "video",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Nuevo video: BTS",
+   "body": "BTS WORLD TOUR 'ARIRANG' LIVE VIEWING FROM JAKARTA - Teaser (YouTube)",
+   "title_en": "New video: BTS",
+   "body_en": "BTS WORLD TOUR 'ARIRANG' LIVE VIEWING FROM JAKARTA - Teaser (YouTube)",
+   "when": "2026-12-24T12:59:59Z",
+   "url": "https://www.youtube.com/watch?v=2RpPN8TrIkw"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "off and fly #BloodyParadise #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "off and fly #BloodyParadise #ENHYPEN (YouTube)",
+   "when": "2026-12-24T12:09:42Z",
+   "url": "https://www.youtube.com/watch?v=dyDbMq9T_ZM"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "🌹 #BloodyParadise #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "🌹 #BloodyParadise #ENHYPEN (YouTube)",
+   "when": "2026-12-24T11:35:19Z",
+   "url": "https://www.youtube.com/watch?v=QgWjWEiSOlE"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "크리스가 사라졌다 (Where is Chris) #2｜[SKZ CODE] Ep.109 (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "크리스가 사라졌다 (Where is Chris) #2｜[SKZ CODE] Ep.109 (YouTube)",
+   "when": "2026-12-24T11:00:02Z",
+   "url": "https://www.youtube.com/watch?v=axfQY2L4cVA"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "🎄🎁 #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "🎄🎁 #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
+   "when": "2026-12-24T10:00:10Z",
+   "url": "https://www.youtube.com/watch?v=ZhqUW1CL7Bg"
+  },
   {
    "type": "video",
    "group": "bts",
@@ -348,6 +472,20 @@
    "auto": true
   },
   {
+   "type": "comeback",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Comeback: Stray Kids",
+   "body": "Actualización: Lee Know de Stray Kids publica lista de canciones e imágenes teaser para su álbum debut en solitario “KNOW” (Soompi)",
+   "title_en": "Comeback: Stray Kids",
+   "body_en": "Update: Stray Kids’ Lee Know Drops Track List And Teaser Images For Solo Debut Album “KNOW” (Soompi)",
+   "when": "2026-12-22T18:44:00Z",
+   "url": "https://www.soompi.com/article/1899507wpp/watch-stray-kids-lee-know-and-han-ga-in-star-in-trailer-for-his-solo-debut",
+   "src_lang": "en",
+   "body_orig": "Update: Stray Kids’ Lee Know Drops Track List And Teaser Images For Solo Debut Album “KNOW” (Soompi)",
+   "auto": true
+  },
+  {
    "type": "next_stop",
    "group": "bts",
    "group_name": "BTS",
@@ -579,150 +717,6 @@
    "body_en": "🎤 BTS in Jakarta (Dec 26, Dec 27, Dec 29)\n🎤 ENHYPEN in Nagoya (Dec 26, Dec 27)",
    "when": "2026-12-21T16:05:59Z",
    "url": null
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS y Bad Bunny destacan en las giras más taquilleras de 2026 - laverdad.com.mx (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS and Bad Bunny stand out on the highest-grossing tours of 2026 - laverdad.com.mx (Google News)",
-   "when": "2026-12-21T15:01:43Z",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONlY1U3llYXZ4dWUyam10MlJ0Ukh0Sm5Rc01sQ2psWkl5UWtDdXhDb2JJWW1pOWFramcxdTBKUUJ0a3pwMVFFZ0NuNndyLTlmRnRZSGNFejltaWlQWW9Gc3NqdUV3ZGFid2toM3drb1ViTkFMRVByNXEzbzJ4UHJlTmRPLTlXNm5nbnFsbXJFS2dLeDlhaEJ6WUF3?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS y Bad Bunny destacan en las giras más taquilleras de 2026 - laverdad.com.mx (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "산타보다 조금 일찍 온 #BeepBeep (Carol Remix)🎄 today at 12PM KST! #LNGSHOT (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "산타보다 조금 일찍 온 #BeepBeep (Carol Remix)🎄 today at 12PM KST! #LNGSHOT (YouTube)",
-   "when": "2026-12-21T15:00:13Z",
-   "url": "https://www.youtube.com/watch?v=-rGT4z09hYU"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS, Bruno Mars... las 10 giras más lucrativas de 2026 en el mundo - Sortir à Paris (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS, Bruno Mars... the 10 most lucrative tours in the world in 2026 - Sortir à Paris (Google News)",
-   "when": "2026-12-21T14:36:08Z",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOY1BFaE05by1WYjNzM1BuY2lTMUx4LWVxNjZfZjJVRmJTNnZpRmtvRE1rTXFqR256RXhDTG1BdnJMNTFGSlB4UGNpZGJ2NFdUaUcyMDZmX3JJcVZrQ1RnVWpfbzQtcEF3bG9leHNJYWY0a3hucDBfcWxaQ2tCWDZGbEVRVG9jaTlxZ0JTVk41eVNiRTZEMnZhQ1p2cmdjbEdpa1VhOE1SNjdnb0NPeXJfTE9QMWpta0hnUmM5VXdFZGt3VG5NTGR1SHh4Z0VjbVNSNnJubWoxVmJfOTEtNUFGRm5fOWV1U0tQcnc?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS, Bruno Mars... las 10 giras más lucrativas de 2026 en el mundo - Sortir à Paris (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "Un miembro de BTS recibe duras críticas por sus acciones durante un concierto reciente (Koreaboo)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS Member Hit With Brutal Criticism For His Actions During Recent Concert (Koreaboo)",
-   "when": "2026-12-21T12:35:38Z",
-   "url": "https://www.koreaboo.com/news/bts-member-brutally-mocked-actions-recent-concert/",
-   "src_lang": "en",
-   "body_orig": "BTS Member Hit With Brutal Criticism For His Actions During Recent Concert (Koreaboo)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "VVIP #SUNOO #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "VVIP #SUNOO #ENHYPEN (YouTube)",
-   "when": "2026-12-21T12:05:44Z",
-   "url": "https://www.youtube.com/watch?v=5YE-P-YxFeE"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "혼마니 아리가또네 MAMA (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "혼마니 아리가또네 MAMA (YouTube)",
-   "when": "2026-12-21T12:00:03Z",
-   "url": "https://www.youtube.com/watch?v=uvfAoGu8bfI"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "[♥ Kids Room(하트키즈룸) Returns] Ep.03 Felix (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "[♥ Kids Room(하트키즈룸) Returns] Ep.03 Felix (YouTube)",
-   "when": "2026-12-21T11:00:07Z",
-   "url": "https://www.youtube.com/watch?v=ny-sO5hqFRE"
-  },
-  {
-   "type": "video",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Nuevo video: BTS",
-   "body": "BTS in São Paulo 예고 (YouTube)",
-   "title_en": "New video: BTS",
-   "body_en": "BTS in São Paulo 예고 (YouTube)",
-   "when": "2026-12-21T11:00:02Z",
-   "url": "https://www.youtube.com/watch?v=mVFWOh-EB9A"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "Las acciones de Jungkook de BTS en conciertos recientes se relacionan con rumores de noviazgo con Winter de aespa (Koreaboo)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS Jungkook’s Actions At Recent Concerts Linked To Dating Rumors With aespa’s Winter (Koreaboo)",
-   "when": "2026-12-21T10:30:30Z",
-   "url": "https://www.koreaboo.com/news/bts-jungkooks-actions-concerts-linked-dating-rumors-aespas-winter/",
-   "src_lang": "en",
-   "body_orig": "BTS Jungkook’s Actions At Recent Concerts Linked To Dating Rumors With aespa’s Winter (Koreaboo)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "ENGENE 爱你哟♡｜BLOOD팀 vs SAGA팀 중국어 게임 대결 - ENHYPEN (엔하이픈) (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "ENGENE 爱你哟♡｜BLOOD팀 vs SAGA팀 중국어 게임 대결 - ENHYPEN (엔하이픈) (YouTube)",
-   "when": "2026-12-21T10:00:05Z",
-   "url": "https://www.youtube.com/watch?v=jIp1fJ4DQRo"
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "ATEEZ(에이티즈) log_logbook#246 (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "ATEEZ(에이티즈) log_logbook#246 (YouTube)",
-   "when": "2026-12-21T09:59:31Z",
-   "url": "https://www.youtube.com/watch?v=5NLhG-nexiw"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "style testing pt.2 #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "style testing pt.2 #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-21T09:00:19Z",
-   "url": "https://www.youtube.com/watch?v=Gh-IuhT40pY"
   }
  ]
 }
