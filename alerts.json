@@ -1,6 +1,119 @@
 {
- "updated_at": "2026-12-24T02:51:00Z",
+ "updated_at": "2026-12-24T09:39:34Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Nuevo video: BTS",
+   "body": "And one more 🎄🧈 #방탄소년단 #BTS (YouTube)",
+   "title_en": "New video: BTS",
+   "body_en": "And one more 🎄🧈 #방탄소년단 #BTS (YouTube)",
+   "when": "2026-12-24T09:30:32Z",
+   "url": "https://www.youtube.com/watch?v=M5BisvPzVsE"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "at least i laughed #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "at least i laughed #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-24T09:00:03Z",
+   "url": "https://www.youtube.com/watch?v=iNTBYR9Z3JY"
+  },
+  {
+   "type": "video",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Nuevo video: ATEEZ",
+   "body": "Yeah we go 🆙 w/ 경호팀 #Shorts (YouTube)",
+   "title_en": "New video: ATEEZ",
+   "body_en": "Yeah we go 🆙 w/ 경호팀 #Shorts (YouTube)",
+   "when": "2026-12-24T08:00:06Z",
+   "url": "https://www.youtube.com/watch?v=XKGSKS-0qVU"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "혹시 지금 나 혼자 사랑해? #정답행 #EP6 (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "혹시 지금 나 혼자 사랑해? #정답행 #EP6 (YouTube)",
+   "when": "2026-12-24T08:00:00Z",
+   "url": "https://www.youtube.com/watch?v=ymnDTARY4b8"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "El concierto de BTS se enfrenta a una queja colectiva. - Vietnam.vn (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "The BTS concert is facing a class-action lawsuit. - Vietnam.vn (Google News)",
+   "when": "2026-12-24T05:41:30Z",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94TXBKZXdzSWg2RDQ4bDY0NXJ2eDl5Zi1DdXZJSEp3V0JkOTg2NEdjTVcwb29vSmlaWjBLb0Q0Z1dxek1sVXROZ0lyYjJZUDQ5d0cybWhFRmFYbEpoM0wzQmJGX1Fydi1JZ3c?oc=5",
+   "src_lang": "es",
+   "body_orig": "El concierto de BTS se enfrenta a una queja colectiva. - Vietnam.vn (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Nuevo video: TWICE",
+   "body": "WHEN MINA IS THE VILLAIN🐧 #TWICE #트와이스 #MINA #미나 (YouTube)",
+   "title_en": "New video: TWICE",
+   "body_en": "WHEN MINA IS THE VILLAIN🐧 #TWICE #트와이스 #MINA #미나 (YouTube)",
+   "when": "2026-12-24T05:00:40Z",
+   "url": "https://www.youtube.com/watch?v=h-EY6-Sd4JA"
+  },
+  {
+   "type": "video",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Nuevo video: BTS",
+   "body": "A holiday gift 🎄✨ #방탄소년단 #BTS (YouTube)",
+   "title_en": "New video: BTS",
+   "body_en": "A holiday gift 🎄✨ #방탄소년단 #BTS (YouTube)",
+   "when": "2026-12-24T05:00:02Z",
+   "url": "https://www.youtube.com/watch?v=FflzJfuOGas"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "ᴛʜɪs ᴄʜʀɪsᴛᴍᴀs🫶 #LNGSHOT #RYUL #WOOJIN (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "ᴛʜɪs ᴄʜʀɪsᴛᴍᴀs🫶 #LNGSHOT #RYUL #WOOJIN (YouTube)",
+   "when": "2026-12-24T03:00:29Z",
+   "url": "https://www.youtube.com/watch?v=ooKjf6fFISg"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "#죠지 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @leeeegeorge (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "#죠지 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @leeeegeorge (YouTube)",
+   "when": "2026-12-24T03:00:28Z",
+   "url": "https://www.youtube.com/watch?v=vgUmUdnROls"
+  },
+  {
+   "type": "video",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Nuevo video: ATEEZ",
+   "body": "ATEEZ(에이티즈) 2026 크리스마스 메시지 (YouTube)",
+   "title_en": "New video: ATEEZ",
+   "body_en": "ATEEZ(에이티즈) 2026 크리스마스 메시지 (YouTube)",
+   "when": "2026-12-24T02:59:27Z",
+   "url": "https://www.youtube.com/watch?v=gZZ2nrPkW2o"
+  },
   {
    "type": "video",
    "group": "skz",
@@ -19,9 +132,12 @@
    "title": "Gira: BTS",
    "body": "El concierto de BTS impulsa los negocios de turismo y comercio minorista en Singapur - IDNFinancials (Google Noticias)",
    "title_en": "Tour: BTS",
-   "body_en": "El concierto de BTS impulsa los negocios de turismo y comercio minorista en Singapur - IDNFinancials (Google Noticias)",
+   "body_en": "BTS concert boosts tourism and retail businesses in Singapore - IDNFinancials (Google News)",
    "when": "2026-12-24T00:30:00Z",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObkU5dzQ2ZjN4NVJIY0g5NU1ya0hHYkd5RVgya05aVENiY0l5M0k5MjVXaGVsNjd6dU9fVE51MUlyNVVCTUZBODRueVlnSDhKMElDdGpUWEZYZmxWcDBubld4TjdLLUhKVlEtYVVvUUFaSkVhRV9QQk80bUxCeDJMODhMYnFPdUdDNG1WYXlFMWRxbG5mMlcwTUxJLWY3ZXQxSkQ2UncxU2x1elBBVHpsb2x3LTRiRjQ0LUhKZDFBaXNVd1VQeDhR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObkU5dzQ2ZjN4NVJIY0g5NU1ya0hHYkd5RVgya05aVENiY0l5M0k5MjVXaGVsNjd6dU9fVE51MUlyNVVCTUZBODRueVlnSDhKMElDdGpUWEZYZmxWcDBubld4TjdLLUhKVlEtYVVvUUFaSkVhRV9QQk80bUxCeDJMODhMYnFPdUdDNG1WYXlFMWRxbG5mMlcwTUxJLWY3ZXQxSkQ2UncxU2x1elBBVHpsb2x3LTRiRjQ0LUhKZDFBaXNVd1VQeDhR?oc=5",
+   "src_lang": "es",
+   "body_orig": "El concierto de BTS impulsa los negocios de turismo y comercio minorista en Singapur - IDNFinancials (Google Noticias)",
+   "auto": true
   },
   {
    "type": "tour",
@@ -30,9 +146,12 @@
    "title": "Gira: BTS",
    "body": "Con una antorcha y una voltereta: así irrumpió IShowSpeed en el concierto de BTS - Infobae (Google Noticias)",
    "title_en": "Tour: BTS",
-   "body_en": "Con una antorcha y una voltereta: así irrumpió IShowSpeed en el concierto de BTS - Infobae (Google Noticias)",
+   "body_en": "With a torch and a somersault: That's how IShowSpeed stormed the BTS concert - Infobae (Google News)",
    "when": "2026-12-23T22:26:00Z",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZUlpQlozNllSR1A5YU1DeS1NNGlvR3RaVnNWRDBQeThTNmZFeUNRYUZsV1VFcnlDNzBBMDFjUjhBSzVpeF84RF9IenR2SkpuTGFXNUYwQnhBQV93X2s1M1Q1c3AxYS00bS0zQUdkdC1uelE4eHRETTR4X1dJWmM2SldoSDN4WHl4aGNMdWZ0eWJrRHVyOV9qYnJodElSZFpGMEprUzNEYUN3a1NaMmY4N0lXV0pSNGF1WWJGSHc4QjNtaDdQVkdfcE1hc9IB5gFBVV95cUxOa0syV3lxTWQ3RHlkMlNHWEUzZzFYbkZYTWN4aWZKblFlc24tdFZTblpzRy14QjR6dXByUm1mWDU4bFNWcTdELS1zYzlrMWdJRWUySVlyckZfd3R6dXdkclU1MjNZNk5Ub0UxUm80TjhLOHctb2RhaGhJTnJFVUpQZDdPQzN6OTdLeTVQWEtleEZyNHRHLVcwUXpvY0dxLUR1SEpKUXRtaXlXdGViRjhpUlc1bW00NTJTSEFmTnlDS283eVhOZEJfb1Z4Y2M4Wnk0R29YakZGRmRzdGtSazAtcURaYkdJQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZUlpQlozNllSR1A5YU1DeS1NNGlvR3RaVnNWRDBQeThTNmZFeUNRYUZsV1VFcnlDNzBBMDFjUjhBSzVpeF84RF9IenR2SkpuTGFXNUYwQnhBQV93X2s1M1Q1c3AxYS00bS0zQUdkdC1uelE4eHRETTR4X1dJWmM2SldoSDN4WHl4aGNMdWZ0eWJrRHVyOV9qYnJodElSZFpGMEprUzNEYUN3a1NaMmY4N0lXV0pSNGF1WWJGSHc4QjNtaDdQVkdfcE1hc9IB5gFBVV95cUxOa0syV3lxTWQ3RHlkMlNHWEUzZzFYbkZYTWN4aWZKblFlc24tdFZTblpzRy14QjR6dXByUm1mWDU4bFNWcTdELS1zYzlrMWdJRWUySVlyckZfd3R6dXdkclU1MjNZNk5Ub0UxUm80TjhLOHctb2RhaGhJTnJFVUpQZDdPQzN6OTdLeTVQWEtleEZyNHRHLVcwUXpvY0dxLUR1SEpKUXRtaXlXdGViRjhpUlc1bW00NTJTSEFmTnlDS283eVhOZEJfb1Z4Y2M4Wnk0R29YakZGRmRzdGtSazAtcURaYkdJQQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "Con una antorcha y una voltereta: así irrumpió IShowSpeed en el concierto de BTS - Infobae (Google Noticias)",
+   "auto": true
   },
   {
    "type": "tour",
@@ -604,122 +723,6 @@
    "body_en": "style testing pt.2 #CORTIS #코르티스 (YouTube)",
    "when": "2026-12-21T09:00:19Z",
    "url": "https://www.youtube.com/watch?v=Gh-IuhT40pY"
-  },
-  {
-   "type": "latam",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Latinoamérica: Stray Kids",
-   "body": "Stray Kids World Tour VER EN VIVO: Foto Stray Kids, Bang Chan, Lee Know, Changbin, Hyunjin, Felix, Seungmin, I.N - SensaCine México (Google Noticias)",
-   "title_en": "Latin America: Stray Kids",
-   "body_en": "Stray Kids World Tour LIVE VIEWING : Foto Stray Kids , Bang Chan, Lee Know, Changbin , Hyunjin , Felix , Seungmin , I.N - SensaCine México (Google Noticias)",
-   "when": "2026-12-21T06:59:46Z",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdHNxcTJPa0o2NmVYajRuQTBua3BWOHNUNTYwOHpEYVFKX0NhRVFMRkVsVHdnTVpsNmF5Xzl2bk1nUUYwMUVaMTBaczRYMmtldEhFNE5yQ3lCd2hsZzU3WkFhTm1jUnhMaTFtLXZxdkpNc1k3Y1J1WnIzNm1JdXo0Z0RDdWtMRV9zRHhVc3ozenU?oc=5",
-   "src_lang": "en",
-   "body_orig": "Stray Kids World Tour LIVE VIEWING : Foto Stray Kids , Bang Chan, Lee Know, Changbin , Hyunjin , Felix , Seungmin , I.N - SensaCine México (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "LNGSHOT - 'Beep Beep' Live | Spotify CLOSER (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "LNGSHOT - 'Beep Beep' Live | Spotify CLOSER (YouTube)",
-   "when": "2026-12-21T05:59:52Z",
-   "url": "https://www.youtube.com/watch?v=WSbJBMbdmzI"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "LNGSHOT - 'Masterpiece' Live | Spotify CLOSER (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "LNGSHOT - 'Masterpiece' Live | Spotify CLOSER (YouTube)",
-   "when": "2026-12-21T05:59:47Z",
-   "url": "https://www.youtube.com/watch?v=-Hmp8diYUd0"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "LNGSHOT - 'Bananas' Live | Spotify CLOSER (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "LNGSHOT - 'Bananas' Live | Spotify CLOSER (YouTube)",
-   "when": "2026-12-21T05:59:39Z",
-   "url": "https://www.youtube.com/watch?v=hMoXJbx-TLg"
-  },
-  {
-   "type": "video",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Nuevo video: BTS",
-   "body": "V’s VLOG in Latin America (YouTube)",
-   "title_en": "New video: BTS",
-   "body_en": "V’s VLOG in Latin America (YouTube)",
-   "when": "2026-12-21T05:00:01Z",
-   "url": "https://www.youtube.com/watch?v=0R3e1gYgOXE"
-  },
-  {
-   "type": "latam",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Latinoamérica: Stray Kids",
-   "body": "Stray Kids World Tour LIVE VIEWING : Foto Stray Kids , Bang Chan, Lee Know, Changbin , Hyunjin , Felix , Seungmin , I.N - SensaCine México (Google Noticias)",
-   "title_en": "Latin America: Stray Kids",
-   "body_en": "Stray Kids World Tour LIVE VIEWING: Photo of Stray Kids, Bang Chan, Lee Know, Changbin, Hyunjin, Felix, Seungmin, I.N - SensaCine Mexico (Google News)",
-   "when": "2026-12-20T17:19:02Z",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXRHRVZ5LXRnV0RkWU1McVdaVXFjZzRlY2psRGZFNnp0bDQ5eE04TU9fTWNCLW1EZ3o4RW5SSTdkZ0NZZ3E3Q3RGTUFEbE5Wd2hQWi11MEdqNl9RaHdldVFuRjRPZU15d0hMX1M1UGkxT0tGcTBWdUpxZVZHY2x3TUtDMzA0UFYzZzVxUVl1dlc?oc=5",
-   "src_lang": "es",
-   "body_orig": "Stray Kids World Tour LIVE VIEWING : Foto Stray Kids , Bang Chan, Lee Know, Changbin , Hyunjin , Felix , Seungmin , I.N - SensaCine México (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "live",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "BTS sube al escenario en Singapur",
-   "body": "National Stadium, Singapur. Hora aproximada, el show puede arrancar un poco antes o después.",
-   "title_en": "BTS goes on stage in Singapore",
-   "body_en": "National Stadium, Singapore. Approximate time, the show may start a little earlier or later.",
-   "when": "2026-12-20T13:19:56Z",
-   "url": null
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "🫰 #whatsinmydraft #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "🫰 #whatsinmydraft #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-20T12:00:34Z",
-   "url": "https://www.youtube.com/watch?v=wTbMCrvJ7sw"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "#주우재 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "#주우재 선배님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER (YouTube)",
-   "when": "2026-12-20T11:58:41Z",
-   "url": "https://www.youtube.com/watch?v=cUiFDF96Kv8"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "이 마을에서는 이장님이 양정원임 | 정원 데이 오프🌴 - ENHYPEN (엔하이픈) (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "이 마을에서는 이장님이 양정원임 | 정원 데이 오프🌴 - ENHYPEN (엔하이픈) (YouTube)",
-   "when": "2026-12-20T10:00:05Z",
-   "url": "https://www.youtube.com/watch?v=y-HCmenO53w"
   }
  ]
 }
