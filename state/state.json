@@ -1,25 +1,5 @@
 {
  "sent": {
-  "official:twice:comeback:2026-11-09|feed": "2026-11-09T00:01:18Z",
-  "official:twice:comeback:2026-11-09|ntfy": "2026-11-09T00:01:18Z",
-  "official:twice:comeback:2026-11-09|pub:radarkpop-twice-music": "2026-11-09T00:01:18Z",
-  "official:twice:comeback:2026-11-09|foro": "2026-11-09T00:01:18Z",
-  "official:seventeen:comeback:2026-11-09|feed": "2026-11-09T00:01:18Z",
-  "official:seventeen:comeback:2026-11-09|ntfy": "2026-11-09T00:01:18Z",
-  "official:seventeen:comeback:2026-11-09|pub:radarkpop-seventeen-music": "2026-11-09T00:01:18Z",
-  "official:seventeen:comeback:2026-11-09|foro": "2026-11-09T00:01:18Z",
-  "news:6b52b340d2223d08|feed": "2026-11-09T01:46:06Z",
-  "news:6b52b340d2223d08|ntfy": "2026-11-09T01:46:06Z",
-  "news:6b52b340d2223d08|pub:radarkpop-bts-news": "2026-11-09T01:46:06Z",
-  "news:6b52b340d2223d08|foro": "2026-11-09T01:46:06Z",
-  "news:cc65409e413479c1|feed": "2026-11-09T01:46:06Z",
-  "news:cc65409e413479c1|ntfy": "2026-11-09T01:46:06Z",
-  "news:cc65409e413479c1|pub:radarkpop-bts-news": "2026-11-09T01:46:06Z",
-  "news:cc65409e413479c1|foro": "2026-11-09T01:46:06Z",
-  "news:d09481e5df59702b|feed": "2026-11-09T01:46:06Z",
-  "news:d09481e5df59702b|ntfy": "2026-11-09T01:46:06Z",
-  "news:d09481e5df59702b|pub:radarkpop-bts-news": "2026-11-09T01:46:06Z",
-  "news:d09481e5df59702b|foro": "2026-11-09T01:46:06Z",
   "news:dd1804d1321582aa|feed": "2026-11-09T05:01:09Z",
   "official:seventeen:tour:2026-11-09|feed": "2026-11-09T06:01:19Z",
   "official:seventeen:tour:2026-11-09|ntfy": "2026-11-09T06:01:19Z",
@@ -2745,7 +2725,16 @@
   "news:26a3f6c5aa9b839a|feed": "2026-12-23T22:24:35Z",
   "news:26a3f6c5aa9b839a|ntfy": "2026-12-23T22:24:35Z",
   "news:26a3f6c5aa9b839a|pub:radarkpop-skz-news": "2026-12-23T22:24:35Z",
-  "news:26a3f6c5aa9b839a|foro": "2026-12-23T22:24:35Z"
+  "news:26a3f6c5aa9b839a|foro": "2026-12-23T22:24:35Z",
+  "news:aaee52b2925744bc|feed": "2026-12-24T02:51:08Z",
+  "news:aaee52b2925744bc|ntfy": "2026-12-24T02:51:08Z",
+  "news:aaee52b2925744bc|pub:radarkpop-bts-news": "2026-12-24T02:51:08Z",
+  "news:aaee52b2925744bc|foro": "2026-12-24T02:51:08Z",
+  "news:db8e57d381fbd8f8|feed": "2026-12-24T02:51:08Z",
+  "news:db8e57d381fbd8f8|ntfy": "2026-12-24T02:51:08Z",
+  "news:db8e57d381fbd8f8|pub:radarkpop-bts-news": "2026-12-24T02:51:08Z",
+  "news:db8e57d381fbd8f8|foro": "2026-12-24T02:51:08Z",
+  "news:619f8e6cc2e7c025|feed": "2026-12-24T02:51:08Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4017,7 +4006,6 @@
   }
  },
  "news_seen": [
-  "c654671faaad0cd8",
   "c666c81e6c71d851",
   "c68e7c87af1ebd44",
   "c68f2894361a2ebb",
@@ -4334,6 +4322,7 @@
   "db89d8a6ef712ba8",
   "db8a660a80e1add7",
   "db8ad284a6c8bfad",
+  "db8e57d381fbd8f8",
   "dbbdf111144b5aa0",
   "dbfb9967e0b1f352",
   "dbfce54488015ae6",
@@ -4822,21 +4811,6 @@
   {
    "g": "bts",
    "w": [
-    "arirang",
-    "gira",
-    "grupo",
-    "historicos",
-    "records",
-    "roto",
-    "sexta",
-    "tour",
-    "world"
-   ],
-   "t": "2026-12-21T23:05:50Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "2026",
     "giras",
     "lidera",
@@ -5039,6 +5013,31 @@
     "run"
    ],
    "t": "2026-12-23T22:22:24Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "antorcha",
+    "asi",
+    "concierto",
+    "irrumpio",
+    "ishowspeed",
+    "voltereta"
+   ],
+   "t": "2026-12-24T02:51:00Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "comercio",
+    "concierto",
+    "impulsa",
+    "minorista",
+    "negocios",
+    "singapur",
+    "turismo"
+   ],
+   "t": "2026-12-24T02:51:00Z"
   }
  ],
  "discord_threads": {
