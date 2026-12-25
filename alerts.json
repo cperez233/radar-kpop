@@ -1,6 +1,50 @@
 {
- "updated_at": "2026-12-24T17:00:26Z",
+ "updated_at": "2026-12-25T02:25:50Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "𝕃𝕒𝕤𝕥 ℂ𝕙𝕣𝕚𝕤𝕥𝕞𝕒𝕤 #StrayKids #스트레이키즈 #YouMakeStrayKidsStay (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "𝕃𝕒𝕤𝕥 ℂ𝕙𝕣𝕚𝕤𝕥𝕞𝕒𝕤 #StrayKids #스트레이키즈 #YouMakeStrayKidsStay (YouTube)",
+   "when": "2026-12-25T02:00:42Z",
+   "url": "https://www.youtube.com/watch?v=AavtoNSbrjc"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "꾹꾹 눌러 담은 리더의 진심 #StrayKids #스트레이키즈 #스키즈코드 #SKZCODE #크리스가사라졌다 #YouMakeStrayKidsStay (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "꾹꾹 눌러 담은 리더의 진심 #StrayKids #스트레이키즈 #스키즈코드 #SKZCODE #크리스가사라졌다 #YouMakeStrayKidsStay (YouTube)",
+   "when": "2026-12-25T01:00:00Z",
+   "url": "https://www.youtube.com/watch?v=Xi8Wv45pJug"
+  },
+  {
+   "type": "comeback",
+   "group": "blackpink",
+   "group_name": "BLACKPINK",
+   "title": "Comeback: BLACKPINK",
+   "body": "BLACKPINK’s Jisoo Drops Teaser For First Studio Album “blur” (Soompi)",
+   "title_en": "Comeback: BLACKPINK",
+   "body_en": "BLACKPINK’s Jisoo Drops Teaser For First Studio Album “blur” (Soompi)",
+   "when": "2026-12-25T00:43:05Z",
+   "url": "https://www.soompi.com/article/1900321wpp/blackpinks-jisoo-drops-teaser-for-first-studio-album-blur"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "Jingle all the way 🔔❄️ #StrayKids #스트레이키즈 #리노 #LeeKnow #필릭스 #Felix #YouMakeStrayKidsStay (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "Jingle all the way 🔔❄️ #StrayKids #스트레이키즈 #리노 #LeeKnow #필릭스 #Felix #YouMakeStrayKidsStay (YouTube)",
+   "when": "2026-12-25T00:00:17Z",
+   "url": "https://www.youtube.com/watch?v=A-NJkvOE3V8"
+  },
   {
    "type": "video",
    "group": "skz",
@@ -667,56 +711,6 @@
    "src_lang": "en",
    "body_orig": "BTS Accused Of Mocking Top Fourth-Gen Idol Group At Concert (Koreaboo)",
    "auto": true
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "LNGSHOT - 'Beep Beep (Carol Remix)' Official Audio (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "LNGSHOT - 'Beep Beep (Carol Remix)' Official Audio (YouTube)",
-   "when": "2026-12-22T03:00:09Z",
-   "url": "https://www.youtube.com/watch?v=7GTAcYGse1w"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS lidera lista de giras más lucrativas de 2026 - DIARIO VIRAL (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS tops list of most lucrative tours of 2026 - DIARIO VIRAL (Google News)",
-   "when": "2026-12-21T23:32:08Z",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTHlBQTNFQUJOdUtCSVVVbTJ4SXpkN0tmdW1Fb0xLMDFuWnRZOUlaMFVDR3BSWWR1SUh5eUxLM0ZGelBiY1FFVXV3MmZvUkhLdWE2cDZjbGlScHcwNXlELVNnS2Z4Q0gzUjNLbnBhb21GMzR4VFh3ZlBqelhwU19CYThRRHN4WHRuVXhma2lNbGU?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS lidera lista de giras más lucrativas de 2026 - DIARIO VIRAL (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS World Tour \"Arirang\": los récords históricos que ha roto la sexta gira del grupo - EXA FM (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS World Tour \"Arirang\": The historic records broken by the group's sixth tour - EXA FM (Google News)",
-   "when": "2026-12-21T23:00:00Z",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1hDQWk3S1NTb0FkZVdaT1Z6eXA2X3ZoVWpaWHJIcWFOc0pPV2FXVkYweWgxZHBqajFOOXNYRnpOZXBZaHNHOExrMFJiWG5JMWx2a2RlY3RJeDNJVTZLaEQxUWJVOVNqYzdPWjljVXJlYWxJUzJld1hwcU9nSlBtdEgtbE5iRWlVcUNYcUxBU205YlJKRHB3NllyVHJRb1YwOFZsVGtvdTlTdWNzYTE4?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS World Tour \"Arirang\": los récords históricos que ha roto la sexta gira del grupo - EXA FM (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "weekly",
-   "group": "radar",
-   "group_name": "Radar K-pop",
-   "title": "📅 Tu semana K-pop",
-   "body": "🎤 BTS en Yakarta (26 dic, 27 dic, 29 dic)\n🎤 ENHYPEN en Nagoya (26 dic, 27 dic)",
-   "title_en": "📅 Your K-pop week",
-   "body_en": "🎤 BTS in Jakarta (Dec 26, Dec 27, Dec 29)\n🎤 ENHYPEN in Nagoya (Dec 26, Dec 27)",
-   "when": "2026-12-21T16:05:59Z",
-   "url": null
   }
  ]
 }

@@ -1,29 +1,5 @@
 {
  "sent": {
-  "official:skz:tour:2026-11-10|feed": "2026-11-10T00:01:26Z",
-  "official:skz:tour:2026-11-10|ntfy": "2026-11-10T00:01:26Z",
-  "official:skz:tour:2026-11-10|pub:radarkpop-skz-shows": "2026-11-10T00:01:26Z",
-  "official:skz:tour:2026-11-10|foro": "2026-11-10T00:01:26Z",
-  "official:twice:comeback:2026-11-10|feed": "2026-11-10T00:01:26Z",
-  "official:twice:comeback:2026-11-10|ntfy": "2026-11-10T00:01:26Z",
-  "official:twice:comeback:2026-11-10|pub:radarkpop-twice-music": "2026-11-10T00:01:26Z",
-  "official:twice:comeback:2026-11-10|foro": "2026-11-10T00:01:26Z",
-  "official:lngshot:comeback:2026-11-10|feed": "2026-11-10T00:01:26Z",
-  "official:lngshot:comeback:2026-11-10|ntfy": "2026-11-10T00:01:26Z",
-  "official:lngshot:comeback:2026-11-10|pub:radarkpop-lngshot-music": "2026-11-10T00:01:26Z",
-  "official:lngshot:comeback:2026-11-10|foro": "2026-11-10T00:01:26Z",
-  "official:seventeen:comeback:2026-11-10|feed": "2026-11-10T00:01:26Z",
-  "official:seventeen:comeback:2026-11-10|ntfy": "2026-11-10T00:01:26Z",
-  "official:seventeen:comeback:2026-11-10|pub:radarkpop-seventeen-music": "2026-11-10T00:01:26Z",
-  "official:seventeen:comeback:2026-11-10|foro": "2026-11-10T00:01:26Z",
-  "news:4d8aa2ee52a7d0a7|feed": "2026-11-10T01:01:13Z",
-  "news:4d8aa2ee52a7d0a7|ntfy": "2026-11-10T01:01:13Z",
-  "news:4d8aa2ee52a7d0a7|pub:radarkpop-bts-news": "2026-11-10T01:01:13Z",
-  "news:4d8aa2ee52a7d0a7|foro": "2026-11-10T01:01:13Z",
-  "official:cortis:comeback:2026-11-10|feed": "2026-11-10T01:01:13Z",
-  "official:cortis:comeback:2026-11-10|ntfy": "2026-11-10T01:01:13Z",
-  "official:cortis:comeback:2026-11-10|pub:radarkpop-cortis-music": "2026-11-10T01:01:13Z",
-  "official:cortis:comeback:2026-11-10|foro": "2026-11-10T01:01:13Z",
   "news:77174eb9bc924048|feed": "2026-11-10T02:46:07Z",
   "news:77174eb9bc924048|ntfy": "2026-11-10T02:46:07Z",
   "news:77174eb9bc924048|pub:radarkpop-skz-news": "2026-11-10T02:46:07Z",
@@ -2579,7 +2555,14 @@
   "news:1ed03742ff341fc5|feed": "2026-12-24T17:02:35Z",
   "news:e62e0a42679c64b1|feed": "2026-12-24T17:02:35Z",
   "news:3d926a5755c21a78|feed": "2026-12-24T17:02:35Z",
-  "news:6e226152c2c5ce04|feed": "2026-12-24T17:02:35Z"
+  "news:6e226152c2c5ce04|feed": "2026-12-24T17:02:35Z",
+  "news:8eca2a286e6687ef|feed": "2026-12-25T02:27:58Z",
+  "news:8eca2a286e6687ef|ntfy": "2026-12-25T02:27:58Z",
+  "news:8eca2a286e6687ef|pub:radarkpop-blackpink-news": "2026-12-25T02:27:58Z",
+  "news:8eca2a286e6687ef|foro": "2026-12-25T02:27:58Z",
+  "news:ebefd8981c66ca9a|feed": "2026-12-25T02:27:58Z",
+  "news:65c653e842c37b44|feed": "2026-12-25T02:27:58Z",
+  "news:317bff8689d14ace|feed": "2026-12-25T02:27:58Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3851,7 +3834,6 @@
   }
  },
  "news_seen": [
-  "c6bb4877da0a26e3",
   "c6f3c7ff3704ec72",
   "c6f510fb4b19a82a",
   "c715869786c3132d",
@@ -4380,6 +4362,7 @@
   "eb9db11242eda275",
   "eba8841f4b10f6cd",
   "eba8c84e78ef9904",
+  "ebefd8981c66ca9a",
   "ebfafef055ea65d8",
   "ec29f8154bad3f3b",
   "ec325e1df85ea8ee",
@@ -4656,32 +4639,6 @@
   {
    "g": "bts",
    "w": [
-    "abrio",
-    "banda",
-    "concierto",
-    "encontrarse",
-    "ishowspeed",
-    "singapur",
-    "ultimo",
-    "vuelve"
-   ],
-   "t": "2026-12-22T23:19:09Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "arirang",
-    "ishowspeed",
-    "singapur",
-    "sorprende",
-    "tour",
-    "world"
-   ],
-   "t": "2026-12-22T23:19:09Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "abre",
     "concierto",
     "desata",
@@ -4857,6 +4814,20 @@
     "streamer"
    ],
    "t": "2026-12-24T22:01:18Z"
+  },
+  {
+   "g": "blackpink",
+   "w": [
+    "album",
+    "blackpinks",
+    "blur",
+    "drops",
+    "first",
+    "jisoo",
+    "studio",
+    "teaser"
+   ],
+   "t": "2026-12-25T02:25:50Z"
   }
  ],
  "discord_threads": {
