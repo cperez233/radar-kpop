@@ -36,6 +36,14 @@
    25.9419,
    -80.2564
   ],
+  "Nanterre": [
+   48.8988,
+   2.1969
+  ],
+  "Plenitude Arena": [
+   48.8958,
+   2.2302
+  ],
   "SoFi Stadium": [
    33.953,
    -118.339
@@ -44,17 +52,17 @@
  "discovered": {},
  "drift": [
   "Stray Kids 2027-05-22: la web dice Santa Clara (San Francisco) y Wikipedia dice Santa Clara",
-  "Stray Kids 2027-07-10: la web dice Múnich y Wikipedia dice Paris",
+  "Stray Kids 2027-07-10: la web dice Múnich y Wikipedia dice Nanterre",
   "Stray Kids 2027-07-18: la web dice París y Wikipedia dice Munich",
   "Stray Kids 2027-07-28: la web dice Múnich y Wikipedia dice Arnhem"
  ],
  "fails": 0,
  "last_discovery": "2026-12-23T17:37:43Z",
- "last_run": "2026-12-25T09:23:52Z",
+ "last_run": "2026-12-25T16:46:23Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-12-25T09:23:52Z",
-   "revid": 1393249001,
+   "fetched": "2026-12-25T16:46:23Z",
+   "revid": 1393249151,
    "rows": [
     {
      "cancelled": false,
@@ -378,8 +386,8 @@
    "title": "New World Tour"
   },
   "Run It World Tour": {
-   "fetched": "2026-12-23T10:43:34Z",
-   "revid": 1392950144,
+   "fetched": "2026-12-25T16:46:23Z",
+   "revid": 1393279730,
    "rows": [
     {
      "cancelled": false,
@@ -626,8 +634,8 @@
     },
     {
      "cancelled": false,
-     "city": "Paris",
-     "city_link": "Paris",
+     "city": "Nanterre",
+     "city_link": "Nanterre",
      "country": "France",
      "date": "2027-07-09",
      "venue": "Plenitude Arena",
@@ -635,8 +643,8 @@
     },
     {
      "cancelled": false,
-     "city": "Paris",
-     "city_link": "Paris",
+     "city": "Nanterre",
+     "city_link": "Nanterre",
      "country": "France",
      "date": "2027-07-10",
      "venue": "Plenitude Arena",
