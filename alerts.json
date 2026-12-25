@@ -1,16 +1,44 @@
 {
- "updated_at": "2026-12-25T16:54:43Z",
+ "updated_at": "2026-12-25T22:00:52Z",
  "alerts": [
+  {
+   "type": "arrival",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Llegada reportada: BTS",
+   "body": "MILENIO. . #LoMásVisto2026 | 🔴 Así llegó BTS al centro de la CdMx para reunirse con la presidenta Claudia Sheinbaum en Palacio Nacional, pr… (Google Noticias). Lo reporta la prensa, no es confirmación oficial.",
+   "title_en": "Reported arrival: BTS",
+   "body_en": "MILENIO. . #LoMásVisto2026 | 🔴 Así llegó BTS al centro de la CdMx para reunirse con la presidenta Claudia Sheinbaum en Palacio Nacional, pr… (Google Noticias). Reported by the press, not an official confirmation.",
+   "when": "2026-12-25T21:22:32Z",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTTc0U1FuWE9QejJSUXMtNGV4dnZBak51Z3ZyYlg3czNGYlFOTTZuZTYxc1RDUUl5ZjI4MFZvd20zN0lvbmdZalZNWHh2YUM0NkdSdGk1eDNoZkxPX2NtOVVKNHRsWmxreC1yblp3VTdXaVNiN29Tc1lTeERLZTNmbGpjcXludk44WHRtQmNDT1BpVXNPZWVKdTc2LWNxdThJbWV6anU5cHJ1MDJRYTd3T0JUa2pIS1lwa0dkbjhhVVI2MzllTkVDZkV6eEI4V19mbEVhU2lqTVpnT1ZxYTRjTl9fbV9OOURrNU9Fd2ZQRHI?oc=5"
+  },
+  {
+   "type": "tour",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Gira: ATEEZ",
+   "body": "ATEEZ debuta en el Tokyo Dome: concierto en mayo de 2027 - 재경일보 (Google Noticias)",
+   "title_en": "Tour: ATEEZ",
+   "body_en": "ATEEZ debuts at Tokyo Dome: concert in May 2027 - 재경일보 (Google News)",
+   "when": "2026-12-25T18:20:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51YW8yVEJpZEpzSmVWQy1nc0ZFdm5TdklVSmlUN0xTZjZCS1dIZHFGN3Z0M3RubGdVbmRCWTFGQjZ5Uk1tVHBDY1JZV1ZmcElsUzEzVHhIcjlpUWpJRWlJQ0Fn?oc=5",
+   "src_lang": "es",
+   "body_orig": "ATEEZ debuta en el Tokyo Dome: concierto en mayo de 2027 - 재경일보 (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "roster",
    "group": "seventeen",
    "group_name": "SEVENTEEN",
    "title": "📰 Hoshi (SEVENTEEN) terminó el servicio militar",
-   "body": "Noticia (sin confirmar): «세븐틴 호시, 의병전역 후 근황 - 톱스타뉴스»",
+   "body": "Noticia (sin confirmar): «Hoshi de Seventeen, estado actual tras su baja del ejército de voluntarios - Top Star News»",
    "title_en": "📰 Hoshi (SEVENTEEN) finished military service",
-   "body_en": "News (unconfirmed): \"세븐틴 호시, 의병전역 후 근황 - 톱스타뉴스\"",
+   "body_en": "Noticia (sin confirmar): «Seventeen’s Hoshi, current status after discharge from volunteer army - Top Star News»",
    "when": "2026-12-25T16:35:26Z",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XRHlFQUl5ZDZ0REJUbDlyMXhoMEMtRjlUT2E4MUJVMElwM1pYd1ZQOXJRQTVXdUxmUWhmalJKS2poSmo3YWZGWGZLLVdpSWUwcnVrT0hpTHVSb3RJLUhvd2paWjMxVDBtRklULW1xeWQtdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XRHlFQUl5ZDZ0REJUbDlyMXhoMEMtRjlUT2E4MUJVMElwM1pYd1ZQOXJRQTVXdUxmUWhmalJKS2poSmo3YWZGWGZLLVdpSWUwcnVrT0hpTHVSb3RJLUhvd2paWjMxVDBtRklULW1xeWQtdw?oc=5",
+   "src_lang": "ko",
+   "body_orig": "Noticia (sin confirmar): «세븐틴 호시, 의병전역 후 근황 - 톱스타뉴스»",
+   "auto": true
   },
   {
    "type": "video",
@@ -118,9 +146,12 @@
    "title": "Gira: BTS",
    "body": "BTS prepara un vuelo especial de 'Air Arirang' para su concierto · El presidente expresa su agradecimiento ... Indonesia, una \"acogida a ni… (Google Noticias)",
    "title_en": "Tour: BTS",
-   "body_en": "BTS prepara un vuelo especial de 'Air Arirang' para su concierto · El presidente expresa su agradecimiento ... Indonesia, una \"acogida a ni… (Google Noticias)",
+   "body_en": "BTS prepares a special 'Air Arirang' flight for their concert · The president expresses his gratitude... Indonesia, a \"welcome to ni... (Google News)",
    "when": "2026-12-25T10:23:57Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8ydDhST2JnNFJURzcyQmpERnY4UkhheDZ1amNnM1FFOS1UVkVUeEJMclNPZFNpMFJWTTUxN2xGSFE2cmJOaEJRZFFmdnJOaV9USktiZjJwaXZQXzRVQUgxUlVCMG9NTlBteDh1RFlSTUprdFNGUFF6Yg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8ydDhST2JnNFJURzcyQmpERnY4UkhheDZ1amNnM1FFOS1UVkVUeEJMclNPZFNpMFJWTTUxN2xGSFE2cmJOaEJRZFFmdnJOaV9USktiZjJwaXZQXzRVQUgxUlVCMG9NTlBteDh1RFlSTUprdFNGUFF6Yg?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS prepara un vuelo especial de 'Air Arirang' para su concierto · El presidente expresa su agradecimiento ... Indonesia, una \"acogida a ni… (Google Noticias)",
+   "auto": true
   },
   {
    "type": "tour",
@@ -129,9 +160,12 @@
    "title": "Gira: BTS",
    "body": "BTS: Jin comparte fotos de la gira ARIRANG en Singapur y su publicación navideña atrae a los fans - KarloBag.eu (Google Noticias)",
    "title_en": "Tour: BTS",
-   "body_en": "BTS: Jin comparte fotos de la gira ARIRANG en Singapur y su publicación navideña atrae a los fans - KarloBag.eu (Google Noticias)",
+   "body_en": "BTS: Jin shares photos from ARIRANG tour in Singapore and his Christmas post attracts fans - KarloBag.eu (Google News)",
    "when": "2026-12-25T10:17:32Z",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMWZJb3RBMV9JNFU2dVZIa2U2UnpvaEo5S2Nua3cxWHR6cmMyTC1wSWMtcGttZ3FLM2t2WkNlbWVWcDVYNVZ1a19kX0dnOWFZeXZNNExFLUFFQjZWUkd2WmFXcXR1anJkZF8xdENjZTI1MFUzOXBCNEs4MndFNERGNFBxNkFLUHBVN2ZYV2dibTNGbEtMakd6ZW8wbTJ3VzdxNXVhWUdpRFppY1ZVOVo0bnNlOHkzSHM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMWZJb3RBMV9JNFU2dVZIa2U2UnpvaEo5S2Nua3cxWHR6cmMyTC1wSWMtcGttZ3FLM2t2WkNlbWVWcDVYNVZ1a19kX0dnOWFZeXZNNExFLUFFQjZWUkd2WmFXcXR1anJkZF8xdENjZTI1MFUzOXBCNEs4MndFNERGNFBxNkFLUHBVN2ZYV2dibTNGbEtMakd6ZW8wbTJ3VzdxNXVhWUdpRFppY1ZVOVo0bnNlOHkzSHM?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS: Jin comparte fotos de la gira ARIRANG en Singapur y su publicación navideña atrae a los fans - KarloBag.eu (Google Noticias)",
+   "auto": true
   },
   {
    "type": "video",
@@ -154,6 +188,20 @@
    "body_en": "𝚈𝚘𝚞 ❄️ #SUNGHOON #ENHYPEN (YouTube)",
    "when": "2026-12-25T09:39:38Z",
    "url": "https://www.youtube.com/watch?v=eeT4Jm51PtI"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS World Tour 'Arirang' in Jakarta, en cines de Mallorca - La Siesta Magazine (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS World Tour 'Arirang' in Jakarta, in Mallorca cinemas - La Siesta Magazine (Google News)",
+   "when": "2026-12-25T09:30:00Z",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjVlNldNMVktRDI2MTBjNWVjQ2gxaGg1NWlLcnBrUjBsM2ppTHFXY2V6ZjBWTTdKT0VtYUtCWGJrV2g2dFZ0QXp0SElKUzliRjFNUWw0RVJwVm5TRGtSRmVoVW1JenpjVzUxOEUxM2dlLVdtLXN6M0JBb2dqVThjaUpKZFFnY1RmdEFNR1hGUUdHX3JNcmVCS2RDdXpMSS1hVTNB0gGoAUFVX3lxTE43MGdTdlNoSXdJUXpHRFhXT3p5OV9mZm1remt2SmVBUDI2MXYxNlctb0JzR0xQM2sxSnMzT0lnZEpQSWVOMHFESWNKQXRXMlpwajgzZ1V2bnB1VDhBaGlnMU5BNXhpb3ZxczUwdHBlcWk3bFZLMGRwWHpISDBqZktzNWYyeFZoVFZzMHdMTFBaMUM1eDdxOUhGTkladzFiOTN1NHJpZ2VaSg?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS World Tour 'Arirang' in Jakarta, en cines de Mallorca - La Siesta Magazine (Google Noticias)",
+   "auto": true
   },
   {
    "type": "video",
@@ -647,48 +695,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWM0YUpYSGpGYTA5VGNXYi1ZRGdRRmhjNHQ4X216M1BXQ1hBQU9yWmhZTUlfSnNlVG1adWg1LWhSamw3MjV6WlBINnVJTS05ZjFXUlVVWmNQbHZvZXEzMGVHZklTajJnNjg0VW9hLUYxUFNXUXRRTXh3dGFUUTY0SUJnbURUVkJDWnF0T01MMG52aF9kbW16dEMxNVpfOVpZd2JpclpYcm1YaHJ4S21JQU91MjRQR1B5MlpobGo2U2g?oc=5",
    "src_lang": "es",
    "body_orig": "Aparición sorpresa de IShowSpeed en el concierto de BTS en Singapur - Infobae (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "latam",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Latinoamérica: BTS",
-   "body": "IShowSpeed aparece junto a los de BTS en su concierto en Singapur - El Comercio Perú (Google Noticias)",
-   "title_en": "Latin America: BTS",
-   "body_en": "IShowSpeed ​​appears alongside BTS at their concert in Singapore - El Comercio Perú (Google News)",
-   "when": "2026-12-23T19:30:00Z",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUQ3Slh6V3k2SXpuajRQOThEU3NHdjVRb2dyUXhnaHItXzVKWW9hdTU2QXRka0FBOWRkOG91MmFqZjNNT3NtY1hQMWQtWFJHVVpYXzNMYUlKRFh5U0tCN2RrbDRxTUJNUXZrWlNEcG1XOXF0NGlET1UwczBWazdwaWJaWXV2T2o3bUlkRDN2UkY2YTctVjlJTXQxTThKZ3J1TTBnMlQ2Y0hWa0ZuY2U4WmxZZ0lvaEJ4TmZPQXlhY9IB0wFBVV95cUxNMktCZ01CU0YzSTNsU3hqOHZ3MEtNUEoybTVLV1FhWlZqWEhtVTEwSURZUlJzTVpfUWlzVXNWbnpxcm5lOUJNQTJpeVY2cjFVZGFRSUxreFlhTXlGYlNhME5aaU9NYUE5YkNPend4aXF1YU1CaW9WREx5SWFpQWJnckhpSTlPZWRKckFReDlRREROOXAxQmkyMVRBN2pvV19ZcUY0ZHpnMlhYZV9PWVUzY242ZmRJNFVlSEZORkNnRHNJU3d2OUJGWHQybGxNYUZGLVpj?oc=5",
-   "src_lang": "es",
-   "body_orig": "IShowSpeed aparece junto a los de BTS en su concierto en Singapur - El Comercio Perú (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "¿En qué países serán los conciertos de BTS en 2027? Aún hay fechas del tour 'ARIRANG' - LOS40 (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "In which countries will BTS concerts be held in 2027? There are still dates for the 'ARIRANG' tour - LOS40 (Google News)",
-   "when": "2026-12-23T18:19:00Z",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXQzZHZ2MmtsV2laUFRNVWM3N3dySWU2WFY1X2tmajJJU2M1bnk4eDdtamdYZlktRlBVZ3dTVEczVHVYblhDUWdzajgwaVNXMGFUUXBsZklDS0dpU2VKa3I3ZkZRY0c3a3UySks4RUtWcGhLdmx3bWpEcC16Sk9KQTNWWUI1cm1LYXcxVng0enJHak9ZYl9BVXVpM0N2djZ0aG9iR2p5MS1qZHhjajBqYUR0NUfSAcgBQVVfeXFMTXFxcC1JVlpfX0VSU0p4Z0FEVnQ1ZDJiaGViQ25PUjJxOGRmMktFNm85bE9qbk5mZm5Ec1ZKak1aX3lwSkFhQnM0UVdGTHVaQ2pxY1NqQUp3OUNEYVhZX19UT0FNRFo5ZGtDYmNTcW91Y2pWQmRBWmFoQzhFcHBlQ3RTVlZEZHF3VDROcTFkZU53dWVIbUxERzhGR3p3Rmw5dW9LNWR0VUZ4Y0lmcEpaV1M3clpBVDZ5M2hXM0xvWlN4WjhWaEViMWU?oc=5",
-   "src_lang": "es",
-   "body_orig": "¿En qué países serán los conciertos de BTS en 2027? Aún hay fechas del tour 'ARIRANG' - LOS40 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "El concierto de BTS en Tailandia podría enfrentarse a acciones legales. - Vietnam.vn (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS concert in Thailand could face legal action. - Vietnam.vn (Google News)",
-   "when": "2026-12-23T16:52:02Z",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWtnSEJhaGpLTFU2Nnl4UTdWak1Zbll0T2l0RWVDV0dhamY2TC11dlRuWG5XcG5uRTdOc3FzdEZ2c0I0MzhGbW15WTF3d3hJVTRtNHhxQkZBaTd0N1VXclJETkFPRWx3RFNFNUpWUWNLR1hsVU5TR1ZiT0RvZ0FWNXhVMFB1R3VpYmFubDJR?oc=5",
-   "src_lang": "es",
-   "body_orig": "El concierto de BTS en Tailandia podría enfrentarse a acciones legales. - Vietnam.vn (Google Noticias)",
    "auto": true
   }
  ]

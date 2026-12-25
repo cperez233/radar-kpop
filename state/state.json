@@ -1,17 +1,5 @@
 {
  "sent": {
-  "news:024c189f0da1628d|feed": "2026-11-10T19:01:10Z",
-  "news:024c189f0da1628d|ntfy": "2026-11-10T19:01:10Z",
-  "news:024c189f0da1628d|pub:radarkpop-skz-news": "2026-11-10T19:01:10Z",
-  "news:024c189f0da1628d|foro": "2026-11-10T19:01:10Z",
-  "news:ed5d4261b9b2393f|feed": "2026-11-10T19:01:10Z",
-  "news:ed5d4261b9b2393f|ntfy": "2026-11-10T19:01:10Z",
-  "news:ed5d4261b9b2393f|pub:radarkpop-lngshot-news": "2026-11-10T19:01:10Z",
-  "news:ed5d4261b9b2393f|foro": "2026-11-10T19:01:10Z",
-  "news:87cecb1f3660c6bf|feed": "2026-11-10T20:01:01Z",
-  "news:87cecb1f3660c6bf|ntfy": "2026-11-10T20:01:01Z",
-  "news:87cecb1f3660c6bf|pub:radarkpop-skz-news": "2026-11-10T20:01:01Z",
-  "news:87cecb1f3660c6bf|foro": "2026-11-10T20:01:01Z",
   "news:3d77c49066ce82bf|feed": "2026-11-10T23:16:16Z",
   "news:3d77c49066ce82bf|ntfy": "2026-11-10T23:16:16Z",
   "news:3d77c49066ce82bf|pub:radarkpop-skz-news": "2026-11-10T23:16:16Z",
@@ -2571,7 +2559,19 @@
   "news:d79876bd871de01c|feed": "2026-12-25T16:56:31Z",
   "news:e29e7275498825df|feed": "2026-12-25T16:56:31Z",
   "news:07fcbcf72e5d82c3|feed": "2026-12-25T16:56:31Z",
-  "news:75f236cc680ea724|feed": "2026-12-25T16:56:31Z"
+  "news:75f236cc680ea724|feed": "2026-12-25T16:56:31Z",
+  "news:36f36fd1e84617f2|feed": "2026-12-25T22:03:04Z",
+  "news:36f36fd1e84617f2|ntfy": "2026-12-25T22:03:04Z",
+  "news:36f36fd1e84617f2|pub:radarkpop-bts-news": "2026-12-25T22:03:04Z",
+  "news:36f36fd1e84617f2|foro": "2026-12-25T22:03:04Z",
+  "news:c71f09b0c8e1fbaf|feed": "2026-12-25T22:03:04Z",
+  "news:c71f09b0c8e1fbaf|ntfy": "2026-12-25T22:03:04Z",
+  "news:c71f09b0c8e1fbaf|pub:radarkpop-bts-news": "2026-12-25T22:03:04Z",
+  "news:c71f09b0c8e1fbaf|foro": "2026-12-25T22:03:04Z",
+  "news:56f413b27beead68|feed": "2026-12-25T22:03:04Z",
+  "news:56f413b27beead68|ntfy": "2026-12-25T22:03:04Z",
+  "news:56f413b27beead68|pub:radarkpop-ateez-news": "2026-12-25T22:03:04Z",
+  "news:56f413b27beead68|foro": "2026-12-25T22:03:04Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4648,37 +4648,6 @@
   {
    "g": "bts",
    "w": [
-    "2026",
-    "bruno",
-    "giras",
-    "lucrativas",
-    "mars",
-    "mundo"
-   ],
-   "t": "2026-12-23T17:46:22Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "bang",
-    "chan",
-    "changbin",
-    "felix",
-    "foto",
-    "hyunjin",
-    "know",
-    "lee",
-    "live",
-    "seungmin",
-    "tour",
-    "viewing",
-    "world"
-   ],
-   "t": "2026-12-23T17:46:22Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "2027",
     "arirang",
     "aun",
@@ -4882,6 +4851,51 @@
     "singapur"
    ],
    "t": "2026-12-25T16:54:43Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "cines",
+    "jakarta",
+    "mallorca",
+    "tour",
+    "world"
+   ],
+   "t": "2026-12-25T22:00:52Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "asi",
+    "cdmx",
+    "centro",
+    "ciudad",
+    "claudia",
+    "conciertos",
+    "llego",
+    "lomasvisto2026",
+    "milenio",
+    "nacional",
+    "palacio",
+    "presidenta",
+    "previo",
+    "reunirse",
+    "sheinbaum"
+   ],
+   "t": "2026-12-25T22:00:52Z"
+  },
+  {
+   "g": "ateez",
+   "w": [
+    "2027",
+    "concierto",
+    "debuta",
+    "dome",
+    "mayo",
+    "tokyo"
+   ],
+   "t": "2026-12-25T22:00:52Z"
   }
  ],
  "discord_threads": {
