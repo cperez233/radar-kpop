@@ -1,29 +1,5 @@
 {
  "sent": {
-  "news:3d77c49066ce82bf|feed": "2026-11-10T23:16:16Z",
-  "news:3d77c49066ce82bf|ntfy": "2026-11-10T23:16:16Z",
-  "news:3d77c49066ce82bf|pub:radarkpop-skz-news": "2026-11-10T23:16:16Z",
-  "news:3d77c49066ce82bf|foro": "2026-11-10T23:16:16Z",
-  "official:skz:tour:2026-11-11|feed": "2026-11-11T00:01:29Z",
-  "official:skz:tour:2026-11-11|ntfy": "2026-11-11T00:01:29Z",
-  "official:skz:tour:2026-11-11|pub:radarkpop-skz-shows": "2026-11-11T00:01:29Z",
-  "official:skz:tour:2026-11-11|foro": "2026-11-11T00:01:29Z",
-  "official:twice:comeback:2026-11-11|feed": "2026-11-11T00:01:29Z",
-  "official:twice:comeback:2026-11-11|ntfy": "2026-11-11T00:01:29Z",
-  "official:twice:comeback:2026-11-11|pub:radarkpop-twice-music": "2026-11-11T00:01:29Z",
-  "official:twice:comeback:2026-11-11|foro": "2026-11-11T00:01:29Z",
-  "official:lngshot:comeback:2026-11-11|feed": "2026-11-11T00:01:29Z",
-  "official:lngshot:comeback:2026-11-11|ntfy": "2026-11-11T00:01:29Z",
-  "official:lngshot:comeback:2026-11-11|pub:radarkpop-lngshot-music": "2026-11-11T00:01:29Z",
-  "official:lngshot:comeback:2026-11-11|foro": "2026-11-11T00:01:29Z",
-  "official:seventeen:comeback:2026-11-11|feed": "2026-11-11T00:01:29Z",
-  "official:seventeen:comeback:2026-11-11|ntfy": "2026-11-11T00:01:29Z",
-  "official:seventeen:comeback:2026-11-11|pub:radarkpop-seventeen-music": "2026-11-11T00:01:29Z",
-  "official:seventeen:comeback:2026-11-11|foro": "2026-11-11T00:01:29Z",
-  "official:cortis:comeback:2026-11-11|feed": "2026-11-11T00:01:29Z",
-  "official:cortis:comeback:2026-11-11|ntfy": "2026-11-11T00:01:29Z",
-  "official:cortis:comeback:2026-11-11|pub:radarkpop-cortis-music": "2026-11-11T00:01:29Z",
-  "official:cortis:comeback:2026-11-11|foro": "2026-11-11T00:01:29Z",
   "news:5d648a0772145b0c|feed": "2026-11-11T03:16:11Z",
   "news:5d648a0772145b0c|ntfy": "2026-11-11T03:16:11Z",
   "news:5d648a0772145b0c|pub:radarkpop-skz-news": "2026-11-11T03:16:11Z",
@@ -2571,7 +2547,21 @@
   "news:56f413b27beead68|feed": "2026-12-25T22:03:04Z",
   "news:56f413b27beead68|ntfy": "2026-12-25T22:03:04Z",
   "news:56f413b27beead68|pub:radarkpop-ateez-news": "2026-12-25T22:03:04Z",
-  "news:56f413b27beead68|foro": "2026-12-25T22:03:04Z"
+  "news:56f413b27beead68|foro": "2026-12-25T22:03:04Z",
+  "today:bts:bts-20261226-jakarta|feed": "2026-12-26T02:17:51Z",
+  "today:bts:bts-20261226-jakarta|ntfy": "2026-12-26T02:17:51Z",
+  "today:bts:bts-20261226-jakarta|pub:radarkpop-bts-shows": "2026-12-26T02:17:51Z",
+  "today:bts:bts-20261226-jakarta|pub:radarkpop-pais-indonesia": "2026-12-26T02:17:51Z",
+  "today:bts:bts-20261226-jakarta|foro": "2026-12-26T02:17:51Z",
+  "today:enhypen:enh-20261226-nagoya|feed": "2026-12-26T02:17:51Z",
+  "today:enhypen:enh-20261226-nagoya|ntfy": "2026-12-26T02:17:51Z",
+  "today:enhypen:enh-20261226-nagoya|pub:radarkpop-enhypen-shows": "2026-12-26T02:17:51Z",
+  "today:enhypen:enh-20261226-nagoya|pub:radarkpop-pais-japon": "2026-12-26T02:17:51Z",
+  "today:enhypen:enh-20261226-nagoya|foro": "2026-12-26T02:17:51Z",
+  "news:34f5eec9bc519c6c|feed": "2026-12-26T02:17:51Z",
+  "news:34f5eec9bc519c6c|ntfy": "2026-12-26T02:17:51Z",
+  "news:34f5eec9bc519c6c|pub:radarkpop-bts-news": "2026-12-26T02:17:51Z",
+  "news:34f5eec9bc519c6c|foro": "2026-12-26T02:17:51Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4648,50 +4638,6 @@
   {
    "g": "bts",
    "w": [
-    "2027",
-    "arirang",
-    "aun",
-    "conciertos",
-    "fechas",
-    "hay",
-    "paises",
-    "seran",
-    "tour"
-   ],
-   "t": "2026-12-23T22:22:24Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "acciones",
-    "concierto",
-    "enfrentarse",
-    "legales",
-    "podria",
-    "tailandia"
-   ],
-   "t": "2026-12-23T22:22:24Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "arena",
-    "bangkok",
-    "cerca",
-    "conciertos",
-    "dos",
-    "entradas",
-    "gira",
-    "impact",
-    "mundial",
-    "pop",
-    "run"
-   ],
-   "t": "2026-12-23T22:22:24Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "antorcha",
     "asi",
     "concierto",
@@ -4896,6 +4842,50 @@
     "tokyo"
    ],
    "t": "2026-12-25T22:00:52Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "aires",
+    "arirang",
+    "buenos",
+    "live",
+    "tour",
+    "world"
+   ],
+   "t": "2026-12-26T02:16:03Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2027",
+    "arirang",
+    "aun",
+    "conciertos",
+    "fechas",
+    "hay",
+    "paises",
+    "seran",
+    "tour"
+   ],
+   "t": "2026-12-26T02:16:03Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "arena",
+    "bangkok",
+    "cerca",
+    "conciertos",
+    "dos",
+    "entradas",
+    "gira",
+    "impact",
+    "mundial",
+    "pop",
+    "run"
+   ],
+   "t": "2026-12-26T02:16:03Z"
   }
  ],
  "discord_threads": {
