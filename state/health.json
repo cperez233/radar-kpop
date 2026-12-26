@@ -1,10 +1,10 @@
 {
  "sources": {
   "autodates": {
-   "msg": "",
-   "notified": false,
-   "ok": true,
-   "since": "2026-12-17T09:36:52Z"
+   "msg": "sin posts oficiales ni noticias para leer",
+   "notified": true,
+   "ok": false,
+   "since": "2026-12-26T08:51:19Z"
   },
   "discord": {
    "msg": "fallaron los 24 envíos: puede que el webhook se haya borrado (crea otro y actualiza DISCORD_WEBHOOK_URL)",
@@ -49,10 +49,10 @@
    "since": "2026-10-17T19:58:25Z"
   },
   "lightstickwatch": {
-   "msg": "",
-   "notified": false,
-   "ok": true,
-   "since": "2026-10-29T14:01:01Z"
+   "msg": "Google News no respondió",
+   "notified": true,
+   "ok": false,
+   "since": "2026-12-26T08:53:39Z"
   },
   "ntfy": {
    "msg": "",
@@ -61,10 +61,10 @@
    "since": "2026-11-03T22:24:11Z"
   },
   "rosterwatch": {
-   "msg": "",
-   "notified": false,
-   "ok": true,
-   "since": "2026-12-17T09:37:44Z"
+   "msg": "Google News no respondió",
+   "notified": true,
+   "ok": false,
+   "since": "2026-12-26T08:53:20Z"
   },
   "rsshub": {
    "msg": "ninguna cuenta respondió: puede que haya vencido la cookie auth_token en Vercel",

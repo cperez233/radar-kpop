@@ -1,17 +1,5 @@
 {
  "sent": {
-  "news:5d648a0772145b0c|feed": "2026-11-11T03:16:11Z",
-  "news:5d648a0772145b0c|ntfy": "2026-11-11T03:16:11Z",
-  "news:5d648a0772145b0c|pub:radarkpop-skz-news": "2026-11-11T03:16:11Z",
-  "news:5d648a0772145b0c|foro": "2026-11-11T03:16:11Z",
-  "news:7cc3129c07a98acf|feed": "2026-11-11T04:01:19Z",
-  "news:708746b885cf0547|feed": "2026-11-11T04:31:52Z",
-  "news:708746b885cf0547|ntfy": "2026-11-11T04:31:52Z",
-  "news:708746b885cf0547|pub:radarkpop-twice-news": "2026-11-11T04:31:52Z",
-  "news:708746b885cf0547|foro": "2026-11-11T04:31:52Z",
-  "news:37a44dda629f121a|feed": "2026-11-11T05:01:11Z",
-  "news:2e9380e9b612de3b|feed": "2026-11-11T05:31:51Z",
-  "news:49151744bb806010|feed": "2026-11-11T06:01:12Z",
   "news:349614cf368dea1a|feed": "2026-11-11T09:01:06Z",
   "news:c3082bd6a7f34f5d|feed": "2026-11-11T10:16:01Z",
   "news:ab84f55ae658b9d1|feed": "2026-11-11T11:01:10Z",
@@ -2561,7 +2549,14 @@
   "news:34f5eec9bc519c6c|feed": "2026-12-26T02:17:51Z",
   "news:34f5eec9bc519c6c|ntfy": "2026-12-26T02:17:51Z",
   "news:34f5eec9bc519c6c|pub:radarkpop-bts-news": "2026-12-26T02:17:51Z",
-  "news:34f5eec9bc519c6c|foro": "2026-12-26T02:17:51Z"
+  "news:34f5eec9bc519c6c|foro": "2026-12-26T02:17:51Z",
+  "live:enh-20261226-nagoya|feed": "2026-12-26T08:58:08Z",
+  "live:enh-20261226-nagoya|ntfy": "2026-12-26T08:58:08Z",
+  "live:enh-20261226-nagoya|pub:radarkpop-enhypen-shows": "2026-12-26T08:58:08Z",
+  "live:enh-20261226-nagoya|foro": "2026-12-26T08:58:08Z",
+  "news:d3d8f817a1179603|feed": "2026-12-26T08:58:08Z",
+  "news:19cbfd756aeb93a8|feed": "2026-12-26T08:58:08Z",
+  "news:48365a384f5ac3c0|feed": "2026-12-26T08:58:08Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3833,7 +3828,6 @@
   }
  },
  "news_seen": [
-  "c75541069d2a12e5",
   "c75bdd1d1cc385bf",
   "c762b25ee784d8d7",
   "c78ea0ce09af3c26",
@@ -4028,6 +4022,7 @@
   "d38bfa1099411072",
   "d39e9dd8c41165c3",
   "d3a6e5c994349ece",
+  "d3d8f817a1179603",
   "d3d9ec0cf5da388f",
   "d404b11806ce3df8",
   "d4199b1922de2779",
@@ -4635,31 +4630,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "antorcha",
-    "asi",
-    "concierto",
-    "irrumpio",
-    "ishowspeed",
-    "voltereta"
-   ],
-   "t": "2026-12-24T02:51:00Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "comercio",
-    "concierto",
-    "impulsa",
-    "minorista",
-    "negocios",
-    "singapur",
-    "turismo"
-   ],
-   "t": "2026-12-24T02:51:00Z"
-  },
   {
    "g": "bts",
    "w": [
