@@ -1,6 +1,108 @@
 {
- "updated_at": "2026-12-26T08:53:42Z",
+ "updated_at": "2026-12-26T15:28:40Z",
  "alerts": [
+  {
+   "type": "live",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "BTS sube al escenario en Yakarta",
+   "body": "Yakarta. Hora aproximada, el show puede arrancar un poco antes o después.",
+   "title_en": "BTS goes on stage in Jakarta",
+   "body_en": "Jakarta. Approximate time, the show may start a little earlier or later.",
+   "when": "2026-12-26T15:28:40Z",
+   "url": null
+  },
+  {
+   "type": "latam",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Latinoamérica: ATEEZ",
+   "body": "ATEEZ confirma dos conciertos históricos en Japón y crece la expectativa por su gira en Sudamérica - Infobae (Google Noticias)",
+   "title_en": "Latin America: ATEEZ",
+   "body_en": "ATEEZ confirms two historic concerts in Japan and expectations grow for their tour in South America - Infobae (Google News)",
+   "when": "2026-12-26T15:16:00Z",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZS1KRUx0LVBodmRBR19DMU9jV2RZeXMyLWZhY25VOHhTdGNQUGkwMExlRXlhb01LRTVFcjcyRnhXV2YxZHpYRUNrSjdyTjlBZV9xXy10WFoxYnlGVlVZc09KV050dmhwMVFxQXphVW1wUkYzWkNkSGpnMDlFYUpMZjVqdWpmbVZTUDBVQzJqWXlNbmVsOEF5UU9pMWtVdm9RakZtS2VDTGdSQWN0bFdKUm1XOFdYWmFXUHBwc2RPczYzN1hCMkktUTA1Mms3MG5wYTBxeVFQWmw3bkVQT3lmbEJxUVLSAf8BQVVfeXFMTi1wTkJFQS1nbnlYTFVXQl9qQUprZG5scmtjU240UU9hYWV5ZU9RaGpYS2I4NklGd2xiTk5KQUNGNEI3ZF8zZnh6SHdNVTBZcjV2MWlzTWR0dF9RTW03SW1YVHhsai1nMTRjLXFpQWQ4NkxLd0dJRnBIY2RrZlE0WlBXeFBYU0pBVHZUTDZUUWZpa3YtcWU5Qkc1aC1DTXl4Skk2R18wQ3A4XzFjSW1aS3pVQ0RVWGdMQ2IyMFV0ZV9vS3d2YUFRTkd5c1FucXl0QksyaDdKZ3Q3blcwVjRyaTllMHU5VW5UQ3pQb05PcXNvdVpGWmxNVTdOazd1eW9n?oc=5",
+   "src_lang": "es",
+   "body_orig": "ATEEZ confirma dos conciertos históricos en Japón y crece la expectativa por su gira en Sudamérica - Infobae (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "good news #JAKE #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "good news #JAKE #ENHYPEN (YouTube)",
+   "when": "2026-12-26T14:05:27Z",
+   "url": "https://www.youtube.com/watch?v=BuBqV_JWvfU"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "randomly tried this #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "randomly tried this #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-26T14:00:31Z",
+   "url": "https://www.youtube.com/watch?v=YRPd1R9tQ70"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "Go #Bananas w/#IShowSpeed @IShowSpeed 🍌 #LNGSHOT #SWISH (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "Go #Bananas w/#IShowSpeed @IShowSpeed 🍌 #LNGSHOT #SWISH (YouTube)",
+   "when": "2026-12-26T14:00:18Z",
+   "url": "https://www.youtube.com/watch?v=rMcXuq7-JhY"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "ENGENEでら可愛いがね💕#BLOODSAGA_IN_AICHI #EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "ENGENEでら可愛いがね💕#BLOODSAGA_IN_AICHI #EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
+   "when": "2026-12-26T13:15:32Z",
+   "url": "https://www.youtube.com/watch?v=qr61p3Nx2Pc"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "[Choreography Video] 준 (JUN) - 吞吞吐吐爱 (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "[Choreography Video] 준 (JUN) - 吞吞吐吐爱 (YouTube)",
+   "when": "2026-12-26T13:00:12Z",
+   "url": "https://www.youtube.com/watch?v=I3UfDWnwfiE"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "형 집에 가자 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "형 집에 가자 (YouTube)",
+   "when": "2026-12-26T11:59:59Z",
+   "url": "https://www.youtube.com/watch?v=EbpPUE-pDKc"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "Seungmin SONG by 2 S#3 - 일종의 고백 (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "Seungmin SONG by 2 S#3 - 일종의 고백 (YouTube)",
+   "when": "2026-12-26T10:59:57Z",
+   "url": "https://www.youtube.com/watch?v=3pacgbHPLuI"
+  },
   {
    "type": "live",
    "group": "enhypen",
@@ -149,6 +251,20 @@
    "body_en": "☃️❄️ #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
    "when": "2026-12-25T13:00:18Z",
    "url": "https://www.youtube.com/watch?v=E8cDvnxtONw"
+  },
+  {
+   "type": "tour",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Gira: Stray Kids",
+   "body": "Los fans de Stray Kids podrán revivir su último tour en Sala 88 - Radio Facundo Quiroga (Google Noticias)",
+   "title_en": "Tour: Stray Kids",
+   "body_en": "Stray Kids fans will be able to relive their last tour at Sala 88 - Radio Facundo Quiroga (Google News)",
+   "when": "2026-12-25T12:00:37Z",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0F1QVZvYXpja0hlZElQZnNIeGFZdUZlRjUxTEdGb1VLcjZjZU9TTHI2SW9kUUxhaFRiZDJ4SV9QbE9uQWRudTEwZ0tDOUxsbzNwcktMazJQN00wQ0luSVhTUzJ1UzYtcGxrR3VRSDVQUFhyTFNPZ2hkakIyaWJTVk9KTEJiUld6bEROay0xeGxmSVFjR1E?oc=5",
+   "src_lang": "es",
+   "body_orig": "Los fans de Stray Kids podrán revivir su último tour en Sala 88 - Radio Facundo Quiroga (Google Noticias)",
+   "auto": true
   },
   {
    "type": "video",
@@ -574,119 +690,6 @@
    "body_en": "🌹 #BloodyParadise #ENHYPEN (YouTube)",
    "when": "2026-12-24T11:35:19Z",
    "url": "https://www.youtube.com/watch?v=QgWjWEiSOlE"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "크리스가 사라졌다 (Where is Chris) #2｜[SKZ CODE] Ep.109 (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "크리스가 사라졌다 (Where is Chris) #2｜[SKZ CODE] Ep.109 (YouTube)",
-   "when": "2026-12-24T11:00:02Z",
-   "url": "https://www.youtube.com/watch?v=axfQY2L4cVA"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "🎄🎁 #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "🎄🎁 #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
-   "when": "2026-12-24T10:00:10Z",
-   "url": "https://www.youtube.com/watch?v=ZhqUW1CL7Bg"
-  },
-  {
-   "type": "video",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Nuevo video: BTS",
-   "body": "And one more 🎄🧈 #방탄소년단 #BTS (YouTube)",
-   "title_en": "New video: BTS",
-   "body_en": "And one more 🎄🧈 #방탄소년단 #BTS (YouTube)",
-   "when": "2026-12-24T09:30:32Z",
-   "url": "https://www.youtube.com/watch?v=M5BisvPzVsE"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "at least i laughed #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "at least i laughed #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-24T09:00:03Z",
-   "url": "https://www.youtube.com/watch?v=iNTBYR9Z3JY"
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "Yeah we go 🆙 w/ 경호팀 #Shorts (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "Yeah we go 🆙 w/ 경호팀 #Shorts (YouTube)",
-   "when": "2026-12-24T08:00:06Z",
-   "url": "https://www.youtube.com/watch?v=XKGSKS-0qVU"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "혹시 지금 나 혼자 사랑해? #정답행 #EP6 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "혹시 지금 나 혼자 사랑해? #정답행 #EP6 (YouTube)",
-   "when": "2026-12-24T08:00:00Z",
-   "url": "https://www.youtube.com/watch?v=ymnDTARY4b8"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "El concierto de BTS se enfrenta a una queja colectiva. - Vietnam.vn (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "The BTS concert is facing a class-action lawsuit. - Vietnam.vn (Google News)",
-   "when": "2026-12-24T05:41:30Z",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94TXBKZXdzSWg2RDQ4bDY0NXJ2eDl5Zi1DdXZJSEp3V0JkOTg2NEdjTVcwb29vSmlaWjBLb0Q0Z1dxek1sVXROZ0lyYjJZUDQ5d0cybWhFRmFYbEpoM0wzQmJGX1Fydi1JZ3c?oc=5",
-   "src_lang": "es",
-   "body_orig": "El concierto de BTS se enfrenta a una queja colectiva. - Vietnam.vn (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "WHEN MINA IS THE VILLAIN🐧 #TWICE #트와이스 #MINA #미나 (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "WHEN MINA IS THE VILLAIN🐧 #TWICE #트와이스 #MINA #미나 (YouTube)",
-   "when": "2026-12-24T05:00:40Z",
-   "url": "https://www.youtube.com/watch?v=h-EY6-Sd4JA"
-  },
-  {
-   "type": "video",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Nuevo video: BTS",
-   "body": "A holiday gift 🎄✨ #방탄소년단 #BTS (YouTube)",
-   "title_en": "New video: BTS",
-   "body_en": "A holiday gift 🎄✨ #방탄소년단 #BTS (YouTube)",
-   "when": "2026-12-24T05:00:02Z",
-   "url": "https://www.youtube.com/watch?v=FflzJfuOGas"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "ᴛʜɪs ᴄʜʀɪsᴛᴍᴀs🫶 #LNGSHOT #RYUL #WOOJIN (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "ᴛʜɪs ᴄʜʀɪsᴛᴍᴀs🫶 #LNGSHOT #RYUL #WOOJIN (YouTube)",
-   "when": "2026-12-24T03:00:29Z",
-   "url": "https://www.youtube.com/watch?v=ooKjf6fFISg"
   }
  ]
 }

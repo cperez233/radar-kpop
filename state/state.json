@@ -1,11 +1,5 @@
 {
  "sent": {
-  "news:349614cf368dea1a|feed": "2026-11-11T09:01:06Z",
-  "news:c3082bd6a7f34f5d|feed": "2026-11-11T10:16:01Z",
-  "news:ab84f55ae658b9d1|feed": "2026-11-11T11:01:10Z",
-  "news:519e99f3702a1aea|feed": "2026-11-11T11:01:10Z",
-  "news:a2c3c8e486f5b0f7|feed": "2026-11-11T11:31:52Z",
-  "news:362766b2e281d612|feed": "2026-11-11T13:01:07Z",
   "news:64c1fdd8775cd1e2|feed": "2026-11-11T15:46:04Z",
   "news:64c1fdd8775cd1e2|ntfy": "2026-11-11T15:46:04Z",
   "news:64c1fdd8775cd1e2|pub:radarkpop-skz-news": "2026-11-11T15:46:04Z",
@@ -2556,7 +2550,30 @@
   "live:enh-20261226-nagoya|foro": "2026-12-26T08:58:08Z",
   "news:d3d8f817a1179603|feed": "2026-12-26T08:58:08Z",
   "news:19cbfd756aeb93a8|feed": "2026-12-26T08:58:08Z",
-  "news:48365a384f5ac3c0|feed": "2026-12-26T08:58:08Z"
+  "news:48365a384f5ac3c0|feed": "2026-12-26T08:58:08Z",
+  "live:bts-20261226-jakarta|feed": "2026-12-26T15:30:49Z",
+  "live:bts-20261226-jakarta|ntfy": "2026-12-26T15:30:49Z",
+  "live:bts-20261226-jakarta|pub:radarkpop-bts-shows": "2026-12-26T15:30:49Z",
+  "live:bts-20261226-jakarta|foro": "2026-12-26T15:30:49Z",
+  "news:22151a7768784635|feed": "2026-12-26T15:30:49Z",
+  "news:22151a7768784635|ntfy": "2026-12-26T15:30:49Z",
+  "news:22151a7768784635|pub:radarkpop-skz-news": "2026-12-26T15:30:49Z",
+  "news:22151a7768784635|foro": "2026-12-26T15:30:49Z",
+  "news:05ec397747adecfd|feed": "2026-12-26T15:30:49Z",
+  "news:05ec397747adecfd|ntfy": "2026-12-26T15:30:49Z",
+  "news:05ec397747adecfd|pub:radarkpop-cortis-news": "2026-12-26T15:30:49Z",
+  "news:05ec397747adecfd|foro": "2026-12-26T15:30:49Z",
+  "news:e8fdc78911a382e2|feed": "2026-12-26T15:30:49Z",
+  "news:e8fdc78911a382e2|ntfy": "2026-12-26T15:30:49Z",
+  "news:e8fdc78911a382e2|pub:radarkpop-ateez-news": "2026-12-26T15:30:49Z",
+  "news:e8fdc78911a382e2|foro": "2026-12-26T15:30:49Z",
+  "news:fd24f98dc21f9334|feed": "2026-12-26T15:30:49Z",
+  "news:42498bdaee878fff|feed": "2026-12-26T15:30:49Z",
+  "news:029db2ed99866297|feed": "2026-12-26T15:30:49Z",
+  "news:d908da1101eb06ab|feed": "2026-12-26T15:30:49Z",
+  "news:47473632cfa98834|feed": "2026-12-26T15:30:49Z",
+  "news:a19e464f784e18d0|feed": "2026-12-26T15:30:49Z",
+  "news:de91fe4acc61cb34|feed": "2026-12-26T15:30:49Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3828,10 +3845,6 @@
   }
  },
  "news_seen": [
-  "c75bdd1d1cc385bf",
-  "c762b25ee784d8d7",
-  "c78ea0ce09af3c26",
-  "c79371586c3713dc",
   "c7992838bbafb02c",
   "c7b8cdf8412a1f76",
   "c7eaeef8e1ed31f3",
@@ -4095,6 +4108,7 @@
   "d8a7702acfa0e77e",
   "d8c023dde86752c2",
   "d8f5c6dcbac8f6e7",
+  "d908da1101eb06ab",
   "d9371f711cd1f7f3",
   "d93fbe7e6f917ac8",
   "d95630851d657607",
@@ -4175,6 +4189,7 @@
   "de77010895759905",
   "de84b9dba50e60a1",
   "de878f2d175ca008",
+  "de91fe4acc61cb34",
   "dea108e51136ab87",
   "deb871d83eaff2cc",
   "deb880ca0d14f4dc",
@@ -4311,6 +4326,7 @@
   "e8be078e06af49dc",
   "e8cd6c36895bfd68",
   "e8f10e5fd3502615",
+  "e8fdc78911a382e2",
   "e908d5628180edf8",
   "e92311b9b33e2f70",
   "e924263197407fb9",
@@ -4584,6 +4600,7 @@
   "fd100760ca32a380",
   "fd13b425de1c0aff",
   "fd24bcd6786a8add",
+  "fd24f98dc21f9334",
   "fd3cfa7463cf7b3c",
   "fd4d2a4f83d1cd79",
   "fd50c8153da2b55d",
@@ -4630,16 +4647,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "colectiva",
-    "concierto",
-    "enfrenta",
-    "queja"
-   ],
-   "t": "2026-12-24T09:39:34Z"
-  },
   {
    "g": "skz",
    "w": [
@@ -4856,6 +4863,52 @@
     "run"
    ],
    "t": "2026-12-26T02:16:03Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "fans",
+    "podran",
+    "revivir",
+    "sala",
+    "tour",
+    "ultimo"
+   ],
+   "t": "2026-12-26T15:28:40Z"
+  },
+  {
+   "g": "cortis",
+   "w": [
+    "algunas",
+    "celsius",
+    "debajo",
+    "descendieran",
+    "frente",
+    "frio",
+    "fuerte",
+    "grados",
+    "llego",
+    "nochebuena",
+    "provocando",
+    "temperaturas",
+    "zonas"
+   ],
+   "t": "2026-12-26T15:28:40Z"
+  },
+  {
+   "g": "ateez",
+   "w": [
+    "conciertos",
+    "confirma",
+    "crece",
+    "dos",
+    "expectativa",
+    "gira",
+    "historicos",
+    "japon",
+    "sudamerica"
+   ],
+   "t": "2026-12-26T15:28:40Z"
   }
  ],
  "discord_threads": {
