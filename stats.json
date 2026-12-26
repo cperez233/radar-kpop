@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:43:34Z",
+  "updated_at": "2026-12-26T23:04:53Z",
   "source": "kworb.net (Spotify), YouTube Data API",
   "groups": {
     "bts": {
@@ -47,10 +47,10 @@
       "yt_subs": 102000000
     },
     "lngshot": {
-      "streams": 473363292,
+      "streams": 479646900,
       "top_song": {
         "title": "Moonwalkin'",
-        "streams": 133118907,
+        "streams": 134306028,
         "url": "https://open.spotify.com/track/46V2ciN6F5bxjQWityNhkY"
       },
       "listeners": 5010715,
@@ -99,7 +99,7 @@
         "streams": 321183979,
         "url": "https://open.spotify.com/track/34YVCoqIm08nbsxFSPL0Uh"
       },
-      "yt_subs": 8590000
+      "yt_subs": 8600000
     },
     "ateez": {
       "listeners": 8087276,
@@ -110,7 +110,7 @@
         "streams": 207221358,
         "url": "https://open.spotify.com/track/5VGdz8LeTx2M8LHe9iUSQU"
       },
-      "yt_subs": 6100000
+      "yt_subs": 6110000
     }
   }
 }

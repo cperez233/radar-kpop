@@ -1,9 +1,5 @@
 {
  "sent": {
-  "news:2382bbdbcd2146ca|feed": "2026-11-11T20:16:16Z",
-  "news:2382bbdbcd2146ca|ntfy": "2026-11-11T20:16:16Z",
-  "news:2382bbdbcd2146ca|pub:radarkpop-skz-news": "2026-11-11T20:16:16Z",
-  "news:2382bbdbcd2146ca|foro": "2026-11-11T20:16:16Z",
   "official:skz:tour:2026-11-12|feed": "2026-11-12T00:02:07Z",
   "official:skz:tour:2026-11-12|ntfy": "2026-11-12T00:02:07Z",
   "official:skz:tour:2026-11-12|pub:radarkpop-skz-shows": "2026-11-12T00:02:07Z",
@@ -4642,23 +4638,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "acrobacia",
-    "concierto",
-    "dar",
-    "famoso",
-    "inesperada",
-    "inicio",
-    "miradas",
-    "momento",
-    "ojo",
-    "robo",
-    "streamer"
-   ],
-   "t": "2026-12-24T22:01:18Z"
-  },
   {
    "g": "blackpink",
    "w": [
