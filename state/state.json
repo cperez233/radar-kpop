@@ -1,25 +1,5 @@
 {
  "sent": {
-  "official:skz:tour:2026-11-12|feed": "2026-11-12T00:02:07Z",
-  "official:skz:tour:2026-11-12|ntfy": "2026-11-12T00:02:07Z",
-  "official:skz:tour:2026-11-12|pub:radarkpop-skz-shows": "2026-11-12T00:02:07Z",
-  "official:skz:tour:2026-11-12|foro": "2026-11-12T00:02:07Z",
-  "official:twice:comeback:2026-11-12|feed": "2026-11-12T00:02:07Z",
-  "official:twice:comeback:2026-11-12|ntfy": "2026-11-12T00:02:07Z",
-  "official:twice:comeback:2026-11-12|pub:radarkpop-twice-music": "2026-11-12T00:02:07Z",
-  "official:twice:comeback:2026-11-12|foro": "2026-11-12T00:02:07Z",
-  "official:lngshot:comeback:2026-11-12|feed": "2026-11-12T00:02:07Z",
-  "official:lngshot:comeback:2026-11-12|ntfy": "2026-11-12T00:02:07Z",
-  "official:lngshot:comeback:2026-11-12|pub:radarkpop-lngshot-music": "2026-11-12T00:02:07Z",
-  "official:lngshot:comeback:2026-11-12|foro": "2026-11-12T00:02:07Z",
-  "official:cortis:comeback:2026-11-12|feed": "2026-11-12T00:02:07Z",
-  "official:cortis:comeback:2026-11-12|ntfy": "2026-11-12T00:02:07Z",
-  "official:cortis:comeback:2026-11-12|pub:radarkpop-cortis-music": "2026-11-12T00:02:07Z",
-  "official:cortis:comeback:2026-11-12|foro": "2026-11-12T00:02:07Z",
-  "official:enhypen:comeback:2026-11-12|feed": "2026-11-12T02:16:04Z",
-  "official:enhypen:comeback:2026-11-12|ntfy": "2026-11-12T02:16:04Z",
-  "official:enhypen:comeback:2026-11-12|pub:radarkpop-enhypen-music": "2026-11-12T02:16:04Z",
-  "official:enhypen:comeback:2026-11-12|foro": "2026-11-12T02:16:04Z",
   "news:6438943b834c2ecb|feed": "2026-11-12T03:01:59Z",
   "news:6438943b834c2ecb|ntfy": "2026-11-12T03:01:59Z",
   "news:6438943b834c2ecb|pub:radarkpop-skz-news": "2026-11-12T03:01:59Z",
@@ -4639,20 +4619,6 @@
  ],
  "news_topics": [
   {
-   "g": "blackpink",
-   "w": [
-    "album",
-    "blackpinks",
-    "blur",
-    "drops",
-    "first",
-    "jisoo",
-    "studio",
-    "teaser"
-   ],
-   "t": "2026-12-25T02:25:50Z"
-  },
-  {
    "g": "bts",
    "w": [
     "animo",
@@ -4866,6 +4832,20 @@
     "recaudado"
    ],
    "t": "2026-12-26T19:44:39Z"
+  },
+  {
+   "g": "blackpink",
+   "w": [
+    "album",
+    "blackpinks",
+    "blur",
+    "drops",
+    "first",
+    "jisoo",
+    "studio",
+    "teaser"
+   ],
+   "t": "2026-12-27T02:45:39Z"
   }
  ],
  "discord_threads": {
