@@ -1,6 +1,61 @@
 {
- "updated_at": "2026-12-27T09:37:19Z",
+ "updated_at": "2026-12-27T16:44:42Z",
  "alerts": [
+  {
+   "type": "live",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "BTS sube al escenario en Yakarta",
+   "body": "Yakarta. Hora aproximada, el show puede arrancar un poco antes o después.",
+   "title_en": "BTS goes on stage in Jakarta",
+   "body_en": "Jakarta. Approximate time, the show may start a little earlier or later.",
+   "when": "2026-12-27T16:44:42Z",
+   "url": null
+  },
+  {
+   "type": "next_stop",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "ENHYPEN sigue a Yakarta",
+   "body": "Cerró en Nagoya. Siguiente parada: Yakarta, Indonesia (23 ene 2027), a unos 5.572 km.",
+   "title_en": "ENHYPEN moves on to Jakarta",
+   "body_en": "Wrapped up in Nagoya. Next stop: Jakarta, Indonesia (Jan 23, 2027), about 5,572 km away.",
+   "when": "2026-12-27T16:44:42Z",
+   "url": null
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "ENGENE、本当に大好き💗 #BLOODSAGA_IN_AICHI #EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "ENGENE、本当に大好き💗 #BLOODSAGA_IN_AICHI #EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
+   "when": "2026-12-27T12:20:48Z",
+   "url": "https://www.youtube.com/watch?v=mMALTAmw9UI"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "[PLAYLIST] 너 새해 첫곡 뭐 들을 거야? 난 스키즈의 행운 플레이리스트🍀 | Stray Kids (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "[PLAYLIST] 너 새해 첫곡 뭐 들을 거야? 난 스키즈의 행운 플레이리스트🍀 | Stray Kids (YouTube)",
+   "when": "2026-12-27T11:00:02Z",
+   "url": "https://www.youtube.com/watch?v=d7Vzwril9fQ"
+  },
+  {
+   "type": "video",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Nuevo video: ATEEZ",
+   "body": "ATEEZ(에이티즈) log_logbook#248 (YouTube)",
+   "title_en": "New video: ATEEZ",
+   "body_en": "ATEEZ(에이티즈) log_logbook#248 (YouTube)",
+   "when": "2026-12-27T09:59:42Z",
+   "url": "https://www.youtube.com/watch?v=EFGbDcPuqxg"
+  },
   {
    "type": "live",
    "group": "enhypen",
@@ -635,64 +690,6 @@
    "body_en": "ATEEZ(에이티즈) 홍중 - ‘NOTHING LEFT’ Official Audio (YouTube)",
    "when": "2026-12-25T02:59:50Z",
    "url": "https://www.youtube.com/watch?v=JYsuIfz0Qis"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "𝕃𝕒𝕤𝕥 ℂ𝕙𝕣𝕚𝕤𝕥𝕞𝕒𝕤 #StrayKids #스트레이키즈 #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "𝕃𝕒𝕤𝕥 ℂ𝕙𝕣𝕚𝕤𝕥𝕞𝕒𝕤 #StrayKids #스트레이키즈 #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-25T02:00:42Z",
-   "url": "https://www.youtube.com/watch?v=AavtoNSbrjc"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "꾹꾹 눌러 담은 리더의 진심 #StrayKids #스트레이키즈 #스키즈코드 #SKZCODE #크리스가사라졌다 #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "꾹꾹 눌러 담은 리더의 진심 #StrayKids #스트레이키즈 #스키즈코드 #SKZCODE #크리스가사라졌다 #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-25T01:00:00Z",
-   "url": "https://www.youtube.com/watch?v=Xi8Wv45pJug"
-  },
-  {
-   "type": "comeback",
-   "group": "blackpink",
-   "group_name": "BLACKPINK",
-   "title": "Comeback: BLACKPINK",
-   "body": "Jisoo de BLACKPINK lanza teaser para su primer álbum de estudio “blur” (Soompi)",
-   "title_en": "Comeback: BLACKPINK",
-   "body_en": "BLACKPINK’s Jisoo Drops Teaser For First Studio Album “blur” (Soompi)",
-   "when": "2026-12-25T00:43:05Z",
-   "url": "https://www.soompi.com/article/1900321wpp/blackpinks-jisoo-drops-teaser-for-first-studio-album-blur",
-   "src_lang": "en",
-   "body_orig": "BLACKPINK’s Jisoo Drops Teaser For First Studio Album “blur” (Soompi)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "Jingle all the way 🔔❄️ #StrayKids #스트레이키즈 #리노 #LeeKnow #필릭스 #Felix #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "Jingle all the way 🔔❄️ #StrayKids #스트레이키즈 #리노 #LeeKnow #필릭스 #Felix #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-25T00:00:17Z",
-   "url": "https://www.youtube.com/watch?v=A-NJkvOE3V8"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "꙳⋆🦌 ᴍᴇʀʀʏ ᴄʜʀɪsᴛᴍᴀs sᴛᴀʏ🌲˖ ࣪⊹ #StrayKids #스트레이키즈 #YouMakeStrayKidsStay (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "꙳⋆🦌 ᴍᴇʀʀʏ ᴄʜʀɪsᴛᴍᴀs sᴛᴀʏ🌲˖ ࣪⊹ #StrayKids #스트레이키즈 #YouMakeStrayKidsStay (YouTube)",
-   "when": "2026-12-24T15:01:49Z",
-   "url": "https://www.youtube.com/watch?v=cdR4MYwFXCs"
   }
  ]
 }
