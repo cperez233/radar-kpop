@@ -1,27 +1,5 @@
 {
  "sent": {
-  "news:6438943b834c2ecb|feed": "2026-11-12T03:01:59Z",
-  "news:6438943b834c2ecb|ntfy": "2026-11-12T03:01:59Z",
-  "news:6438943b834c2ecb|pub:radarkpop-skz-news": "2026-11-12T03:01:59Z",
-  "news:6438943b834c2ecb|foro": "2026-11-12T03:01:59Z",
-  "news:2f658c65b970a0a0|feed": "2026-11-12T04:02:13Z",
-  "official:ateez:comeback:2026-11-12|feed": "2026-11-12T05:01:52Z",
-  "official:ateez:comeback:2026-11-12|ntfy": "2026-11-12T05:01:52Z",
-  "official:ateez:comeback:2026-11-12|pub:radarkpop-ateez-music": "2026-11-12T05:01:52Z",
-  "official:ateez:comeback:2026-11-12|foro": "2026-11-12T05:01:52Z",
-  "news:ff8f526e9edce40d|feed": "2026-11-12T05:01:52Z",
-  "news:5584eb71a17e232e|feed": "2026-11-12T05:46:00Z",
-  "news:7936f60fee1afa34|feed": "2026-11-12T06:01:59Z",
-  "news:c46a5ced8ef218b2|feed": "2026-11-12T06:46:00Z",
-  "news:20398bc3fd8ffd8f|feed": "2026-11-12T08:46:19Z",
-  "news:20398bc3fd8ffd8f|ntfy": "2026-11-12T08:46:19Z",
-  "news:20398bc3fd8ffd8f|pub:radarkpop-ateez-news": "2026-11-12T08:46:19Z",
-  "news:20398bc3fd8ffd8f|foro": "2026-11-12T08:46:19Z",
-  "official:seventeen:comeback:2026-11-12|feed": "2026-11-12T09:01:43Z",
-  "official:seventeen:comeback:2026-11-12|ntfy": "2026-11-12T09:01:43Z",
-  "official:seventeen:comeback:2026-11-12|pub:radarkpop-seventeen-music": "2026-11-12T09:01:43Z",
-  "official:seventeen:comeback:2026-11-12|foro": "2026-11-12T09:01:43Z",
-  "news:09dea6e9d4029786|feed": "2026-11-12T09:01:43Z",
   "official:cortis:tour:2026-11-12|feed": "2026-11-12T10:02:54Z",
   "official:cortis:tour:2026-11-12|ntfy": "2026-11-12T10:02:54Z",
   "official:cortis:tour:2026-11-12|pub:radarkpop-cortis-shows": "2026-11-12T10:02:54Z",
@@ -2544,7 +2522,24 @@
   "news:d908da1101eb06ab|feed": "2026-12-26T15:30:49Z",
   "news:47473632cfa98834|feed": "2026-12-26T15:30:49Z",
   "news:a19e464f784e18d0|feed": "2026-12-26T15:30:49Z",
-  "news:de91fe4acc61cb34|feed": "2026-12-26T15:30:49Z"
+  "news:de91fe4acc61cb34|feed": "2026-12-26T15:30:49Z",
+  "live:enh-20261227-nagoya|feed": "2026-12-27T09:39:47Z",
+  "live:enh-20261227-nagoya|ntfy": "2026-12-27T09:39:47Z",
+  "live:enh-20261227-nagoya|pub:radarkpop-enhypen-shows": "2026-12-27T09:39:47Z",
+  "live:enh-20261227-nagoya|foro": "2026-12-27T09:39:47Z",
+  "news:3ac036f5c42a8b91|feed": "2026-12-27T09:39:47Z",
+  "news:3ac036f5c42a8b91|ntfy": "2026-12-27T09:39:47Z",
+  "news:3ac036f5c42a8b91|pub:radarkpop-bts-news": "2026-12-27T09:39:47Z",
+  "news:3ac036f5c42a8b91|foro": "2026-12-27T09:39:47Z",
+  "news:81dff0f46c27f71e|feed": "2026-12-27T09:39:47Z",
+  "news:81dff0f46c27f71e|ntfy": "2026-12-27T09:39:47Z",
+  "news:81dff0f46c27f71e|pub:radarkpop-skz-news": "2026-12-27T09:39:47Z",
+  "news:81dff0f46c27f71e|foro": "2026-12-27T09:39:47Z",
+  "news:26dbfce0d6c165eb|feed": "2026-12-27T09:39:47Z",
+  "news:e4c4fd72f4017289|feed": "2026-12-27T09:39:47Z",
+  "news:b3e11d8c4a8997b8|feed": "2026-12-27T09:39:47Z",
+  "news:f6a002f8f36c53d6|feed": "2026-12-27T09:39:47Z",
+  "news:fec955d7ccce99b0|feed": "2026-12-27T09:39:47Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3816,9 +3811,6 @@
   }
  },
  "news_seen": [
-  "c7992838bbafb02c",
-  "c7b8cdf8412a1f76",
-  "c7eaeef8e1ed31f3",
   "c8153f655bd5e38c",
   "c81f272796dc7744",
   "c82f4f959182188d",
@@ -4249,6 +4241,7 @@
   "e4a94de0a8275670",
   "e4b9a4b815d44b14",
   "e4bc0d77f72e06b1",
+  "e4c4fd72f4017289",
   "e4e812851bab9960",
   "e500ea2f4c6c2819",
   "e5185867176037ec",
@@ -4481,6 +4474,7 @@
   "f6867dc340c1b8e4",
   "f695cb531ed6f29a",
   "f69a311be2853436",
+  "f6a002f8f36c53d6",
   "f6bfdc7acd7cf89f",
   "f6c687f5ef32b355",
   "f6cf4abd7ebc0ec8",
@@ -4596,6 +4590,7 @@
   "fea57120d0712dc9",
   "fea5af9c7eee9880",
   "fea86a4fb479fd6e",
+  "fec955d7ccce99b0",
   "fed90aa3089d3c33",
   "fede1db6aa6952af",
   "ff034b7ab6503a06",
@@ -4618,39 +4613,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "animo",
-    "concierto",
-    "tambien",
-    "video",
-    "yakarta"
-   ],
-   "t": "2026-12-25T09:31:49Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "aparece",
-    "concierto",
-    "ishowspeed",
-    "junto",
-    "singapur"
-   ],
-   "t": "2026-12-25T09:31:49Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "aparicion",
-    "concierto",
-    "ishowspeed",
-    "singapur",
-    "sorpresa"
-   ],
-   "t": "2026-12-25T09:31:49Z"
-  },
   {
    "g": "bts",
    "w": [
@@ -4846,6 +4808,40 @@
     "teaser"
    ],
    "t": "2026-12-27T02:45:39Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "audaz",
+    "camiseta",
+    "concierto",
+    "eyes",
+    "jimin",
+    "primer",
+    "rasgada",
+    "recortada",
+    "tirantes",
+    "vestuario",
+    "yakarta"
+   ],
+   "t": "2026-12-27T09:37:19Z"
+  },
+  {
+   "g": "skz",
+   "w": [
+    "agenda",
+    "ano",
+    "bienvenida",
+    "bruno",
+    "conciertos",
+    "dar",
+    "hanroro",
+    "maroon",
+    "mars",
+    "nuevo",
+    "repleta"
+   ],
+   "t": "2026-12-27T09:37:19Z"
   }
  ],
  "discord_threads": {

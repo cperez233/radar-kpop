@@ -1,6 +1,100 @@
 {
- "updated_at": "2026-12-26T15:28:40Z",
+ "updated_at": "2026-12-27T09:37:19Z",
  "alerts": [
+  {
+   "type": "live",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "ENHYPEN sube al escenario en Nagoya",
+   "body": "Vantelin Dome Nagoya, Nagoya. Hora aproximada, el show puede arrancar un poco antes o después.",
+   "title_en": "ENHYPEN goes on stage in Nagoya",
+   "body_en": "Vantelin Dome Nagoya, Nagoya. Approximate time, the show may start a little earlier or later.",
+   "when": "2026-12-27T09:37:19Z",
+   "url": null
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "omg my hair 😭 #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "omg my hair 😭 #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-27T09:00:38Z",
+   "url": "https://www.youtube.com/watch?v=4VAhINl9RH0"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS Jimin, camiseta recortada de tirantes rasgada en su primer concierto en Yakarta: un vestuario audaz [K-EYES] - 스타뉴스 (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS Jimin, cropped tank top ripped at first concert in Jakarta: a bold outfit [K-EYES] - 스타뉴스 (Google News)",
+   "when": "2026-12-27T08:01:45Z",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55T2xCTGdGSW5WbFdaX0tEbFFzcWpsb1BGVm51WkVPdV93dXJOQUhrb2F3TTA4Y0VWSGhyMVFxUFV2Ym1CTXdwV0otU3dCWnd1eFFpZUNqQUZGOG5xSGdsOTdkWHpwSGVXdlRWelJGU1VYVnpRR1FldQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS Jimin, camiseta recortada de tirantes rasgada en su primer concierto en Yakarta: un vestuario audaz [K-EYES] - 스타뉴스 (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Gira: Stray Kids",
+   "body": "Stray Kids, Bruno Mars, Maroon 5, HANRORO… Una agenda de conciertos repleta para dar la bienvenida al año nuevo - 씨네플레이 (Google Noticias)",
+   "title_en": "Tour: Stray Kids",
+   "body_en": "Stray Kids, Bruno Mars, Maroon 5, HANRORO... A packed concert schedule to welcome the new year - 씨네플레이 (Google News)",
+   "when": "2026-12-27T07:37:58Z",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZmtUM3I1S1h5cllmeUNENXdRNW5zWEE5RUk1ZVlCMjdJcGdVUU96VHpnczRiLWpMY0hlUThvNEhuWnhNVXBaNWVfNHRWa01HYldwZldaVWdWd28?oc=5",
+   "src_lang": "es",
+   "body_orig": "Stray Kids, Bruno Mars, Maroon 5, HANRORO… Una agenda de conciertos repleta para dar la bienvenida al año nuevo - 씨네플레이 (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "#BLOODSAGA_IN_AICHI DAY2 준비 완료#EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "#BLOODSAGA_IN_AICHI DAY2 준비 완료#EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
+   "when": "2026-12-27T06:04:57Z",
+   "url": "https://www.youtube.com/watch?v=Spe-jomfXtg"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "I look incredible #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "I look incredible #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-27T04:00:31Z",
+   "url": "https://www.youtube.com/watch?v=nY0ywvoXT4c"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "#아이엔 의 #FOR_EVER Challenge #승민 #SKZ_PLAYER (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "#아이엔 의 #FOR_EVER Challenge #승민 #SKZ_PLAYER (YouTube)",
+   "when": "2026-12-27T03:58:23Z",
+   "url": "https://www.youtube.com/watch?v=jhX2YJIkYnU"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "또 어떤 날에는 나를 좀 안아줬으면 | 일종의 이별 Cover by #승민 #StrayKids #SONGby #송바이 (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "또 어떤 날에는 나를 좀 안아줬으면 | 일종의 이별 Cover by #승민 #StrayKids #SONGby #송바이 (YouTube)",
+   "when": "2026-12-27T03:00:15Z",
+   "url": "https://www.youtube.com/watch?v=PyFrht8bFJE"
+  },
   {
    "type": "live",
    "group": "bts",
@@ -599,97 +693,6 @@
    "body_en": "꙳⋆🦌 ᴍᴇʀʀʏ ᴄʜʀɪsᴛᴍᴀs sᴛᴀʏ🌲˖ ࣪⊹ #StrayKids #스트레이키즈 #YouMakeStrayKidsStay (YouTube)",
    "when": "2026-12-24T15:01:49Z",
    "url": "https://www.youtube.com/watch?v=cdR4MYwFXCs"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "Las 10 giras que más han recaudado en 2026: de BTS a Karol G - EuropaFM (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "The 10 tours that have grossed the most in 2026: from BTS to Karol G - EuropaFM (Google News)",
-   "when": "2026-12-24T14:48:58Z",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFk4WGtOeXRGNTBXRmxEeGFidFYwUjdWVFZTelNJSDhKZEhHdjZwTDRSaVk2X0RDMVVocWY2b1JjQ1ZvXzl2ekk5d1YybmtHU3h1bjhGVUpXQ2JHQ2tPZm1CQU5Oa1hDbTEzdlIwY0NxMXhpajluVVZUd2hJRi1WSFlVaS1NNmQ2SmpSRGUwaDk1a0tlbW1idU9wYksyM3lXTDJzTm4wd3BTSFo0bS0zczVnNmpMMVcwSGfSAboBQVVfeXFMT0otNjJ0VGNTQnZ5aDhYcGt5UUhJTXM1ZzFudW0tci1COXVvd3dCN0ZKaFpsMDNiemRyWTF3clc0a0htdjkybEpwbHhQbExVU0pUR0ZKWkZIMDFPZ3Y4cEpTVEZvV082RG5oNkY1Rm95TXRRVmNiSFpReVdwUTVUS0VLNUltMkJKOVNsV2RkbVl3R084TmpMSTlmUS03RXFpODFJeTFTN3BuSl9GVUZKekRGeHhnSXBGbTN3?oc=5",
-   "src_lang": "es",
-   "body_orig": "Las 10 giras que más han recaudado en 2026: de BTS a Karol G - EuropaFM (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "이거 24캐럿 골드 코르티스볼이거든요 #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "이거 24캐럿 골드 코르티스볼이거든요 #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-24T14:04:18Z",
-   "url": "https://www.youtube.com/watch?v=3-VKl3xwSF0"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "This is the one and only 24K gold CORTIS Ball #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "This is the one and only 24K gold CORTIS Ball #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-24T14:03:13Z",
-   "url": "https://www.youtube.com/watch?v=54RYI_Ui260"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "I have the one and only 24K gold CORTIS Ball #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "I have the one and only 24K gold CORTIS Ball #24kgoldcortisball #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-24T14:02:38Z",
-   "url": "https://www.youtube.com/watch?v=s5G6QpjLlxo"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "𝓟𝓻𝓲𝓷𝓬𝓮𝓼 👑 #SION #NCTWISH #JAKE #ENHYPEN @NCTWISH (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "𝓟𝓻𝓲𝓷𝓬𝓮𝓼 👑 #SION #NCTWISH #JAKE #ENHYPEN @NCTWISH (YouTube)",
-   "when": "2026-12-24T13:10:22Z",
-   "url": "https://www.youtube.com/watch?v=WacUEuwaNqs"
-  },
-  {
-   "type": "video",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Nuevo video: BTS",
-   "body": "BTS WORLD TOUR 'ARIRANG' LIVE VIEWING FROM JAKARTA - Teaser (YouTube)",
-   "title_en": "New video: BTS",
-   "body_en": "BTS WORLD TOUR 'ARIRANG' LIVE VIEWING FROM JAKARTA - Teaser (YouTube)",
-   "when": "2026-12-24T12:59:59Z",
-   "url": "https://www.youtube.com/watch?v=2RpPN8TrIkw"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "off and fly #BloodyParadise #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "off and fly #BloodyParadise #ENHYPEN (YouTube)",
-   "when": "2026-12-24T12:09:42Z",
-   "url": "https://www.youtube.com/watch?v=dyDbMq9T_ZM"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "🌹 #BloodyParadise #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "🌹 #BloodyParadise #ENHYPEN (YouTube)",
-   "when": "2026-12-24T11:35:19Z",
-   "url": "https://www.youtube.com/watch?v=QgWjWEiSOlE"
   }
  ]
 }
