@@ -4602,42 +4602,6 @@
   {
    "g": "bts",
    "w": [
-    "acogida",
-    "agradecimiento",
-    "air",
-    "arirang",
-    "concierto",
-    "especial",
-    "expresa",
-    "eyes",
-    "indonesia",
-    "nacional",
-    "nivel",
-    "prepara",
-    "presidente",
-    "vuelo"
-   ],
-   "t": "2026-12-25T16:54:43Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "arirang",
-    "atrae",
-    "comparte",
-    "fans",
-    "fotos",
-    "gira",
-    "jin",
-    "navidena",
-    "publicacion",
-    "singapur"
-   ],
-   "t": "2026-12-25T16:54:43Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "arirang",
     "cines",
     "jakarta",
@@ -4828,6 +4792,26 @@
     "repleta"
    ],
    "t": "2026-12-27T09:37:19Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "acogida",
+    "agradecimiento",
+    "air",
+    "arirang",
+    "concierto",
+    "especial",
+    "expresa",
+    "eyes",
+    "indonesia",
+    "nacional",
+    "nivel",
+    "prepara",
+    "presidente",
+    "vuelo"
+   ],
+   "t": "2026-12-27T21:12:50Z"
   }
  ],
  "discord_threads": {
