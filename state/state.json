@@ -1,8 +1,5 @@
 {
  "sent": {
-  "news:e033a5889e71c195|feed": "2026-11-13T05:31:05Z",
-  "news:2f2af83c3a3b7420|feed": "2026-11-13T06:01:08Z",
-  "news:ccf6010c6bd7c673|feed": "2026-11-13T07:31:08Z",
   "news:cb2b13f0320e4669|feed": "2026-11-13T09:01:06Z",
   "news:bf9f4a625a7e5b1c|feed": "2026-11-13T10:16:50Z",
   "news:bf9f4a625a7e5b1c|ntfy": "2026-11-13T10:16:50Z",
@@ -2509,7 +2506,9 @@
   "news:49010ca1be6dace2|feed": "2026-12-28T01:22:28Z",
   "news:49010ca1be6dace2|ntfy": "2026-12-28T01:22:28Z",
   "news:49010ca1be6dace2|pub:radarkpop-bts-news": "2026-12-28T01:22:28Z",
-  "news:49010ca1be6dace2|foro": "2026-12-28T01:22:28Z"
+  "news:49010ca1be6dace2|foro": "2026-12-28T01:22:28Z",
+  "news:0862a9e82c39a1b1|feed": "2026-12-28T08:28:36Z",
+  "news:a1905c4fdf2987d1|feed": "2026-12-28T08:28:36Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4583,50 +4582,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "aires",
-    "arirang",
-    "buenos",
-    "live",
-    "tour",
-    "world"
-   ],
-   "t": "2026-12-26T02:16:03Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "2027",
-    "arirang",
-    "aun",
-    "conciertos",
-    "fechas",
-    "hay",
-    "paises",
-    "seran",
-    "tour"
-   ],
-   "t": "2026-12-26T02:16:03Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "arena",
-    "bangkok",
-    "cerca",
-    "conciertos",
-    "dos",
-    "entradas",
-    "gira",
-    "impact",
-    "mundial",
-    "pop",
-    "run"
-   ],
-   "t": "2026-12-26T02:16:03Z"
-  },
   {
    "g": "skz",
    "w": [

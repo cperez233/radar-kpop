@@ -1,6 +1,28 @@
 {
- "updated_at": "2026-12-28T01:20:35Z",
+ "updated_at": "2026-12-28T08:26:25Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "카와이캣 #JUNGWON #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "카와이캣 #JUNGWON #ENHYPEN (YouTube)",
+   "when": "2026-12-28T07:06:24Z",
+   "url": "https://www.youtube.com/watch?v=cxnT_YmRs9E"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "원래 이런 거 해야 된다고 #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "원래 이런 거 해야 된다고 #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-28T03:00:22Z",
+   "url": "https://www.youtube.com/watch?v=Mj8yDVJ9h-g"
+  },
   {
    "type": "live",
    "group": "bts",
@@ -668,28 +690,6 @@
    "body_en": "Jingle Bell NA🪽❤️🎄️ #TWICE #트와이스 #NAYEON #나연 (YouTube)",
    "when": "2026-12-25T03:00:33Z",
    "url": "https://www.youtube.com/watch?v=11ilX_48SCo"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "함께 보내고 싶어 this Christmas..💝 #LNGSHOT #Next2U (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "함께 보내고 싶어 this Christmas..💝 #LNGSHOT #Next2U (YouTube)",
-   "when": "2026-12-25T03:00:23Z",
-   "url": "https://www.youtube.com/watch?v=4MHSeJ22rpI"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "Stray Kids \"Irreplaceable\" M/V MAKING FILM (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "Stray Kids \"Irreplaceable\" M/V MAKING FILM (YouTube)",
-   "when": "2026-12-25T02:59:57Z",
-   "url": "https://www.youtube.com/watch?v=-xNovbXm-RE"
   }
  ]
 }
