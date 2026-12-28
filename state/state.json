@@ -1,17 +1,5 @@
 {
  "sent": {
-  "news:cb2b13f0320e4669|feed": "2026-11-13T09:01:06Z",
-  "news:bf9f4a625a7e5b1c|feed": "2026-11-13T10:16:50Z",
-  "news:bf9f4a625a7e5b1c|ntfy": "2026-11-13T10:16:50Z",
-  "news:bf9f4a625a7e5b1c|pub:radarkpop-skz-news": "2026-11-13T10:16:50Z",
-  "news:bf9f4a625a7e5b1c|foro": "2026-11-13T10:16:50Z",
-  "news:af02342024848869|feed": "2026-11-13T10:46:44Z",
-  "news:0b72494ef97e08ea|feed": "2026-11-13T12:01:14Z",
-  "news:2728894529d69c6c|feed": "2026-11-13T12:17:00Z",
-  "news:a8095bab91588aa2|feed": "2026-11-13T13:01:29Z",
-  "news:5828a8cf4adfdff6|feed": "2026-11-13T13:46:07Z",
-  "news:e678d3a794064f30|feed": "2026-11-13T14:16:57Z",
-  "news:385c10876f7a8d26|feed": "2026-11-13T14:16:57Z",
   "news:3c6afa228908e675|feed": "2026-11-13T19:46:03Z",
   "news:3c6afa228908e675|ntfy": "2026-11-13T19:46:03Z",
   "news:3c6afa228908e675|pub:radarkpop-bts-news": "2026-11-13T19:46:03Z",
@@ -2508,7 +2496,40 @@
   "news:49010ca1be6dace2|pub:radarkpop-bts-news": "2026-12-28T01:22:28Z",
   "news:49010ca1be6dace2|foro": "2026-12-28T01:22:28Z",
   "news:0862a9e82c39a1b1|feed": "2026-12-28T08:28:36Z",
-  "news:a1905c4fdf2987d1|feed": "2026-12-28T08:28:36Z"
+  "news:a1905c4fdf2987d1|feed": "2026-12-28T08:28:36Z",
+  "bday:twice:sana:2026|feed": "2026-12-28T19:28:34Z",
+  "bday:twice:sana:2026|ntfy": "2026-12-28T19:28:34Z",
+  "bday:twice:sana:2026|pub:radarkpop-twice-members": "2026-12-28T19:28:34Z",
+  "bday:twice:sana:2026|foro": "2026-12-28T19:28:34Z",
+  "weekly:2026-53|feed": "2026-12-28T19:28:34Z",
+  "weekly:2026-53|ntfy": "2026-12-28T19:28:34Z",
+  "weekly:2026-53|pub:radarkpop-semana": "2026-12-28T19:28:34Z",
+  "weekly:2026-53|foro": "2026-12-28T19:28:34Z",
+  "news:5423ee5c717284db|feed": "2026-12-28T19:28:34Z",
+  "news:5423ee5c717284db|ntfy": "2026-12-28T19:28:34Z",
+  "news:5423ee5c717284db|pub:radarkpop-bts-news": "2026-12-28T19:28:34Z",
+  "news:5423ee5c717284db|foro": "2026-12-28T19:28:34Z",
+  "news:efcabefd7c647cf5|feed": "2026-12-28T19:28:34Z",
+  "news:efcabefd7c647cf5|ntfy": "2026-12-28T19:28:34Z",
+  "news:efcabefd7c647cf5|pub:radarkpop-bts-news": "2026-12-28T19:28:34Z",
+  "news:efcabefd7c647cf5|foro": "2026-12-28T19:28:34Z",
+  "news:b4125aafeb21209c|feed": "2026-12-28T19:28:34Z",
+  "news:b4125aafeb21209c|ntfy": "2026-12-28T19:28:34Z",
+  "news:b4125aafeb21209c|pub:radarkpop-bts-news": "2026-12-28T19:28:34Z",
+  "news:b4125aafeb21209c|foro": "2026-12-28T19:28:34Z",
+  "news:f833079428d6c08b|feed": "2026-12-28T19:28:34Z",
+  "news:f833079428d6c08b|ntfy": "2026-12-28T19:28:34Z",
+  "news:f833079428d6c08b|pub:radarkpop-enhypen-news": "2026-12-28T19:28:34Z",
+  "news:f833079428d6c08b|foro": "2026-12-28T19:28:34Z",
+  "news:c219b29a34ee2d7d|feed": "2026-12-28T19:28:34Z",
+  "news:05aed38f8b7fa1be|feed": "2026-12-28T19:28:34Z",
+  "news:7073f9b20a844d83|feed": "2026-12-28T19:28:34Z",
+  "news:6a17789d77a79d52|feed": "2026-12-28T19:28:34Z",
+  "news:9e5184d1b2d5f7e6|feed": "2026-12-28T19:28:34Z",
+  "news:03e97fb0600e9967|feed": "2026-12-28T19:28:34Z",
+  "news:01f163b4cda376a4|feed": "2026-12-28T19:28:34Z",
+  "news:4cbdf2266ccf68d2|feed": "2026-12-28T19:28:34Z",
+  "news:8cea232360a2ad77|feed": "2026-12-28T19:28:34Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3780,8 +3801,6 @@
   }
  },
  "news_seen": [
-  "c81f272796dc7744",
-  "c82f4f959182188d",
   "c8361c3eb56669c0",
   "c83c3e3cdebe8430",
   "c84919f23638a682",
@@ -4357,6 +4376,7 @@
   "ef5b4ad702a7ab39",
   "ef8a04922b8cb598",
   "ef8b90607c7d8228",
+  "efcabefd7c647cf5",
   "efe598dd236e82a1",
   "eff131f8d24f399b",
   "eff6ab4f2e056ba2",
@@ -4464,6 +4484,7 @@
   "f7f27755962b402b",
   "f80a7496563905ba",
   "f80e981218c68d6c",
+  "f833079428d6c08b",
   "f83f8103d109a29d",
   "f84d45fd8ec2408b",
   "f84ec36f31408834",
@@ -4582,52 +4603,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "skz",
-   "w": [
-    "fans",
-    "podran",
-    "revivir",
-    "sala",
-    "tour",
-    "ultimo"
-   ],
-   "t": "2026-12-26T15:28:40Z"
-  },
-  {
-   "g": "cortis",
-   "w": [
-    "algunas",
-    "celsius",
-    "debajo",
-    "descendieran",
-    "frente",
-    "frio",
-    "fuerte",
-    "grados",
-    "llego",
-    "nochebuena",
-    "provocando",
-    "temperaturas",
-    "zonas"
-   ],
-   "t": "2026-12-26T15:28:40Z"
-  },
-  {
-   "g": "ateez",
-   "w": [
-    "conciertos",
-    "confirma",
-    "crece",
-    "dos",
-    "expectativa",
-    "gira",
-    "historicos",
-    "japon",
-    "sudamerica"
-   ],
-   "t": "2026-12-26T15:28:40Z"
-  },
   {
    "g": "bts",
    "w": [
@@ -4750,6 +4725,60 @@
     "tokyo"
    ],
    "t": "2026-12-28T01:20:35Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2026",
+    "bad",
+    "bunny",
+    "cuales",
+    "dinero",
+    "fueron",
+    "giras",
+    "recaudaron"
+   ],
+   "t": "2026-12-28T19:28:23Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "acoso",
+    "acuerdo",
+    "big",
+    "durante",
+    "gira",
+    "habra",
+    "hit",
+    "indulgencia",
+    "internacional",
+    "oficial",
+    "victimas"
+   ],
+   "t": "2026-12-28T19:28:23Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2027",
+    "cdmx",
+    "concierto",
+    "gratis",
+    "ofrecera",
+    "zocalo"
+   ],
+   "t": "2026-12-28T19:28:23Z"
+  },
+  {
+   "g": "enhypen",
+   "w": [
+    "2026",
+    "blood",
+    "saga",
+    "tour",
+    "world"
+   ],
+   "t": "2026-12-28T19:28:23Z"
   }
  ],
  "discord_threads": {

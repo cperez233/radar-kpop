@@ -58,11 +58,11 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-23T17:37:43Z",
- "last_run": "2026-12-28T08:17:30Z",
+ "last_run": "2026-12-28T19:21:07Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-12-27T16:33:35Z",
-   "revid": 1393546960,
+   "fetched": "2026-12-28T19:21:07Z",
+   "revid": 1393668602,
    "rows": [
     {
      "cancelled": false,
@@ -356,8 +356,8 @@
    "title": "Arirang World Tour"
   },
   "Cortis": {
-   "fetched": "2026-12-26T08:42:52Z",
-   "revid": 1393350877,
+   "fetched": "2026-12-28T19:21:07Z",
+   "revid": 1393689316,
    "rows": [],
    "title": "Cortis"
   },
