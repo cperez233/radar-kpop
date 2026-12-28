@@ -1,25 +1,5 @@
 {
  "sent": {
-  "official:twice:comeback:2026-11-13|feed": "2026-11-13T00:02:42Z",
-  "official:twice:comeback:2026-11-13|ntfy": "2026-11-13T00:02:42Z",
-  "official:twice:comeback:2026-11-13|pub:radarkpop-twice-music": "2026-11-13T00:02:42Z",
-  "official:twice:comeback:2026-11-13|foro": "2026-11-13T00:02:42Z",
-  "official:lngshot:comeback:2026-11-13|feed": "2026-11-13T00:02:42Z",
-  "official:lngshot:comeback:2026-11-13|ntfy": "2026-11-13T00:02:42Z",
-  "official:lngshot:comeback:2026-11-13|pub:radarkpop-lngshot-music": "2026-11-13T00:02:42Z",
-  "official:lngshot:comeback:2026-11-13|foro": "2026-11-13T00:02:42Z",
-  "official:cortis:tour:2026-11-13|feed": "2026-11-13T00:02:42Z",
-  "official:cortis:tour:2026-11-13|ntfy": "2026-11-13T00:02:42Z",
-  "official:cortis:tour:2026-11-13|pub:radarkpop-cortis-shows": "2026-11-13T00:02:42Z",
-  "official:cortis:tour:2026-11-13|foro": "2026-11-13T00:02:42Z",
-  "official:cortis:comeback:2026-11-13|feed": "2026-11-13T00:02:42Z",
-  "official:cortis:comeback:2026-11-13|ntfy": "2026-11-13T00:02:42Z",
-  "official:cortis:comeback:2026-11-13|pub:radarkpop-cortis-music": "2026-11-13T00:02:42Z",
-  "official:cortis:comeback:2026-11-13|foro": "2026-11-13T00:02:42Z",
-  "official:ateez:comeback:2026-11-13|feed": "2026-11-13T00:02:42Z",
-  "official:ateez:comeback:2026-11-13|ntfy": "2026-11-13T00:02:42Z",
-  "official:ateez:comeback:2026-11-13|pub:radarkpop-ateez-music": "2026-11-13T00:02:42Z",
-  "official:ateez:comeback:2026-11-13|foro": "2026-11-13T00:02:42Z",
   "news:e033a5889e71c195|feed": "2026-11-13T05:31:05Z",
   "news:2f2af83c3a3b7420|feed": "2026-11-13T06:01:08Z",
   "news:ccf6010c6bd7c673|feed": "2026-11-13T07:31:08Z",
@@ -2525,7 +2505,11 @@
   "next:enhypen:enh-20261227-nagoya|foro": "2026-12-27T16:46:54Z",
   "news:d3545f32fa212bdb|feed": "2026-12-27T16:46:54Z",
   "news:7af6bcb2655ac0dd|feed": "2026-12-27T16:46:54Z",
-  "news:b842206922fb495f|feed": "2026-12-27T16:46:54Z"
+  "news:b842206922fb495f|feed": "2026-12-27T16:46:54Z",
+  "news:49010ca1be6dace2|feed": "2026-12-28T01:22:28Z",
+  "news:49010ca1be6dace2|ntfy": "2026-12-28T01:22:28Z",
+  "news:49010ca1be6dace2|pub:radarkpop-bts-news": "2026-12-28T01:22:28Z",
+  "news:49010ca1be6dace2|foro": "2026-12-28T01:22:28Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4602,51 +4586,6 @@
   {
    "g": "bts",
    "w": [
-    "arirang",
-    "cines",
-    "jakarta",
-    "mallorca",
-    "tour",
-    "world"
-   ],
-   "t": "2026-12-25T22:00:52Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "asi",
-    "cdmx",
-    "centro",
-    "ciudad",
-    "claudia",
-    "conciertos",
-    "llego",
-    "lomasvisto2026",
-    "milenio",
-    "nacional",
-    "palacio",
-    "presidenta",
-    "previo",
-    "reunirse",
-    "sheinbaum"
-   ],
-   "t": "2026-12-25T22:00:52Z"
-  },
-  {
-   "g": "ateez",
-   "w": [
-    "2027",
-    "concierto",
-    "debuta",
-    "dome",
-    "mayo",
-    "tokyo"
-   ],
-   "t": "2026-12-25T22:00:52Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "aires",
     "arirang",
     "buenos",
@@ -4812,6 +4751,50 @@
     "vuelo"
    ],
    "t": "2026-12-27T21:12:50Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "arirang",
+    "cines",
+    "jakarta",
+    "mallorca",
+    "tour",
+    "world"
+   ],
+   "t": "2026-12-28T01:20:35Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "asi",
+    "cdmx",
+    "centro",
+    "ciudad",
+    "claudia",
+    "conciertos",
+    "llego",
+    "lomasvisto2026",
+    "nacional",
+    "palacio",
+    "presidenta",
+    "previo",
+    "reunirse",
+    "sheinbaum"
+   ],
+   "t": "2026-12-28T01:20:35Z"
+  },
+  {
+   "g": "ateez",
+   "w": [
+    "2027",
+    "concierto",
+    "debuta",
+    "dome",
+    "mayo",
+    "tokyo"
+   ],
+   "t": "2026-12-28T01:20:35Z"
   }
  ],
  "discord_threads": {

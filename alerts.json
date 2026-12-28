@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T16:44:42Z",
+ "updated_at": "2026-12-28T01:20:35Z",
  "alerts": [
   {
    "type": "live",
@@ -251,6 +251,17 @@
    "body_en": "Seungmin SONG by 2 S#3 - 일종의 고백 (YouTube)",
    "when": "2026-12-26T10:59:57Z",
    "url": "https://www.youtube.com/watch?v=3pacgbHPLuI"
+  },
+  {
+   "type": "arrival",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Llegada reportada: BTS",
+   "body": "#LoMásVisto2026 | 🔴 Así llegó BTS al centro de la CdMx para reunirse con la presidenta Claudia Sheinbaum en Palacio Nacional, previo a sus … (Google Noticias). Lo reporta la prensa, no es confirmación oficial.",
+   "title_en": "Reported arrival: BTS",
+   "body_en": "#LoMásVisto2026 | 🔴 Así llegó BTS al centro de la CdMx para reunirse con la presidenta Claudia Sheinbaum en Palacio Nacional, previo a sus … (Google Noticias). Reported by the press, not an official confirmation.",
+   "when": "2026-12-26T09:11:13Z",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVzl1MmU0SUJ5bXJPYmdpcWhKNTVzc1lHZkotbWtLWnBCOHl6YVBLRHJZbnJIZGtqQUZVcTR1ci1vR0dtbDdkTmk5ME8yYTgtQndIYzd6RmlyemhUd1FRSVVCRHhDVHdTcy0zejV3SjRYMTd6N3N4SEpyc2lmTG51WnljT3I5U21GZFl6aG0wbk5Dcmt2OG5nbnRJQWZxUGI0V25UdzhqMnRsSkNjTDBMMzVRMmQtZWMxWFh0NGR0UlZSUm5LNDFIaV9KLU53c0VJWEZucW1GU29CWFB1cXpLazVSaUJLXzl0UUQ4QjhBRQ?oc=5"
   },
   {
    "type": "live",
@@ -679,17 +690,6 @@
    "body_en": "Stray Kids \"Irreplaceable\" M/V MAKING FILM (YouTube)",
    "when": "2026-12-25T02:59:57Z",
    "url": "https://www.youtube.com/watch?v=-xNovbXm-RE"
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "ATEEZ(에이티즈) 홍중 - ‘NOTHING LEFT’ Official Audio (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "ATEEZ(에이티즈) 홍중 - ‘NOTHING LEFT’ Official Audio (YouTube)",
-   "when": "2026-12-25T02:59:50Z",
-   "url": "https://www.youtube.com/watch?v=JYsuIfz0Qis"
   }
  ]
 }
