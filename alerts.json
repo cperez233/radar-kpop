@@ -1,6 +1,108 @@
 {
- "updated_at": "2026-12-29T02:43:04Z",
+ "updated_at": "2026-12-29T10:12:16Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Nuevo video: TWICE",
+   "body": "💜 HAPPY SANA DAY 💜 (YouTube)",
+   "title_en": "New video: TWICE",
+   "body_en": "💜 HAPPY SANA DAY 💜 (YouTube)",
+   "when": "2026-12-29T10:00:39Z",
+   "url": "https://www.youtube.com/watch?v=2c8Go8-xHM0"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "me inside vs. me outside #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "me inside vs. me outside #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
+   "when": "2026-12-29T10:00:34Z",
+   "url": "https://www.youtube.com/watch?v=NOMIKkitYv4"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "[HOSHI TAMTAM] 멤버들이랑 라멘 냠🍜 | 라떼 산책 모음.zip🐶🐾 | 호랑이의 시선 (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "[HOSHI TAMTAM] 멤버들이랑 라멘 냠🍜 | 라떼 산책 모음.zip🐶🐾 | 호랑이의 시선 (YouTube)",
+   "when": "2026-12-29T09:14:55Z",
+   "url": "https://www.youtube.com/watch?v=tzZydnR0NAc"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "𝗮𝘆𝘆𝘆 𝗪𝗢𝗢𝗝𝗜𝗡 𝗴𝗿𝗮𝗱𝘂𝗮𝘁𝗲𝗱🎓 #LNGSHOT (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "𝗮𝘆𝘆𝘆 𝗪𝗢𝗢𝗝𝗜𝗡 𝗴𝗿𝗮𝗱𝘂𝗮𝘁𝗲𝗱🎓 #LNGSHOT (YouTube)",
+   "when": "2026-12-29T09:00:37Z",
+   "url": "https://www.youtube.com/watch?v=IORY_vC4HdU"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "여기 붙어라 #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "여기 붙어라 #CORTIS #코르티스 (YouTube)",
+   "when": "2026-12-29T09:00:03Z",
+   "url": "https://www.youtube.com/watch?v=GMoJRq_ZUDA"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "지나갈게요~ #JUNGWON #SUNOO #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "지나갈게요~ #JUNGWON #SUNOO #ENHYPEN (YouTube)",
+   "when": "2026-12-29T07:24:04Z",
+   "url": "https://www.youtube.com/watch?v=6MBBrl0_F0k"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "거북이 왈 토끼 왈 #StrayKids #스트레이키즈 #리노 #LeeKnow #아이엔 #I_N #YouMakeStrayKidsStay (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "거북이 왈 토끼 왈 #StrayKids #스트레이키즈 #리노 #LeeKnow #아이엔 #I_N #YouMakeStrayKidsStay (YouTube)",
+   "when": "2026-12-29T06:00:37Z",
+   "url": "https://www.youtube.com/watch?v=5MigXpFAEyU"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "#한로로 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @hanroro6055 (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "#한로로 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @hanroro6055 (YouTube)",
+   "when": "2026-12-29T04:00:13Z",
+   "url": "https://www.youtube.com/watch?v=aSYoEuWTqqc"
+  },
+  {
+   "type": "tour",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Gira: SEVENTEEN",
+   "body": "Pósters de la película Seventeen World Tour [Right Here] in Japan: Live Viewing, 2024 en el portal Kinoafisha - kinoafisha.info (Google Noticias)",
+   "title_en": "Tour: SEVENTEEN",
+   "body_en": "Posters for the movie Seventeen World Tour [Right Here] in Japan: Live Viewing, 2024 on the Kinoafisha portal - kinoafisha.info (Google News)",
+   "when": "2026-12-28T22:19:03Z",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zdF9HeDA1dnROZmhDSklZdUhWRUl5bjI3emNPLWV6N01mbGo5MnpYWXZrYm12LXBqQ0pNeFhYeHhPazhJSFJkSU5Bc28yaWw4WnpGeGxtRHFIQ0ROcU1NeTBLX3M?oc=5",
+   "src_lang": "es",
+   "body_orig": "Pósters de la película Seventeen World Tour [Right Here] in Japan: Live Viewing, 2024 en el portal Kinoafisha - kinoafisha.info (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "tour",
    "group": "bts",
@@ -591,108 +693,6 @@
    "body_en": "𝓗𝓪𝓹𝓹𝔂 𝓗𝓸𝓵𝓲𝓭𝓪𝔂𝓼🎄✨ #ENHYPEN (YouTube)",
    "when": "2026-12-25T14:03:59Z",
    "url": "https://www.youtube.com/watch?v=27swEaDzjIQ"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "작은 미소 하나만 주면 돼 #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "작은 미소 하나만 주면 돼 #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-25T14:01:36Z",
-   "url": "https://www.youtube.com/watch?v=tAyDnh9FLG0"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "put your hands up come on #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "put your hands up come on #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-25T14:00:26Z",
-   "url": "https://www.youtube.com/watch?v=zcfEhxX7WSI"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "☃️❄️ #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "☃️❄️ #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
-   "when": "2026-12-25T13:00:18Z",
-   "url": "https://www.youtube.com/watch?v=E8cDvnxtONw"
-  },
-  {
-   "type": "tour",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Gira: Stray Kids",
-   "body": "Los fans de Stray Kids podrán revivir su último tour en Sala 88 - Radio Facundo Quiroga (Google Noticias)",
-   "title_en": "Tour: Stray Kids",
-   "body_en": "Stray Kids fans will be able to relive their last tour at Sala 88 - Radio Facundo Quiroga (Google News)",
-   "when": "2026-12-25T12:00:37Z",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR0F1QVZvYXpja0hlZElQZnNIeGFZdUZlRjUxTEdGb1VLcjZjZU9TTHI2SW9kUUxhaFRiZDJ4SV9QbE9uQWRudTEwZ0tDOUxsbzNwcktMazJQN00wQ0luSVhTUzJ1UzYtcGxrR3VRSDVQUFhyTFNPZ2hkakIyaWJTVk9KTEJiUld6bEROay0xeGxmSVFjR1E?oc=5",
-   "src_lang": "es",
-   "body_orig": "Los fans de Stray Kids podrán revivir su último tour en Sala 88 - Radio Facundo Quiroga (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Nuevo video: BTS",
-   "body": "끝날 때까지 끝난 게 아니야 #BTS #방탄소년단 #RunBTS #달려라방탄 #달방 (YouTube)",
-   "title_en": "New video: BTS",
-   "body_en": "끝날 때까지 끝난 게 아니야 #BTS #방탄소년단 #RunBTS #달려라방탄 #달방 (YouTube)",
-   "when": "2026-12-25T11:01:20Z",
-   "url": "https://www.youtube.com/watch?v=9KFG2XIU7ok"
-  },
-  {
-   "type": "video",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Nuevo video: BTS",
-   "body": "이게 어려워? #BTS #방탄소년단 #RunBTS #달려라방탄 #달방 (YouTube)",
-   "title_en": "New video: BTS",
-   "body_en": "이게 어려워? #BTS #방탄소년단 #RunBTS #달려라방탄 #달방 (YouTube)",
-   "when": "2026-12-25T11:01:17Z",
-   "url": "https://www.youtube.com/watch?v=6ZzwGu8CUxA"
-  },
-  {
-   "type": "video",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Nuevo video: BTS",
-   "body": "누가 왕이 될 상인가? #BTS #방탄소년단 #RunBTS #달려라방탄 #달방 (YouTube)",
-   "title_en": "New video: BTS",
-   "body_en": "누가 왕이 될 상인가? #BTS #방탄소년단 #RunBTS #달려라방탄 #달방 (YouTube)",
-   "when": "2026-12-25T11:01:09Z",
-   "url": "https://www.youtube.com/watch?v=qZUPGyL05cg"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "세븐틴 특: 멜로디 넣어서 말함 #정답행 #EP6 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "세븐틴 특: 멜로디 넣어서 말함 #정답행 #EP6 (YouTube)",
-   "when": "2026-12-25T10:59:53Z",
-   "url": "https://www.youtube.com/watch?v=WJAoiB-j1o8"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "⛄🧛🐺✨ #SUNOO #TAKI #ENHYPEN #andTEAM (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "⛄🧛🐺✨ #SUNOO #TAKI #ENHYPEN #andTEAM (YouTube)",
-   "when": "2026-12-25T10:37:02Z",
-   "url": "https://www.youtube.com/watch?v=qtXXkkzotRA"
   }
  ]
 }

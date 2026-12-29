@@ -1,21 +1,5 @@
 {
  "sent": {
-  "news:019a88f42c168d2f|feed": "2026-11-14T03:01:08Z",
-  "official:seventeen:comeback:2026-11-14|feed": "2026-11-14T04:01:06Z",
-  "official:seventeen:comeback:2026-11-14|ntfy": "2026-11-14T04:01:06Z",
-  "official:seventeen:comeback:2026-11-14|pub:radarkpop-seventeen-music": "2026-11-14T04:01:06Z",
-  "official:seventeen:comeback:2026-11-14|foro": "2026-11-14T04:01:06Z",
-  "news:51c1a28759050e33|feed": "2026-11-14T04:01:06Z",
-  "news:25c16265b4b0b1ed|feed": "2026-11-14T04:46:16Z",
-  "news:8f1846702981c6d6|feed": "2026-11-14T05:46:06Z",
-  "news:150f43c69cd5d559|feed": "2026-11-14T06:46:08Z",
-  "news:e627becdcae8b661|feed": "2026-11-14T07:45:58Z",
-  "news:542546e790d8a17d|feed": "2026-11-14T08:31:02Z",
-  "news:89c52dd871b4a5b8|feed": "2026-11-14T08:31:02Z",
-  "news:ab946b9a3bc06950|feed": "2026-11-14T08:45:58Z",
-  "news:79df81d33a41d780|feed": "2026-11-14T09:01:03Z",
-  "news:cb9aee1abb461146|feed": "2026-11-14T09:46:07Z",
-  "news:ce3219c4c24782d6|feed": "2026-11-14T10:00:59Z",
   "news:87ce50f6ba9d5271|feed": "2026-11-14T10:31:02Z",
   "news:b66f1d67692b650a|feed": "2026-11-14T12:01:04Z",
   "news:32ca7afa1fe70cc0|feed": "2026-11-14T13:01:08Z",
@@ -2504,7 +2488,19 @@
   "news:79766c875ce5b5ad|feed": "2026-12-29T02:45:54Z",
   "news:79766c875ce5b5ad|ntfy": "2026-12-29T02:45:54Z",
   "news:79766c875ce5b5ad|pub:radarkpop-bts-news": "2026-12-29T02:45:54Z",
-  "news:79766c875ce5b5ad|foro": "2026-12-29T02:45:54Z"
+  "news:79766c875ce5b5ad|foro": "2026-12-29T02:45:54Z",
+  "news:2c6d9eb83757695e|feed": "2026-12-29T10:14:08Z",
+  "news:2c6d9eb83757695e|ntfy": "2026-12-29T10:14:08Z",
+  "news:2c6d9eb83757695e|pub:radarkpop-seventeen-news": "2026-12-29T10:14:08Z",
+  "news:2c6d9eb83757695e|foro": "2026-12-29T10:14:08Z",
+  "news:41097ae0f1c3d4bf|feed": "2026-12-29T10:14:08Z",
+  "news:f0c686652609b079|feed": "2026-12-29T10:14:08Z",
+  "news:7ac47dd19c1787f6|feed": "2026-12-29T10:14:08Z",
+  "news:9e451eb9a9af32d5|feed": "2026-12-29T10:14:08Z",
+  "news:73b770011ee8ecab|feed": "2026-12-29T10:14:08Z",
+  "news:d6aa565fb3fb6abb|feed": "2026-12-29T10:14:08Z",
+  "news:4a191da5918d452f|feed": "2026-12-29T10:14:08Z",
+  "news:fba49402d2cb32f3|feed": "2026-12-29T10:14:08Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3776,9 +3772,6 @@
   }
  },
  "news_seen": [
-  "c83c3e3cdebe8430",
-  "c84919f23638a682",
-  "c84eb31d464d83a9",
   "c8504f0089076181",
   "c89dc21f4d10cc73",
   "c8a5b7edba2ce17f",
@@ -4001,6 +3994,7 @@
   "d633e3e35085a60e",
   "d64d8cea243f3b5f",
   "d6521d0a02820edb",
+  "d6aa565fb3fb6abb",
   "d6af5300a54d14ed",
   "d6af9298097706d6",
   "d6c1126cc8d452a7",
@@ -4366,6 +4360,7 @@
   "f097256bbb22d17a",
   "f0ab0e8eabdc712a",
   "f0b7cb58dc7d09dd",
+  "f0c686652609b079",
   "f0dbdddf4c164480",
   "f0f047606daeb731",
   "f0f1b0d72c870775",
@@ -4509,6 +4504,7 @@
   "fb8e2780b7489f07",
   "fb97e0af3130bd8d",
   "fba105bceafbd56e",
+  "fba49402d2cb32f3",
   "fbb2b6cf76b54310",
   "fbb39c622d8d0a14",
   "fbc1729237b6762c",
@@ -4578,54 +4574,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "blackpink",
-   "w": [
-    "album",
-    "blackpinks",
-    "blur",
-    "drops",
-    "first",
-    "jisoo",
-    "studio",
-    "teaser"
-   ],
-   "t": "2026-12-27T02:45:39Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "audaz",
-    "camiseta",
-    "concierto",
-    "eyes",
-    "jimin",
-    "primer",
-    "rasgada",
-    "recortada",
-    "tirantes",
-    "vestuario",
-    "yakarta"
-   ],
-   "t": "2026-12-27T09:37:19Z"
-  },
-  {
-   "g": "skz",
-   "w": [
-    "agenda",
-    "ano",
-    "bienvenida",
-    "bruno",
-    "conciertos",
-    "dar",
-    "hanroro",
-    "maroon",
-    "mars",
-    "nuevo",
-    "repleta"
-   ],
-   "t": "2026-12-27T09:37:19Z"
-  },
   {
    "g": "bts",
    "w": [
@@ -4755,6 +4703,41 @@
     "tiene"
    ],
    "t": "2026-12-29T02:43:04Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "audaz",
+    "camiseta",
+    "concierto",
+    "eyes",
+    "jimin",
+    "primer",
+    "rasgada",
+    "recortada",
+    "tirantes",
+    "vestuario",
+    "yakarta"
+   ],
+   "t": "2026-12-29T10:12:16Z"
+  },
+  {
+   "g": "seventeen",
+   "w": [
+    "2024",
+    "here",
+    "japan",
+    "kinoafisha",
+    "live",
+    "pelicula",
+    "portal",
+    "posters",
+    "right",
+    "tour",
+    "viewing",
+    "world"
+   ],
+   "t": "2026-12-29T10:12:16Z"
   }
  ],
  "discord_threads": {
