@@ -1,28 +1,5 @@
 {
  "sent": {
-  "news:87ce50f6ba9d5271|feed": "2026-11-14T10:31:02Z",
-  "news:b66f1d67692b650a|feed": "2026-11-14T12:01:04Z",
-  "news:32ca7afa1fe70cc0|feed": "2026-11-14T13:01:08Z",
-  "news:2cc74604c8de9413|feed": "2026-11-14T13:01:08Z",
-  "news:37b36ac259e581e4|feed": "2026-11-14T13:17:07Z",
-  "news:37b36ac259e581e4|ntfy": "2026-11-14T13:17:07Z",
-  "news:37b36ac259e581e4|pub:radarkpop-skz-news": "2026-11-14T13:17:07Z",
-  "news:37b36ac259e581e4|foro": "2026-11-14T13:17:07Z",
-  "next:twice:twice-auto-20261114-manila|feed": "2026-11-14T14:01:21Z",
-  "next:twice:twice-auto-20261114-manila|ntfy": "2026-11-14T14:01:21Z",
-  "next:twice:twice-auto-20261114-manila|pub:radarkpop-twice-shows": "2026-11-14T14:01:21Z",
-  "next:twice:twice-auto-20261114-manila|foro": "2026-11-14T14:01:21Z",
-  "news:992879b859ee1fbf|feed": "2026-11-14T14:01:21Z",
-  "news:cfeb5710bacb291f|feed": "2026-11-14T14:16:41Z",
-  "bday:enhypen:jake:2026|feed": "2026-11-14T15:01:04Z",
-  "bday:enhypen:jake:2026|ntfy": "2026-11-14T15:01:04Z",
-  "bday:enhypen:jake:2026|pub:radarkpop-enhypen-members": "2026-11-14T15:01:04Z",
-  "bday:enhypen:jake:2026|foro": "2026-11-14T15:01:04Z",
-  "news:4875d352c828fd5f|feed": "2026-11-14T15:01:04Z",
-  "news:36eced61e29d774e|feed": "2026-11-14T16:01:07Z",
-  "news:36eced61e29d774e|ntfy": "2026-11-14T16:01:07Z",
-  "news:36eced61e29d774e|pub:radarkpop-skz-news": "2026-11-14T16:01:07Z",
-  "news:36eced61e29d774e|foro": "2026-11-14T16:01:07Z",
   "official:twice:comeback:2026-11-15|feed": "2026-11-15T00:01:02Z",
   "official:twice:comeback:2026-11-15|ntfy": "2026-11-15T00:01:02Z",
   "official:twice:comeback:2026-11-15|pub:radarkpop-twice-music": "2026-11-15T00:01:02Z",
@@ -2500,7 +2477,30 @@
   "news:73b770011ee8ecab|feed": "2026-12-29T10:14:08Z",
   "news:d6aa565fb3fb6abb|feed": "2026-12-29T10:14:08Z",
   "news:4a191da5918d452f|feed": "2026-12-29T10:14:08Z",
-  "news:fba49402d2cb32f3|feed": "2026-12-29T10:14:08Z"
+  "news:fba49402d2cb32f3|feed": "2026-12-29T10:14:08Z",
+  "next:bts:bts-wiki-20261229-yakarta|feed": "2026-12-29T18:11:04Z",
+  "next:bts:bts-wiki-20261229-yakarta|ntfy": "2026-12-29T18:11:04Z",
+  "next:bts:bts-wiki-20261229-yakarta|pub:radarkpop-bts-shows": "2026-12-29T18:11:04Z",
+  "next:bts:bts-wiki-20261229-yakarta|foro": "2026-12-29T18:11:04Z",
+  "bday:bts:v:2026|feed": "2026-12-29T18:11:04Z",
+  "bday:bts:v:2026|ntfy": "2026-12-29T18:11:04Z",
+  "bday:bts:v:2026|pub:radarkpop-bts-members": "2026-12-29T18:11:04Z",
+  "bday:bts:v:2026|foro": "2026-12-29T18:11:04Z",
+  "bday:seventeen:joshua:2026|feed": "2026-12-29T18:11:04Z",
+  "bday:seventeen:joshua:2026|ntfy": "2026-12-29T18:11:04Z",
+  "bday:seventeen:joshua:2026|pub:radarkpop-seventeen-members": "2026-12-29T18:11:04Z",
+  "bday:seventeen:joshua:2026|foro": "2026-12-29T18:11:04Z",
+  "news:9a56e6cedc3f04e1|feed": "2026-12-29T18:11:04Z",
+  "news:9a56e6cedc3f04e1|ntfy": "2026-12-29T18:11:04Z",
+  "news:9a56e6cedc3f04e1|pub:radarkpop-bts-news": "2026-12-29T18:11:04Z",
+  "news:9a56e6cedc3f04e1|foro": "2026-12-29T18:11:04Z",
+  "news:46c0d1d2ad51f3be|feed": "2026-12-29T18:11:04Z",
+  "news:a057742270755329|feed": "2026-12-29T18:11:04Z",
+  "news:95880f2e484c7b79|feed": "2026-12-29T18:11:04Z",
+  "news:f8607fcfa0caa04d|feed": "2026-12-29T18:11:04Z",
+  "news:69c4df675ca3f3cf|feed": "2026-12-29T18:11:04Z",
+  "news:5c610577bce307db|feed": "2026-12-29T18:11:04Z",
+  "news:a7a14d1defad1c46|feed": "2026-12-29T18:11:04Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3772,7 +3772,6 @@
   }
  },
  "news_seen": [
-  "c8504f0089076181",
   "c89dc21f4d10cc73",
   "c8a5b7edba2ce17f",
   "c8a8f7ca48d623a9",
@@ -4459,6 +4458,7 @@
   "f84d45fd8ec2408b",
   "f84ec36f31408834",
   "f8600d608481dc76",
+  "f8607fcfa0caa04d",
   "f87581a812864e84",
   "f8965b89383edab9",
   "f8bd057a6b663c21",
@@ -4738,6 +4738,20 @@
     "world"
    ],
    "t": "2026-12-29T10:12:16Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "army",
+    "cine",
+    "concierto",
+    "historias",
+    "salvo",
+    "tambien",
+    "vida",
+    "vivieron"
+   ],
+   "t": "2026-12-29T18:10:54Z"
   }
  ],
  "discord_threads": {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:34:44Z",
+  "updated_at": "2026-12-29T18:05:31Z",
   "source": "kworb.net (Spotify), YouTube Data API",
   "groups": {
     "bts": {
@@ -11,7 +11,7 @@
         "streams": 2406436496,
         "url": "https://open.spotify.com/track/5QDLhrAOJJdNAmCTJ8xMyW"
       },
-      "yt_subs": 86900000
+      "yt_subs": 87000000
     },
     "skz": {
       "listeners": 10453963,
@@ -27,10 +27,10 @@
     "twice": {
       "listeners": 14311353,
       "listeners_peak": 27003979,
-      "streams": 13230559817,
+      "streams": 13233881813,
       "top_song": {
         "title": "What is Love?",
-        "streams": 733603517,
+        "streams": 733980771,
         "url": "https://open.spotify.com/track/3zhbXKFjUDw40pTYyCgt1Y"
       },
       "yt_subs": 19600000
@@ -53,9 +53,9 @@
         "streams": 134306028,
         "url": "https://open.spotify.com/track/46V2ciN6F5bxjQWityNhkY"
       },
-      "listeners": 4986311,
+      "listeners": 4968283,
       "listeners_peak": 6085028,
-      "yt_subs": 2390000
+      "yt_subs": 2400000
     },
     "seventeen": {
       "streams": 8534691355,
@@ -82,10 +82,10 @@
     "newjeans": {
       "listeners": 14345625,
       "listeners_peak": 26786050,
-      "streams": 8167981540,
+      "streams": 8171405173,
       "top_song": {
         "title": "OMG",
-        "streams": 1008082405,
+        "streams": 1008384427,
         "url": "https://open.spotify.com/track/65FftemJ1DbbZ45DUfHJXE"
       },
       "yt_subs": 8780000
@@ -99,7 +99,7 @@
         "streams": 325053779,
         "url": "https://open.spotify.com/track/34YVCoqIm08nbsxFSPL0Uh"
       },
-      "yt_subs": 8650000
+      "yt_subs": 8670000
     },
     "ateez": {
       "listeners": 8012408,
@@ -110,7 +110,7 @@
         "streams": 207391470,
         "url": "https://open.spotify.com/track/5VGdz8LeTx2M8LHe9iUSQU"
       },
-      "yt_subs": 6120000
+      "yt_subs": 6130000
     }
   }
 }
