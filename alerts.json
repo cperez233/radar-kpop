@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T18:10:54Z",
+ "updated_at": "2026-12-29T23:50:30Z",
  "alerts": [
   {
    "type": "next_stop",
@@ -33,6 +33,20 @@
    "body_en": "Turning 31. Happy birthday, Joshua! 생일 축하해!",
    "when": "2026-12-29T18:10:54Z",
    "url": null
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS conquista 2026 y firma el año más exitoso de su historia con ARIRANG World Tour - El Grafico (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS conquers 2026 and signs the most successful year in its history with ARIRANG World Tour - El Grafico (Google News)",
+   "when": "2026-12-29T17:28:00Z",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY3RjY0FlLTB0U0pUaXdabmUzeVNqZHpZRDlrOWZ3NFpOUXBnUDdTbUpmVU9sRllQS0JpMldzemVqRm9PZjE3eHNxV2pPMGRYUS1xTGZwZmtvOUJQX3U0VXMwbVhiMzZpSG5ITkI0ajQwOHVHb1VNTU1KNmE1LTVYVmcwT3lWYUpCQ3lKLUcydXU4a0kwREpFd2UyUUFxcHlpUTBxd3owM1NyeWg1RnF1UkMtRU9uR1VCejlxWjdqMms1Xzhhb0R1Tm9yV0RaUQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS conquista 2026 y firma el año más exitoso de su historia con ARIRANG World Tour - El Grafico (Google Noticias)",
+   "auto": true
   },
   {
    "type": "tour",
@@ -679,17 +693,6 @@
    "body_en": "형 집에 가자 (YouTube)",
    "when": "2026-12-26T11:59:59Z",
    "url": "https://www.youtube.com/watch?v=EbpPUE-pDKc"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "Seungmin SONG by 2 S#3 - 일종의 고백 (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "Seungmin SONG by 2 S#3 - 일종의 고백 (YouTube)",
-   "when": "2026-12-26T10:59:57Z",
-   "url": "https://www.youtube.com/watch?v=3pacgbHPLuI"
   }
  ]
 }

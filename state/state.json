@@ -2500,7 +2500,11 @@
   "news:f8607fcfa0caa04d|feed": "2026-12-29T18:11:04Z",
   "news:69c4df675ca3f3cf|feed": "2026-12-29T18:11:04Z",
   "news:5c610577bce307db|feed": "2026-12-29T18:11:04Z",
-  "news:a7a14d1defad1c46|feed": "2026-12-29T18:11:04Z"
+  "news:a7a14d1defad1c46|feed": "2026-12-29T18:11:04Z",
+  "news:84f581202ded6548|feed": "2026-12-29T23:52:18Z",
+  "news:84f581202ded6548|ntfy": "2026-12-29T23:52:18Z",
+  "news:84f581202ded6548|pub:radarkpop-bts-news": "2026-12-29T23:52:18Z",
+  "news:84f581202ded6548|foro": "2026-12-29T23:52:18Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4577,26 +4581,6 @@
   {
    "g": "bts",
    "w": [
-    "acogida",
-    "agradecimiento",
-    "air",
-    "arirang",
-    "concierto",
-    "especial",
-    "expresa",
-    "eyes",
-    "indonesia",
-    "nacional",
-    "nivel",
-    "prepara",
-    "presidente",
-    "vuelo"
-   ],
-   "t": "2026-12-27T21:12:50Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "arirang",
     "cines",
     "jakarta",
@@ -4752,6 +4736,21 @@
     "vivieron"
    ],
    "t": "2026-12-29T18:10:54Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2026",
+    "ano",
+    "arirang",
+    "conquista",
+    "exitoso",
+    "firma",
+    "historia",
+    "tour",
+    "world"
+   ],
+   "t": "2026-12-29T23:50:30Z"
   }
  ],
  "discord_threads": {
