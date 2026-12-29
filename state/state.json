@@ -1,34 +1,5 @@
 {
  "sent": {
-  "news:3c6afa228908e675|feed": "2026-11-13T19:46:03Z",
-  "news:3c6afa228908e675|ntfy": "2026-11-13T19:46:03Z",
-  "news:3c6afa228908e675|pub:radarkpop-bts-news": "2026-11-13T19:46:03Z",
-  "news:3c6afa228908e675|foro": "2026-11-13T19:46:03Z",
-  "news:82fd62147b966d0e|feed": "2026-11-13T23:46:07Z",
-  "news:82fd62147b966d0e|ntfy": "2026-11-13T23:46:07Z",
-  "news:82fd62147b966d0e|pub:radarkpop-lngshot-news": "2026-11-13T23:46:07Z",
-  "news:82fd62147b966d0e|foro": "2026-11-13T23:46:07Z",
-  "today:twice:twice-auto-20261114-manila|feed": "2026-11-14T00:01:11Z",
-  "today:twice:twice-auto-20261114-manila|ntfy": "2026-11-14T00:01:11Z",
-  "today:twice:twice-auto-20261114-manila|pub:radarkpop-twice-shows": "2026-11-14T00:01:11Z",
-  "today:twice:twice-auto-20261114-manila|pub:radarkpop-pais-filipinas": "2026-11-14T00:01:11Z",
-  "today:twice:twice-auto-20261114-manila|foro": "2026-11-14T00:01:11Z",
-  "official:twice:comeback:2026-11-14|feed": "2026-11-14T00:01:11Z",
-  "official:twice:comeback:2026-11-14|ntfy": "2026-11-14T00:01:11Z",
-  "official:twice:comeback:2026-11-14|pub:radarkpop-twice-music": "2026-11-14T00:01:11Z",
-  "official:twice:comeback:2026-11-14|foro": "2026-11-14T00:01:11Z",
-  "official:cortis:tour:2026-11-14|feed": "2026-11-14T00:01:11Z",
-  "official:cortis:tour:2026-11-14|ntfy": "2026-11-14T00:01:11Z",
-  "official:cortis:tour:2026-11-14|pub:radarkpop-cortis-shows": "2026-11-14T00:01:11Z",
-  "official:cortis:tour:2026-11-14|foro": "2026-11-14T00:01:11Z",
-  "official:ateez:comeback:2026-11-14|feed": "2026-11-14T00:01:11Z",
-  "official:ateez:comeback:2026-11-14|ntfy": "2026-11-14T00:01:11Z",
-  "official:ateez:comeback:2026-11-14|pub:radarkpop-ateez-music": "2026-11-14T00:01:11Z",
-  "official:ateez:comeback:2026-11-14|foro": "2026-11-14T00:01:11Z",
-  "news:5ea951a62629a94c|feed": "2026-11-14T01:16:53Z",
-  "news:5ea951a62629a94c|ntfy": "2026-11-14T01:16:53Z",
-  "news:5ea951a62629a94c|pub:radarkpop-bts-news": "2026-11-14T01:16:53Z",
-  "news:5ea951a62629a94c|foro": "2026-11-14T01:16:53Z",
   "news:019a88f42c168d2f|feed": "2026-11-14T03:01:08Z",
   "official:seventeen:comeback:2026-11-14|feed": "2026-11-14T04:01:06Z",
   "official:seventeen:comeback:2026-11-14|ntfy": "2026-11-14T04:01:06Z",
@@ -2529,7 +2500,11 @@
   "news:03e97fb0600e9967|feed": "2026-12-28T19:28:34Z",
   "news:01f163b4cda376a4|feed": "2026-12-28T19:28:34Z",
   "news:4cbdf2266ccf68d2|feed": "2026-12-28T19:28:34Z",
-  "news:8cea232360a2ad77|feed": "2026-12-28T19:28:34Z"
+  "news:8cea232360a2ad77|feed": "2026-12-28T19:28:34Z",
+  "news:79766c875ce5b5ad|feed": "2026-12-29T02:45:54Z",
+  "news:79766c875ce5b5ad|ntfy": "2026-12-29T02:45:54Z",
+  "news:79766c875ce5b5ad|pub:radarkpop-bts-news": "2026-12-29T02:45:54Z",
+  "news:79766c875ce5b5ad|foro": "2026-12-29T02:45:54Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3801,7 +3776,6 @@
   }
  },
  "news_seen": [
-  "c8361c3eb56669c0",
   "c83c3e3cdebe8430",
   "c84919f23638a682",
   "c84eb31d464d83a9",
@@ -4142,6 +4116,7 @@
   "de878f2d175ca008",
   "de91fe4acc61cb34",
   "dea108e51136ab87",
+  "dea870abc078808c",
   "deb871d83eaff2cc",
   "deb880ca0d14f4dc",
   "dec87adcc04c1d0f",
@@ -4604,17 +4579,6 @@
  ],
  "news_topics": [
   {
-   "g": "bts",
-   "w": [
-    "2026",
-    "giras",
-    "han",
-    "karol",
-    "recaudado"
-   ],
-   "t": "2026-12-26T19:44:39Z"
-  },
-  {
    "g": "blackpink",
    "w": [
     "album",
@@ -4779,6 +4743,18 @@
     "world"
    ],
    "t": "2026-12-28T19:28:23Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2026",
+    "billboard",
+    "gira",
+    "segun",
+    "taquillera",
+    "tiene"
+   ],
+   "t": "2026-12-29T02:43:04Z"
   }
  ],
  "discord_threads": {

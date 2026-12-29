@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-28T08:18:15Z",
+  "updated_at": "2026-12-29T02:34:44Z",
   "source": "kworb.net (Spotify), YouTube Data API",
   "groups": {
     "bts": {
-      "listeners": 29665977,
+      "listeners": 29755414,
       "listeners_peak": 46724346,
-      "streams": 52395330966,
+      "streams": 52416377192,
       "top_song": {
         "title": "Dynamite",
-        "streams": 2405940676,
+        "streams": 2406436496,
         "url": "https://open.spotify.com/track/5QDLhrAOJJdNAmCTJ8xMyW"
       },
       "yt_subs": 86900000
     },
     "skz": {
-      "listeners": 10475312,
+      "listeners": 10453963,
       "listeners_peak": 14253317,
-      "streams": 16245824254,
+      "streams": 16252856331,
       "top_song": {
         "title": "God’s Menu",
-        "streams": 566756278,
+        "streams": 566922939,
         "url": "https://open.spotify.com/track/4XPXrcpyNr30Km6aPiflJy"
       },
       "yt_subs": 26000000
     },
     "twice": {
-      "listeners": 14287122,
+      "listeners": 14311353,
       "listeners_peak": 27003979,
       "streams": 13230559817,
       "top_song": {
@@ -36,12 +36,12 @@
       "yt_subs": 19600000
     },
     "blackpink": {
-      "listeners": 17997067,
+      "listeners": 18055908,
       "listeners_peak": 35310315,
-      "streams": 16968218309,
+      "streams": 16971924769,
       "top_song": {
         "title": "How You Like That",
-        "streams": 1314790598,
+        "streams": 1315011584,
         "url": "https://open.spotify.com/track/4SFknyjLcyTLJFPKD2m96o"
       },
       "yt_subs": 102000000
@@ -64,23 +64,23 @@
         "streams": 333724552,
         "url": "https://open.spotify.com/track/3ZpfXyQgcqdSA1TGNc7Ret"
       },
-      "listeners": 4621064,
+      "listeners": 4610377,
       "listeners_peak": 9240435,
       "yt_subs": 18300000
     },
     "enhypen": {
-      "listeners": 10009172,
+      "listeners": 9992690,
       "listeners_peak": 11080262,
-      "streams": 8318611899,
+      "streams": 8323041008,
       "top_song": {
         "title": "Bite Me",
-        "streams": 559788880,
+        "streams": 560030470,
         "url": "https://open.spotify.com/track/7mpdNiaQvygj2rHoxkzMfa"
       },
       "yt_subs": 15000000
     },
     "newjeans": {
-      "listeners": 14322066,
+      "listeners": 14345625,
       "listeners_peak": 26786050,
       "streams": 8167981540,
       "top_song": {
@@ -91,18 +91,18 @@
       "yt_subs": 8780000
     },
     "cortis": {
-      "listeners": 12391272,
+      "listeners": 12432875,
       "listeners_peak": 12947465,
-      "streams": 1700505524,
+      "streams": 1709111290,
       "top_song": {
         "title": "REDRED",
-        "streams": 323100257,
+        "streams": 325053779,
         "url": "https://open.spotify.com/track/34YVCoqIm08nbsxFSPL0Uh"
       },
-      "yt_subs": 8640000
+      "yt_subs": 8650000
     },
     "ateez": {
-      "listeners": 8032934,
+      "listeners": 8012408,
       "listeners_peak": 8282681,
       "streams": 4497300077,
       "top_song": {

@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-28T19:28:23Z",
+ "updated_at": "2026-12-29T02:43:04Z",
  "alerts": [
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS tiene la gira más taquillera de 2026, según Billboard - Xpectro (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS has the highest-grossing tour of 2026, according to Billboard - Xpectro (Google News)",
+   "when": "2026-12-28T20:42:16Z",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd0x5MGxMSVJ5ZzJRblI5WWt6SDA5WUN2SVZabEpBYmhLXzQ2WTVnakppUm9aYkUyNFpqci1Ib3QzOWlDd2Y2c1ptNkE2MTFGM29uZ202eGZsOTQ0VVJwcEpyT1NzZnkzczFiTTNrSzEtbDNwS1RvaUIycjdXWEhnVnQ5RUc3UQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS tiene la gira más taquillera de 2026, según Billboard - Xpectro (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "birthday",
    "group": "twice",
@@ -679,20 +693,6 @@
    "body_en": "⛄🧛🐺✨ #SUNOO #TAKI #ENHYPEN #andTEAM (YouTube)",
    "when": "2026-12-25T10:37:02Z",
    "url": "https://www.youtube.com/watch?v=qtXXkkzotRA"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS prepara un vuelo especial de 'Air Arirang' para su concierto · El presidente expresa su agradecimiento ... Indonesia, una \"acogida a ni… (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS prepares a special 'Air Arirang' flight for their concert · The president expresses his gratitude... Indonesia, a \"welcome to ni... (Google News)",
-   "when": "2026-12-25T10:23:57Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8ydDhST2JnNFJURzcyQmpERnY4UkhheDZ1amNnM1FFOS1UVkVUeEJMclNPZFNpMFJWTTUxN2xGSFE2cmJOaEJRZFFmdnJOaV9USktiZjJwaXZQXzRVQUgxUlVCMG9NTlBteDh1RFlSTUprdFNGUFF6Yg?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS prepara un vuelo especial de 'Air Arirang' para su concierto · El presidente expresa su agradecimiento ... Indonesia, una \"acogida a ni… (Google Noticias)",
-   "auto": true
   }
  ]
 }
