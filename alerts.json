@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-29T23:50:30Z",
+ "updated_at": "2026-12-30T03:55:10Z",
  "alerts": [
+  {
+   "type": "latam",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Latinoamérica: BTS",
+   "body": "Armys convierten cine del Estado de México en una fiesta durante el último concierto de BTS - El Sol de México (Google Noticias)",
+   "title_en": "Latin America: BTS",
+   "body_en": "Armys turn cinema in the State of Mexico into a party during the last BTS concert - El Sol de México (Google News)",
+   "when": "2026-12-30T02:49:56Z",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb1BwN2ZvLU5IUXlDYnBNVjBfcmF2WWtON2c2cVQ3RFRYbG1MWURxMnNva1pBSGQwVjlYQjVsYlUwLXVfMTJiUU9nSW9iaDRRZlBkM09lcnBtY0RsNTF1b0xJTW1nZ0E0Y1RnUF9sc1RPeHEwOTBhY0R5OGgzcW5JTW1qaFhIMVNjT3RyRzhxRlowdVplN1FVLXNMZTM4UWNlc2hCWjJ6WjFIYnhVWm9LaDdVdzBINFVXVjFaQjNGUW8yT0hKODJNaUNwNElBT2NVb0Ytb2pINA?oc=5",
+   "src_lang": "es",
+   "body_orig": "Armys convierten cine del Estado de México en una fiesta durante el último concierto de BTS - El Sol de México (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "next_stop",
    "group": "bts",
@@ -682,17 +696,6 @@
    "body_en": "[Choreography Video] 준 (JUN) - 吞吞吐吐爱 (YouTube)",
    "when": "2026-12-26T13:00:12Z",
    "url": "https://www.youtube.com/watch?v=I3UfDWnwfiE"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "형 집에 가자 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "형 집에 가자 (YouTube)",
-   "when": "2026-12-26T11:59:59Z",
-   "url": "https://www.youtube.com/watch?v=EbpPUE-pDKc"
   }
  ]
 }
