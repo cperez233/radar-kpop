@@ -1,6 +1,89 @@
 {
- "updated_at": "2026-12-30T11:49:19Z",
+ "updated_at": "2026-12-30T23:31:32Z",
  "alerts": [
+  {
+   "type": "comeback",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Comeback: BTS",
+   "body": "El regreso de BTS, que sigue en pie, y la remontada emotiva de Rescene y Bestie [Balance del mundo del entretenimiento 2026⑥] - 스타뉴스 (Google Noticias)",
+   "title_en": "Comeback: BTS",
+   "body_en": "The return of BTS, which is still standing, and the emotional comeback of Rescene and Bestie [Review of the world of entertainment 2026⑥] - 스타뉴스 (Google News)",
+   "when": "2026-12-30T21:55:09Z",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zRjR3RVhoZDNKSEU4blJOeWxvM1dGRkhZNW4xQXJ0XzN5aDJDOGVjTXh3RjdGa2RlRU5qS1NkLWJhOGFSR1d6UGhSbjNENElwSDhxUXJldGJnS21ST0Utb1Fub21xd0xKaFpmWjR0aE0zOW5tcGw0SQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "El regreso de BTS, que sigue en pie, y la remontada emotiva de Rescene y Bestie [Balance del mundo del entretenimiento 2026⑥] - 스타뉴스 (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Gira: ENHYPEN",
+   "body": "ENHYPEN Jakarta 2027: entradas para la gira BLOOD SAGA - KarloBag.eu (Google Noticias)",
+   "title_en": "Tour: ENHYPEN",
+   "body_en": "ENHYPEN Jakarta 2027: BLOOD SAGA tour tickets - KarloBag.eu (Google News)",
+   "when": "2026-12-30T18:28:57Z",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGI0THZzNndqWmN6NVZObG9CLVNUQXVWTXhrS1hsRW94NUgyZENtbHdwOGVOVzRYMVU3ZEVIbWJ2QmpKWHRhY1lKRXdsd0hRak02ODFMaU1Qa0pHZEY5RGgwcUI3UFVNSzJ0YXJaNGxiLVVOV0kwYWhKTnJ6V1dzQ0NhaWVSTkh3d1ZkYmlaalJxZVVQaVdtYkRvdjE2SnJw?oc=5",
+   "src_lang": "es",
+   "body_orig": "ENHYPEN Jakarta 2027: entradas para la gira BLOOD SAGA - KarloBag.eu (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "thanks COER! y’ll made us vibe like this 특별 국제 음악상·SNS 대상 Grand Prix at 68th JAPAN RECORD AWARDS🏆🏆 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "thanks COER! y’ll made us vibe like this 특별 국제 음악상·SNS 대상 Grand Prix at 68th JAPAN RECORD AWARDS🏆🏆 (YouTube)",
+   "when": "2026-12-30T14:39:52Z",
+   "url": "https://www.youtube.com/watch?v=GDf_Sf2RQXY"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "어느 때보다 뜨거웠던 2026 하반기 팟캐스트로 돌아보기 🎙️ | 반기결산 - ENHYPEN (엔하이픈) (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "어느 때보다 뜨거웠던 2026 하반기 팟캐스트로 돌아보기 🎙️ | 반기결산 - ENHYPEN (엔하이픈) (YouTube)",
+   "when": "2026-12-30T14:00:02Z",
+   "url": "https://www.youtube.com/watch?v=A2sP2nPksig"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "Goodbye 2026, Hello 2027 ◠‿◠ (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "Goodbye 2026, Hello 2027 ◠‿◠ (YouTube)",
+   "when": "2026-12-30T13:00:03Z",
+   "url": "https://www.youtube.com/watch?v=zn01oey-RNE"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "やっぱりENGENEが最高！#CDJ2627 #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "やっぱりENGENEが最高！#CDJ2627 #ENHYPEN (YouTube)",
+   "when": "2026-12-30T12:53:49Z",
+   "url": "https://www.youtube.com/watch?v=lII5wf-4q1Y"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "WELCOME, 2027🍀✨🎉 #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "WELCOME, 2027🍀✨🎉 #ENHYPEN (YouTube)",
+   "when": "2026-12-30T12:44:27Z",
+   "url": "https://www.youtube.com/watch?v=VESwUL6EcuI"
+  },
   {
    "type": "video",
    "group": "ateez",
@@ -174,6 +257,20 @@
    "body_en": "bAAAck in Kaohsiung (YouTube)",
    "when": "2026-12-29T11:59:57Z",
    "url": "https://www.youtube.com/watch?v=pAuPQSE9npU"
+  },
+  {
+   "type": "tour",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Gira: ENHYPEN",
+   "body": "Pósters de la película ENHYPEN World Tour 'Blood Saga', 2026 en el portal Kinoafisha - kinoafisha.info (Google Noticias)",
+   "title_en": "Tour: ENHYPEN",
+   "body_en": "Posters for the movie ENHYPEN World Tour 'Blood Saga', 2026 on the Kinoafisha portal - kinoafisha.info (Google News)",
+   "when": "2026-12-29T11:13:25Z",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SZkhGMnlnRWF2S0FiaF9DcTh6a1pCLU5ESkZoYkdtclhVV3dpLVY1Z21rS2FsTkNjbWxkbFNJQVFoSXFYWERmcUJrRXg1WHQxSzhWVWhaVG5XWHM0ck5hRE1oOXQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "Pósters de la película ENHYPEN World Tour 'Blood Saga', 2026 en el portal Kinoafisha - kinoafisha.info (Google Noticias)",
+   "auto": true
   },
   {
    "type": "video",
@@ -605,97 +702,6 @@
    "src_lang": "es",
    "body_orig": "Stray Kids, Bruno Mars, Maroon 5, HANRORO… Una agenda de conciertos repleta para dar la bienvenida al año nuevo - 씨네플레이 (Google Noticias)",
    "auto": true
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "#BLOODSAGA_IN_AICHI DAY2 준비 완료#EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "#BLOODSAGA_IN_AICHI DAY2 준비 완료#EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
-   "when": "2026-12-27T06:04:57Z",
-   "url": "https://www.youtube.com/watch?v=Spe-jomfXtg"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "I look incredible #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "I look incredible #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-27T04:00:31Z",
-   "url": "https://www.youtube.com/watch?v=nY0ywvoXT4c"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "#아이엔 의 #FOR_EVER Challenge #승민 #SKZ_PLAYER (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "#아이엔 의 #FOR_EVER Challenge #승민 #SKZ_PLAYER (YouTube)",
-   "when": "2026-12-27T03:58:23Z",
-   "url": "https://www.youtube.com/watch?v=jhX2YJIkYnU"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "또 어떤 날에는 나를 좀 안아줬으면 | 일종의 이별 Cover by #승민 #StrayKids #SONGby #송바이 (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "또 어떤 날에는 나를 좀 안아줬으면 | 일종의 이별 Cover by #승민 #StrayKids #SONGby #송바이 (YouTube)",
-   "when": "2026-12-27T03:00:15Z",
-   "url": "https://www.youtube.com/watch?v=PyFrht8bFJE"
-  },
-  {
-   "type": "live",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "BTS sube al escenario en Yakarta",
-   "body": "Yakarta. Hora aproximada, el show puede arrancar un poco antes o después.",
-   "title_en": "BTS goes on stage in Jakarta",
-   "body_en": "Jakarta. Approximate time, the show may start a little earlier or later.",
-   "when": "2026-12-26T15:28:40Z",
-   "url": null
-  },
-  {
-   "type": "latam",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Latinoamérica: ATEEZ",
-   "body": "ATEEZ confirma dos conciertos históricos en Japón y crece la expectativa por su gira en Sudamérica - Infobae (Google Noticias)",
-   "title_en": "Latin America: ATEEZ",
-   "body_en": "ATEEZ confirms two historic concerts in Japan and expectations grow for their tour in South America - Infobae (Google News)",
-   "when": "2026-12-26T15:16:00Z",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZS1KRUx0LVBodmRBR19DMU9jV2RZeXMyLWZhY25VOHhTdGNQUGkwMExlRXlhb01LRTVFcjcyRnhXV2YxZHpYRUNrSjdyTjlBZV9xXy10WFoxYnlGVlVZc09KV050dmhwMVFxQXphVW1wUkYzWkNkSGpnMDlFYUpMZjVqdWpmbVZTUDBVQzJqWXlNbmVsOEF5UU9pMWtVdm9RakZtS2VDTGdSQWN0bFdKUm1XOFdYWmFXUHBwc2RPczYzN1hCMkktUTA1Mms3MG5wYTBxeVFQWmw3bkVQT3lmbEJxUVLSAf8BQVVfeXFMTi1wTkJFQS1nbnlYTFVXQl9qQUprZG5scmtjU240UU9hYWV5ZU9RaGpYS2I4NklGd2xiTk5KQUNGNEI3ZF8zZnh6SHdNVTBZcjV2MWlzTWR0dF9RTW03SW1YVHhsai1nMTRjLXFpQWQ4NkxLd0dJRnBIY2RrZlE0WlBXeFBYU0pBVHZUTDZUUWZpa3YtcWU5Qkc1aC1DTXl4Skk2R18wQ3A4XzFjSW1aS3pVQ0RVWGdMQ2IyMFV0ZV9vS3d2YUFRTkd5c1FucXl0QksyaDdKZ3Q3blcwVjRyaTllMHU5VW5UQ3pQb05PcXNvdVpGWmxNVTdOazd1eW9n?oc=5",
-   "src_lang": "es",
-   "body_orig": "ATEEZ confirma dos conciertos históricos en Japón y crece la expectativa por su gira en Sudamérica - Infobae (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "good news #JAKE #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "good news #JAKE #ENHYPEN (YouTube)",
-   "when": "2026-12-26T14:05:27Z",
-   "url": "https://www.youtube.com/watch?v=BuBqV_JWvfU"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "randomly tried this #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "randomly tried this #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-26T14:00:31Z",
-   "url": "https://www.youtube.com/watch?v=YRPd1R9tQ70"
   }
  ]
 }

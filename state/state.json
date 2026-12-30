@@ -1,17 +1,5 @@
 {
  "sent": {
-  "news:bc28065a12e99ee8|feed": "2026-11-15T12:31:04Z",
-  "news:36f7d26b06473e64|feed": "2026-11-15T13:01:02Z",
-  "news:d278a740e98b03f0|feed": "2026-11-15T14:46:12Z",
-  "news:0c95da79ae685945|feed": "2026-11-15T16:31:04Z",
-  "news:8aee57e1896c6095|feed": "2026-11-15T19:42:31Z",
-  "news:8aee57e1896c6095|ntfy": "2026-11-15T19:42:31Z",
-  "news:8aee57e1896c6095|pub:radarkpop-skz-news": "2026-11-15T19:42:31Z",
-  "news:8aee57e1896c6095|foro": "2026-11-15T19:42:31Z",
-  "news:26307227ef450853|feed": "2026-11-15T20:01:16Z",
-  "news:26307227ef450853|ntfy": "2026-11-15T20:01:16Z",
-  "news:26307227ef450853|pub:radarkpop-bts-news": "2026-11-15T20:01:16Z",
-  "news:26307227ef450853|foro": "2026-11-15T20:01:16Z",
   "official:twice:comeback:2026-11-16|feed": "2026-11-16T00:02:06Z",
   "official:twice:comeback:2026-11-16|ntfy": "2026-11-16T00:02:06Z",
   "official:twice:comeback:2026-11-16|pub:radarkpop-twice-music": "2026-11-16T00:02:06Z",
@@ -2482,7 +2470,24 @@
   "news:a343b7b09500108c|foro": "2026-12-30T03:56:58Z",
   "news:9c7cfa9cc4660058|feed": "2026-12-30T11:51:27Z",
   "news:c5e9d111591c3c04|feed": "2026-12-30T11:51:27Z",
-  "news:530f6ac69b67f2da|feed": "2026-12-30T11:51:27Z"
+  "news:530f6ac69b67f2da|feed": "2026-12-30T11:51:27Z",
+  "news:66a456ef6a2a12f4|feed": "2026-12-30T23:33:40Z",
+  "news:66a456ef6a2a12f4|ntfy": "2026-12-30T23:33:40Z",
+  "news:66a456ef6a2a12f4|pub:radarkpop-bts-news": "2026-12-30T23:33:40Z",
+  "news:66a456ef6a2a12f4|foro": "2026-12-30T23:33:40Z",
+  "news:5f8b3ecb41456414|feed": "2026-12-30T23:33:40Z",
+  "news:5f8b3ecb41456414|ntfy": "2026-12-30T23:33:40Z",
+  "news:5f8b3ecb41456414|pub:radarkpop-enhypen-news": "2026-12-30T23:33:40Z",
+  "news:5f8b3ecb41456414|foro": "2026-12-30T23:33:40Z",
+  "news:2665edfd5d6d3ce4|feed": "2026-12-30T23:33:40Z",
+  "news:2665edfd5d6d3ce4|ntfy": "2026-12-30T23:33:40Z",
+  "news:2665edfd5d6d3ce4|pub:radarkpop-enhypen-news": "2026-12-30T23:33:40Z",
+  "news:2665edfd5d6d3ce4|foro": "2026-12-30T23:33:40Z",
+  "news:3ed4c168c2b6ca3f|feed": "2026-12-30T23:33:40Z",
+  "news:ecb6c57abcab720a|feed": "2026-12-30T23:33:40Z",
+  "news:573848d5abee5b06|feed": "2026-12-30T23:33:40Z",
+  "news:742dfd45e5ad7dd6|feed": "2026-12-30T23:33:40Z",
+  "news:c3541a3263da3422|feed": "2026-12-30T23:33:40Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3754,7 +3759,6 @@
   }
  },
  "news_seen": [
-  "c89dc21f4d10cc73",
   "c8a5b7edba2ce17f",
   "c8a8f7ca48d623a9",
   "c8bab2a35f480f6c",
@@ -4278,6 +4282,7 @@
   "ec325e1df85ea8ee",
   "ec6ec336427e3264",
   "ec96394f5f41c24a",
+  "ecb6c57abcab720a",
   "ecc149d792eb1718",
   "eccf09a95b9e5f7d",
   "ecd48dc055045b83",
@@ -4560,60 +4565,6 @@
    "g": "bts",
    "w": [
     "2026",
-    "bad",
-    "bunny",
-    "cuales",
-    "dinero",
-    "fueron",
-    "giras",
-    "recaudaron"
-   ],
-   "t": "2026-12-28T19:28:23Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "acoso",
-    "acuerdo",
-    "big",
-    "durante",
-    "gira",
-    "habra",
-    "hit",
-    "indulgencia",
-    "internacional",
-    "oficial",
-    "victimas"
-   ],
-   "t": "2026-12-28T19:28:23Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "2027",
-    "cdmx",
-    "concierto",
-    "gratis",
-    "ofrecera",
-    "zocalo"
-   ],
-   "t": "2026-12-28T19:28:23Z"
-  },
-  {
-   "g": "enhypen",
-   "w": [
-    "2026",
-    "blood",
-    "saga",
-    "tour",
-    "world"
-   ],
-   "t": "2026-12-28T19:28:23Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "2026",
     "billboard",
     "gira",
     "segun",
@@ -4700,6 +4651,50 @@
     "ultimo"
    ],
    "t": "2026-12-30T03:55:10Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "20266",
+    "balance",
+    "bestie",
+    "emotiva",
+    "entretenimiento",
+    "mundo",
+    "pie",
+    "regreso",
+    "remontada",
+    "rescene",
+    "sigue"
+   ],
+   "t": "2026-12-30T23:31:32Z"
+  },
+  {
+   "g": "enhypen",
+   "w": [
+    "2027",
+    "blood",
+    "entradas",
+    "gira",
+    "jakarta",
+    "saga"
+   ],
+   "t": "2026-12-30T23:31:32Z"
+  },
+  {
+   "g": "enhypen",
+   "w": [
+    "2026",
+    "blood",
+    "kinoafisha",
+    "pelicula",
+    "portal",
+    "posters",
+    "saga",
+    "tour",
+    "world"
+   ],
+   "t": "2026-12-30T23:31:32Z"
   }
  ],
  "discord_threads": {

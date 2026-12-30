@@ -57,8 +57,8 @@
   "Stray Kids 2027-07-28: la web dice Múnich y Wikipedia dice Arnhem"
  ],
  "fails": 0,
- "last_discovery": "2026-12-23T17:37:43Z",
- "last_run": "2026-12-30T11:40:22Z",
+ "last_discovery": "2026-12-30T23:22:26Z",
+ "last_run": "2026-12-30T23:22:26Z",
  "pages": {
   "Arirang World Tour": {
    "fetched": "2026-12-29T18:04:45Z",
@@ -735,7 +735,42 @@
    "title": "Run It World Tour"
   }
  },
- "pending": {},
+ "pending": {
+  "bts": [
+   "The Wings Tour",
+   "The Red Bullet Tour",
+   "Map of the Soul Tour",
+   "Love Yourself World Tour",
+   "2017 BTS Live Trilogy Episode III: The Wings Tour",
+   "The Most Beautiful Moment in Life On Stage Tour",
+   "BTS World Tour: Love Yourself"
+  ],
+  "enhypen": [
+   "Music Bank World Tour"
+  ],
+  "seventeen": [
+   "Warning Tour",
+   "Music Bank World Tour",
+   "New_ World Tour",
+   "Ode to You World Tour",
+   "Haru Japan Tour",
+   "Ideal Cut Tour",
+   "SVT Japan Arena Tour",
+   "Diamond Edge World Tour",
+   "Right Here World Tour",
+   "Be The Sun World Tour",
+   "Follow Tour"
+  ],
+  "skz": [
+   "Dominate World Tour",
+   "5-Star Dome Tour",
+   "Maniac World Tour"
+  ],
+  "twice": [
+   "Twice 4th World Tour III",
+   "Twicelights World Tour"
+  ]
+ },
  "rejected": {
   "2017 BTS Live Trilogy Episode III: The Wings Tour": "2026-12-12T02:45:43Z",
   "5-Star Dome Tour": "2026-12-10T18:21:08Z",
@@ -748,11 +783,11 @@
   "Follow Tour": "2026-12-16T22:40:03Z",
   "Haru Japan Tour": "2026-12-12T02:45:43Z",
   "Ideal Cut Tour": "2026-12-12T02:45:43Z",
-  "In Your Area World Tour": "2026-12-16T15:13:26Z",
+  "In Your Area World Tour": "2026-12-30T23:22:26Z",
   "Love Yourself World Tour": "2026-12-11T09:23:21Z",
   "Maniac World Tour": "2026-12-11T09:23:21Z",
   "Map of the Soul Tour": "2026-12-10T18:21:08Z",
-  "Music Bank World Tour": "2026-12-10T03:09:49Z",
+  "Music Bank World Tour": "2026-12-30T23:22:26Z",
   "New_ World Tour": "2026-12-10T18:21:08Z",
   "Ode to You World Tour": "2026-12-11T09:23:21Z",
   "Ready to Be World Tour": "2026-12-23T17:37:43Z",
@@ -761,7 +796,7 @@
   "The Most Beautiful Moment in Life On Stage Tour": "2026-12-12T02:45:43Z",
   "The Red Bullet Tour": "2026-12-10T03:09:49Z",
   "The Wings Tour": "2026-12-16T15:13:26Z",
-  "This Is For World Tour": "2026-12-16T15:13:26Z",
+  "This Is For World Tour": "2026-12-30T23:22:26Z",
   "Twice 4th World Tour III": "2026-12-10T18:21:08Z",
   "Twicelights World Tour": "2026-12-11T09:23:21Z",
   "Warning Tour": "2026-12-16T15:13:26Z"
