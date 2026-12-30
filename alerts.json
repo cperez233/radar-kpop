@@ -1,6 +1,39 @@
 {
- "updated_at": "2026-12-30T03:55:10Z",
+ "updated_at": "2026-12-30T11:49:19Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Nuevo video: ATEEZ",
+   "body": "ATEEZ(에이티즈) log_logbook#249 (YouTube)",
+   "title_en": "New video: ATEEZ",
+   "body_en": "ATEEZ(에이티즈) log_logbook#249 (YouTube)",
+   "when": "2026-12-30T09:59:23Z",
+   "url": "https://www.youtube.com/watch?v=keMt0NvIM_0"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "#LE_SSERAFIM #KIMCHAEWON 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @LESSERAFIM_official (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "#LE_SSERAFIM #KIMCHAEWON 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @LESSERAFIM_official (YouTube)",
+   "when": "2026-12-30T09:29:34Z",
+   "url": "https://www.youtube.com/watch?v=aWOuOKtAIvk"
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Nuevo video: TWICE",
+   "body": "MISAMO \"2026 KBS MUSIC BANK GLOBAL FESTIVAL IN JAPAN\" Final Rehearsal (Identity + Confetti) (YouTube)",
+   "title_en": "New video: TWICE",
+   "body_en": "MISAMO \"2026 KBS MUSIC BANK GLOBAL FESTIVAL IN JAPAN\" Final Rehearsal (Identity + Confetti) (YouTube)",
+   "when": "2026-12-30T09:00:10Z",
+   "url": "https://www.youtube.com/watch?v=ZTFgKNEu8aI"
+  },
   {
    "type": "latam",
    "group": "bts",
@@ -663,39 +696,6 @@
    "body_en": "randomly tried this #CORTIS #코르티스 (YouTube)",
    "when": "2026-12-26T14:00:31Z",
    "url": "https://www.youtube.com/watch?v=YRPd1R9tQ70"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "group_name": "LNGSHOT",
-   "title": "Nuevo video: LNGSHOT",
-   "body": "Go #Bananas w/#IShowSpeed @IShowSpeed 🍌 #LNGSHOT #SWISH (YouTube)",
-   "title_en": "New video: LNGSHOT",
-   "body_en": "Go #Bananas w/#IShowSpeed @IShowSpeed 🍌 #LNGSHOT #SWISH (YouTube)",
-   "when": "2026-12-26T14:00:18Z",
-   "url": "https://www.youtube.com/watch?v=rMcXuq7-JhY"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "ENGENEでら可愛いがね💕#BLOODSAGA_IN_AICHI #EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "ENGENEでら可愛いがね💕#BLOODSAGA_IN_AICHI #EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
-   "when": "2026-12-26T13:15:32Z",
-   "url": "https://www.youtube.com/watch?v=qr61p3Nx2Pc"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[Choreography Video] 준 (JUN) - 吞吞吐吐爱 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[Choreography Video] 준 (JUN) - 吞吞吐吐爱 (YouTube)",
-   "when": "2026-12-26T13:00:12Z",
-   "url": "https://www.youtube.com/watch?v=I3UfDWnwfiE"
   }
  ]
 }
