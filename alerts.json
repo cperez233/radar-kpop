@@ -1,6 +1,17 @@
 {
- "updated_at": "2026-12-30T23:31:32Z",
+ "updated_at": "2026-12-31T00:17:28Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "CORTIS (코르티스) ‘상남자 (Boy In Luv)’ Dance Practice | 원곡 : BTS (방탄소년단) (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "CORTIS (코르티스) ‘상남자 (Boy In Luv)’ Dance Practice | 원곡 : BTS (방탄소년단) (YouTube)",
+   "when": "2026-12-30T23:59:58Z",
+   "url": "https://www.youtube.com/watch?v=cBWrXLhsWYs"
+  },
   {
    "type": "comeback",
    "group": "bts",
@@ -687,20 +698,6 @@
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55T2xCTGdGSW5WbFdaX0tEbFFzcWpsb1BGVm51WkVPdV93dXJOQUhrb2F3TTA4Y0VWSGhyMVFxUFV2Ym1CTXdwV0otU3dCWnd1eFFpZUNqQUZGOG5xSGdsOTdkWHpwSGVXdlRWelJGU1VYVnpRR1FldQ?oc=5",
    "src_lang": "es",
    "body_orig": "BTS Jimin, camiseta recortada de tirantes rasgada en su primer concierto en Yakarta: un vestuario audaz [K-EYES] - 스타뉴스 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Gira: Stray Kids",
-   "body": "Stray Kids, Bruno Mars, Maroon 5, HANRORO… Una agenda de conciertos repleta para dar la bienvenida al año nuevo - 씨네플레이 (Google Noticias)",
-   "title_en": "Tour: Stray Kids",
-   "body_en": "Stray Kids, Bruno Mars, Maroon 5, HANRORO... A packed concert schedule to welcome the new year - 씨네플레이 (Google News)",
-   "when": "2026-12-27T07:37:58Z",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kZmtUM3I1S1h5cllmeUNENXdRNW5zWEE5RUk1ZVlCMjdJcGdVUU96VHpnczRiLWpMY0hlUThvNEhuWnhNVXBaNWVfNHRWa01HYldwZldaVWdWd28?oc=5",
-   "src_lang": "es",
-   "body_orig": "Stray Kids, Bruno Mars, Maroon 5, HANRORO… Una agenda de conciertos repleta para dar la bienvenida al año nuevo - 씨네플레이 (Google Noticias)",
    "auto": true
   }
  ]
