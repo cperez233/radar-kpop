@@ -1,6 +1,56 @@
 {
- "updated_at": "2026-12-31T00:17:28Z",
+ "updated_at": "2026-12-31T06:38:29Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "Our Perfect Dance☃️ #StrayKids #스트레이키즈 #방찬 #BangChan #한 #HAN #YouMakeStrayKidsStay (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "Our Perfect Dance☃️ #StrayKids #스트레이키즈 #방찬 #BangChan #한 #HAN #YouMakeStrayKidsStay (YouTube)",
+   "when": "2026-12-31T05:59:30Z",
+   "url": "https://www.youtube.com/watch?v=md56ClXm4hE"
+  },
+  {
+   "type": "comeback",
+   "group": "newjeans",
+   "group_name": "NewJeans",
+   "title": "Comeback: NewJeans",
+   "body": "[Última hora] «Regreso como actriz» Minji de NewJeans, por fin abre la boca: «Haré todo lo que esté en mi mano» - Star News (Google Noticias)",
+   "title_en": "Comeback: NewJeans",
+   "body_en": "[Breaking News] \"I'm coming back as an actress.\" Minji of NewJeans finally speaks up: \"I'll do everything in my power.\" - Star News (Google News)",
+   "when": "2026-12-31T04:04:13Z",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjT2JzazJEYmxYT3RuVmtFNDRiY3hBQ3JLelpNZEh5cndkbG1zc3Z2T1JnUGNwT2xuMjFFNVRQSFBVZ2VpaE9ZaGdNeS1TTmk4MXVlbV9BRWlCcnh6Nnh2UXlLLUFyN1RhMV9FWklGcG51cE5zZXpnTw?oc=5",
+   "src_lang": "ko",
+   "body_orig": "[Última hora] «Regreso como actriz» Minji de NewJeans, por fin abre la boca: «Haré todo lo que esté en mi mano» - 스타뉴스 (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS moviliza a 4,83 millones de personas en su gira mundial de este año… «Agotado» en 30 ciudades y 77 conciertos - Star News (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS, moviliza a 4,83 millones de personas en su gira mundial de este año… «Agotado» en 30 ciudades y 77 conciertos - Star News (Google Noticias)",
+   "when": "2026-12-31T02:30:25Z",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82el9xTThCZmFVQ3owU0lhRkh3ZU1lZ1lEa1VCS0UwLVRDUTBCSkVDU09HWmdWcFloRjdlV2xhNEpBOG5uTzU5Rk9kME9MR0pDYUszaEZ5R3BYTlIybmxsN2xhTEkzXy1Lc0lENUxZSGVmRDVVVVVUMg?oc=5",
+   "src_lang": "ko",
+   "body_orig": "BTS, moviliza a 4,83 millones de personas en su gira mundial de este año… «Agotado» en 30 ciudades y 77 conciertos - 스타뉴스 (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "RUN IT SEOUL SPECIAL D-1 #StrayKids #스트레이키즈 #RUN_IT #RUN_IT_SEOUL_SPECIAL #YouMakeStrayKidsStay (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "RUN IT SEOUL SPECIAL D-1 #StrayKids #스트레이키즈 #RUN_IT #RUN_IT_SEOUL_SPECIAL #YouMakeStrayKidsStay (YouTube)",
+   "when": "2026-12-31T00:58:08Z",
+   "url": "https://www.youtube.com/watch?v=G_ywbkH2NUY"
+  },
   {
    "type": "video",
    "group": "cortis",
@@ -652,53 +702,6 @@
    "body_en": "[PLAYLIST] 너 새해 첫곡 뭐 들을 거야? 난 스키즈의 행운 플레이리스트🍀 | Stray Kids (YouTube)",
    "when": "2026-12-27T11:00:02Z",
    "url": "https://www.youtube.com/watch?v=d7Vzwril9fQ"
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "ATEEZ(에이티즈) log_logbook#248 (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "ATEEZ(에이티즈) log_logbook#248 (YouTube)",
-   "when": "2026-12-27T09:59:42Z",
-   "url": "https://www.youtube.com/watch?v=EFGbDcPuqxg"
-  },
-  {
-   "type": "live",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "ENHYPEN sube al escenario en Nagoya",
-   "body": "Vantelin Dome Nagoya, Nagoya. Hora aproximada, el show puede arrancar un poco antes o después.",
-   "title_en": "ENHYPEN goes on stage in Nagoya",
-   "body_en": "Vantelin Dome Nagoya, Nagoya. Approximate time, the show may start a little earlier or later.",
-   "when": "2026-12-27T09:37:19Z",
-   "url": null
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "omg my hair 😭 #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "omg my hair 😭 #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-27T09:00:38Z",
-   "url": "https://www.youtube.com/watch?v=4VAhINl9RH0"
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS Jimin, camiseta recortada de tirantes rasgada en su primer concierto en Yakarta: un vestuario audaz [K-EYES] - 스타뉴스 (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS Jimin, cropped tank top ripped at first concert in Jakarta: a bold outfit [K-EYES] - 스타뉴스 (Google News)",
-   "when": "2026-12-27T08:01:45Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55T2xCTGdGSW5WbFdaX0tEbFFzcWpsb1BGVm51WkVPdV93dXJOQUhrb2F3TTA4Y0VWSGhyMVFxUFV2Ym1CTXdwV0otU3dCWnd1eFFpZUNqQUZGOG5xSGdsOTdkWHpwSGVXdlRWelJGU1VYVnpRR1FldQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS Jimin, camiseta recortada de tirantes rasgada en su primer concierto en Yakarta: un vestuario audaz [K-EYES] - 스타뉴스 (Google Noticias)",
-   "auto": true
   }
  ]
 }
