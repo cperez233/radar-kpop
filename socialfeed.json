@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T06:36:59Z",
+ "updated_at": "2026-12-31T14:59:18Z",
  "groups": {
   "bts": {
    "x": [
@@ -329,6 +329,11 @@
    },
    "tiktok": [
     {
+     "title": "Duet, Stitch, post, or leave a comment sharing your most memorable ARIRANG 2026 moment! #방탄소년단 #BTS #ARIRANG2026",
+     "url": "https://www.tiktok.com/@bts_official_bighit/video/7725421448826768692",
+     "when": "2026-12-31T11:00:48Z"
+    },
+    {
      "title": "V's Day in Jakarta🎂❤️ #방탄소년단 #BTS #뷔 #V",
      "url": "https://www.tiktok.com/@bts_official_bighit/video/7724954360374922497",
      "when": "2026-12-30T04:48:15Z"
@@ -347,11 +352,6 @@
      "title": "And one more 🎄🧈 #방탄소년단 #BTS",
      "url": "https://www.tiktok.com/@bts_official_bighit/video/7722800209310321972",
      "when": "2026-12-24T09:29:03Z"
-    },
-    {
-     "title": "A holiday gift 🎄✨ #방탄소년단 #BTS",
-     "url": "https://www.tiktok.com/@bts_official_bighit/video/7722730731851484417",
-     "when": "2026-12-24T04:59:27Z"
     }
    ],
    "instagram": [
@@ -1942,9 +1942,19 @@
    },
    "tiktok": [
     {
+     "title": "2026 사요나라 #JAKE #SUNOO #ENHYPEN",
+     "url": "https://www.tiktok.com/@enhypen/video/7725349058231012614",
+     "when": "2026-12-31T06:19:53Z"
+    },
+    {
      "title": "크흑 #SUNGHOON #NI_KI #ENHYPEN",
      "url": "https://www.tiktok.com/@enhypen/video/7725344298891529478",
      "when": "2026-12-31T06:01:25Z"
+    },
+    {
+     "title": "ちょ待って #JUNGWON #JAY #ENHYPEN",
+     "url": "https://www.tiktok.com/@enhypen/video/7725343466334457094",
+     "when": "2026-12-31T05:58:11Z"
     },
     {
      "title": "WELCOME, 2027🍀✨🎉 #ENHYPEN",
@@ -1955,16 +1965,6 @@
      "title": "やっぱりENGENEが最高！#CDJ2627 #ENHYPEN",
      "url": "https://www.tiktok.com/@enhypen/video/7725079093707885845",
      "when": "2026-12-30T12:52:17Z"
-    },
-    {
-     "title": "지나갈게요~ #JUNGWON #SUNOO #ENHYPEN",
-     "url": "https://www.tiktok.com/@enhypen/video/7724558701519998209",
-     "when": "2026-12-29T03:12:54Z"
-    },
-    {
-     "title": "카와이캣 #JUNGWON #ENHYPEN",
-     "url": "https://www.tiktok.com/@enhypen/video/7724234393316986118",
-     "when": "2026-12-28T06:14:25Z"
     }
    ],
    "instagram": [
@@ -2269,5 +2269,5 @@
   }
  },
  "ig_cursor": 2,
- "ig_pause_until": "2026-12-31T12:36:59Z"
+ "ig_pause_until": "2026-12-31T20:59:18Z"
 }

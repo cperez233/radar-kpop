@@ -1,6 +1,144 @@
 {
- "updated_at": "2026-12-31T06:38:29Z",
+ "updated_at": "2026-12-31T15:00:52Z",
  "alerts": [
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS agotó las 77 funciones de su gira “Arirang” en 2026 y reunió a 4,83 millones de fans - Infobae (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS sold out all 77 shows of their “Arirang” tour in 2026 and gathered 4.83 million fans - Infobae (Google News)",
+   "when": "2026-12-31T14:24:00Z",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNlRmWGRITUFGdHZSekVYeUtKT20zbElyTEF3RkNkanJPMHNZaGZ0VklrdTBzLWdJRFpXZ2FjRTRSRWk4MGdqdVlpMWN6UUgtMFdxTm5MRkRfa0ZuQUtjUDc1R2JlTFpaaW9uLWdjU2pqTmJ0WW5KSEpoRU1Ld2ExV1JhY0J3U2lxSnZON2I4Zlo2dUEtUy1scTVxOTRlUU9LYVhXVFM1aDJKY29CajZIYW1pVV8xbHA5amF4WEFUMmRXZlVSRWs3elVxYmhnRndSdkpv0gHuAUFVX3lxTE5ORFY2VVdqQ0o2cEtxckVxZ0VjZi14Mkd6ZTRiR05Jcm5KejJ0N0RIc0N0X0xxMmNBb0FQQmhyUkk1aUFUR182QTFUa2s0d2NuaHdCVTRocVJ4V25Fa2ZTM0ljZS1FOHN5RVBjOXFPWkt1WWtWWFdLaFV0SXNNY2RsYzFmbk9wYmFhNnZmdzROUmVfd1ljYVg4TkNIMGsta013Z2JaN0FoVnN0QWc0UXh5ek9WalkxZWQyYndDLVV0V3prMnp2eG8zQjZRVURERm5nNHNrc2w1QWZaX1VQeFU3b3l5SEVZMXNIbzhOVVE?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS agotó las 77 funciones de su gira “Arirang” en 2026 y reunió a 4,83 millones de fans - Infobae (Google Noticias)",
+   "auto": true
+  },
+  {
+   "type": "video",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Nuevo video: BTS",
+   "body": "A Grand Finale to 2026 | THE CITY ARIRANG SINGAPORE (YouTube)",
+   "title_en": "New video: BTS",
+   "body_en": "A Grand Finale to 2026 | THE CITY ARIRANG SINGAPORE (YouTube)",
+   "when": "2026-12-31T14:00:00Z",
+   "url": "https://www.youtube.com/watch?v=VyZUXwtFZ7w"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "[INSIDE SEVENTEEN] 준 ‘음악연계획 Season 3’ 비하인드 (JUN “Crush of Music” Season 3 Sketch) (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "[INSIDE SEVENTEEN] 준 ‘음악연계획 Season 3’ 비하인드 (JUN “Crush of Music” Season 3 Sketch) (YouTube)",
+   "when": "2026-12-31T12:59:57Z",
+   "url": "https://www.youtube.com/watch?v=ttYE5lDjFvE"
+  },
+  {
+   "type": "video",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Nuevo video: BTS",
+   "body": "ARIRANG 2026 Wrap-Up #방탄소년단 #BTS #ARIRANG2026 (YouTube)",
+   "title_en": "New video: BTS",
+   "body_en": "ARIRANG 2026 Wrap-Up #방탄소년단 #BTS #ARIRANG2026 (YouTube)",
+   "when": "2026-12-31T11:00:21Z",
+   "url": "https://www.youtube.com/watch?v=2AbUVEl1D6U"
+  },
+  {
+   "type": "video",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Nuevo video: ATEEZ",
+   "body": "ATEEZ(에이티즈) 2026 ATEEZ GALA (YouTube)",
+   "title_en": "New video: ATEEZ",
+   "body_en": "ATEEZ(에이티즈) 2026 ATEEZ GALA (YouTube)",
+   "when": "2026-12-31T09:59:06Z",
+   "url": "https://www.youtube.com/watch?v=Lt_a9t7uruM"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "[HOSHI TAMTAM] 호시 ‘TTEOKBOKKI’ 비하인드 (HOSHI's \"TTEOKBOKKI\" Recording & Video Shoot Sketch) (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "[HOSHI TAMTAM] 호시 ‘TTEOKBOKKI’ 비하인드 (HOSHI's \"TTEOKBOKKI\" Recording & Video Shoot Sketch) (YouTube)",
+   "when": "2026-12-31T09:14:55Z",
+   "url": "https://www.youtube.com/watch?v=obLNHx-K_HI"
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Nuevo video: TWICE",
+   "body": "2026 TWICE MOMO [MOMOheji] Behind (YouTube)",
+   "title_en": "New video: TWICE",
+   "body_en": "2026 TWICE MOMO [MOMOheji] Behind (YouTube)",
+   "when": "2026-12-31T09:00:01Z",
+   "url": "https://www.youtube.com/watch?v=hhR98z3jwQw"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "time to get back to 에겐남 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "time to get back to 에겐남 (YouTube)",
+   "when": "2026-12-31T08:59:55Z",
+   "url": "https://www.youtube.com/watch?v=33ttuxKq8SA"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "ちょ待って #JUNGWON #JAY #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "ちょ待って #JUNGWON #JAY #ENHYPEN (YouTube)",
+   "when": "2026-12-31T07:34:12Z",
+   "url": "https://www.youtube.com/watch?v=8Z2Eb0rIpKc"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "2026 사요나라 #JAKE #SUNOO #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "2026 사요나라 #JAKE #SUNOO #ENHYPEN (YouTube)",
+   "when": "2026-12-31T07:07:41Z",
+   "url": "https://www.youtube.com/watch?v=0kwXiQbdwqs"
+  },
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "크흑 #SUNGHOON #NI_KI #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "크흑 #SUNGHOON #NI_KI #ENHYPEN (YouTube)",
+   "when": "2026-12-31T06:39:50Z",
+   "url": "https://www.youtube.com/watch?v=3gA_kuxh1_U"
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "BTS ARIRANG: 4,83 millones de asistentes a conciertos en 2026 - KarloBag.eu (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "BTS ARIRANG: 4.83 million concert attendees in 2026 - KarloBag.eu (Google News)",
+   "when": "2026-12-31T06:16:12Z",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQS1FQW1sN0pueXphQ1BtejFQWUEwRXRVLTFJZWJHRm8wcWMxeVRxaElJVlp0R291RjZ5ZGI5eUFzeWdPUzdhWWpPM1hjZ1lkYkpCSkJQcmxUN19UcW15cEhTRElUOUdNcFZkYy04NVBsZDJSaDNnMVk1TUs0VkttR2NMNmxRcWEwYnoySDhsUTFBa0xFc1AwbWlBWFh2OEFSek8wNUh5SFlYRjVSYmVIQklpOFNnTWhM?oc=5",
+   "src_lang": "es",
+   "body_orig": "BTS ARIRANG: 4,83 millones de asistentes a conciertos en 2026 - KarloBag.eu (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "video",
    "group": "skz",
@@ -422,6 +560,20 @@
    "url": "https://www.youtube.com/watch?v=5MigXpFAEyU"
   },
   {
+   "type": "tour",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Gira: SEVENTEEN",
+   "body": "Pósters de la película Seventeen Tour 'Follow' Again to Cinemas, 2024 en el portal Kinoafisha - kinoafisha.info (Google Noticias)",
+   "title_en": "Tour: SEVENTEEN",
+   "body_en": "Posters for the film Seventeen Tour 'Follow' Again to Cinemas, 2024 on the Kinoafisha portal - kinoafisha.info (Google News)",
+   "when": "2026-12-29T04:41:11Z",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBELVBwLVVWS2FQX05uY1VodXJFbkd5UDRZQ1lON3BYakkwZkF1c25LSmpna2FHeWx4NHQ5eEJOR0RzVlhuZnJENTAxZnVaS0pBNkhMcUl6THlVM0NXVW40UWRsVzI?oc=5",
+   "src_lang": "es",
+   "body_orig": "Pósters de la película Seventeen Tour 'Follow' Again to Cinemas, 2024 en el portal Kinoafisha - kinoafisha.info (Google Noticias)",
+   "auto": true
+  },
+  {
    "type": "video",
    "group": "skz",
    "group_name": "Stray Kids",
@@ -556,152 +708,6 @@
    "src_lang": "ko",
    "body_orig": "BTS, víctimas de acoso durante su gira internacional… Big Hit: “No habrá acuerdo ni indulgencia” [Oficial] - 스타뉴스 (Google Noticias)",
    "auto": true
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "마카오에서 김선우 인생 간식 자만추 | 선우의 마카오 디저트 리뷰 🎂 - ENHYPEN (엔하이픈) (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "마카오에서 김선우 인생 간식 자만추 | 선우의 마카오 디저트 리뷰 🎂 - ENHYPEN (엔하이픈) (YouTube)",
-   "when": "2026-12-28T10:00:01Z",
-   "url": "https://www.youtube.com/watch?v=QfieESi8cp0"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "how can i be cat #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "how can i be cat #JxJ #정한X조슈아 #DREAMSCAPE (YouTube)",
-   "when": "2026-12-28T10:00:00Z",
-   "url": "https://www.youtube.com/watch?v=Vkr_ZZO-ZjI"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "#창빈 의 #FOR_EVER Challenge #승민 #SKZ_PLAYER (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "#창빈 의 #FOR_EVER Challenge #승민 #SKZ_PLAYER (YouTube)",
-   "when": "2026-12-28T09:59:05Z",
-   "url": "https://www.youtube.com/watch?v=05qqYzOpg-I"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[HOSHI TAMTAM] FASHION FILM 2026 HOLIDAY #3 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[HOSHI TAMTAM] FASHION FILM 2026 HOLIDAY #3 (YouTube)",
-   "when": "2026-12-28T09:44:56Z",
-   "url": "https://www.youtube.com/watch?v=t9JscnvzHJQ"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "[HOSHI TAMTAM] FASHION FILM 2026 HOLIDAY #2 (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "[HOSHI TAMTAM] FASHION FILM 2026 HOLIDAY #2 (YouTube)",
-   "when": "2026-12-28T09:34:54Z",
-   "url": "https://www.youtube.com/watch?v=S3CwlosmTL0"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "하얀 눈이 내려☃️🩵🩷 #TWICE #트와이스#NAYEON #나연 #MOMO #모모 (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "하얀 눈이 내려☃️🩵🩷 #TWICE #트와이스#NAYEON #나연 #MOMO #모모 (YouTube)",
-   "when": "2026-12-28T09:00:26Z",
-   "url": "https://www.youtube.com/watch?v=g7gH6MhEDjQ"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "카와이캣 #JUNGWON #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "카와이캣 #JUNGWON #ENHYPEN (YouTube)",
-   "when": "2026-12-28T07:06:24Z",
-   "url": "https://www.youtube.com/watch?v=cxnT_YmRs9E"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "원래 이런 거 해야 된다고 #CORTIS #코르티스 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "원래 이런 거 해야 된다고 #CORTIS #코르티스 (YouTube)",
-   "when": "2026-12-28T03:00:22Z",
-   "url": "https://www.youtube.com/watch?v=Mj8yDVJ9h-g"
-  },
-  {
-   "type": "tour",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Gira: ENHYPEN",
-   "body": "Gira mundial de Enhypen «Blood Saga» (2026) - IMDb (Google Noticias)",
-   "title_en": "Tour: ENHYPEN",
-   "body_en": "Enhypen World Tour 'Blood Saga' (2026) - IMDb (Google Noticias)",
-   "when": "2026-12-27T20:06:10Z",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53NWpST1JzbXlObTBuMEppMVpmV1d6YkRTSGU2SjlnSk5VQkZjNzBXUmtaSzBXVDdjM3l3czN2bjJnQkdDSlZveXk4SnVpd0l2U2FhVDVpMGx2RDB0SV9DcDRUZk9hS1p4YUp4LTZMTEtTcHdO?oc=5",
-   "src_lang": "en",
-   "body_orig": "Enhypen World Tour 'Blood Saga' (2026) - IMDb (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "live",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "BTS sube al escenario en Yakarta",
-   "body": "Yakarta. Hora aproximada, el show puede arrancar un poco antes o después.",
-   "title_en": "BTS goes on stage in Jakarta",
-   "body_en": "Jakarta. Approximate time, the show may start a little earlier or later.",
-   "when": "2026-12-27T16:44:42Z",
-   "url": null
-  },
-  {
-   "type": "next_stop",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "ENHYPEN sigue a Yakarta",
-   "body": "Cerró en Nagoya. Siguiente parada: Yakarta, Indonesia (23 ene 2027), a unos 5.572 km.",
-   "title_en": "ENHYPEN moves on to Jakarta",
-   "body_en": "Wrapped up in Nagoya. Next stop: Jakarta, Indonesia (Jan 23, 2027), about 5,572 km away.",
-   "when": "2026-12-27T16:44:42Z",
-   "url": null
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "ENGENE、本当に大好き💗 #BLOODSAGA_IN_AICHI #EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "ENGENE、本当に大好き💗 #BLOODSAGA_IN_AICHI #EN_WORLDTOUR_BLOODSAGA #ENHYPEN (YouTube)",
-   "when": "2026-12-27T12:20:48Z",
-   "url": "https://www.youtube.com/watch?v=mMALTAmw9UI"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "[PLAYLIST] 너 새해 첫곡 뭐 들을 거야? 난 스키즈의 행운 플레이리스트🍀 | Stray Kids (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "[PLAYLIST] 너 새해 첫곡 뭐 들을 거야? 난 스키즈의 행운 플레이리스트🍀 | Stray Kids (YouTube)",
-   "when": "2026-12-27T11:00:02Z",
-   "url": "https://www.youtube.com/watch?v=d7Vzwril9fQ"
   }
  ]
 }

@@ -58,7 +58,7 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-30T23:22:26Z",
- "last_run": "2026-12-31T06:29:56Z",
+ "last_run": "2026-12-31T14:51:53Z",
  "pages": {
   "Arirang World Tour": {
    "fetched": "2026-12-29T18:04:45Z",
@@ -737,7 +737,6 @@
  },
  "pending": {
   "bts": [
-   "The Red Bullet Tour",
    "Map of the Soul Tour",
    "Love Yourself World Tour",
    "2017 BTS Live Trilogy Episode III: The Wings Tour",
@@ -745,7 +744,6 @@
    "BTS World Tour: Love Yourself"
   ],
   "seventeen": [
-   "Music Bank World Tour",
    "New_ World Tour",
    "Ode to You World Tour",
    "Haru Japan Tour",
@@ -757,17 +755,15 @@
    "Follow Tour"
   ],
   "skz": [
-   "5-Star Dome Tour",
    "Maniac World Tour"
   ],
   "twice": [
-   "Twice 4th World Tour III",
    "Twicelights World Tour"
   ]
  },
  "rejected": {
   "2017 BTS Live Trilogy Episode III: The Wings Tour": "2026-12-12T02:45:43Z",
-  "5-Star Dome Tour": "2026-12-10T18:21:08Z",
+  "5-Star Dome Tour": "2026-12-31T14:51:53Z",
   "BTS World Tour: Love Yourself": "2026-12-12T17:54:39Z",
   "Be The Sun World Tour": "2026-12-16T22:40:03Z",
   "Blackpink Arena Tour 2018": "2026-12-23T17:37:43Z",
@@ -781,17 +777,17 @@
   "Love Yourself World Tour": "2026-12-11T09:23:21Z",
   "Maniac World Tour": "2026-12-11T09:23:21Z",
   "Map of the Soul Tour": "2026-12-10T18:21:08Z",
-  "Music Bank World Tour": "2026-12-31T06:29:56Z",
+  "Music Bank World Tour": "2026-12-31T14:51:53Z",
   "New_ World Tour": "2026-12-10T18:21:08Z",
   "Ode to You World Tour": "2026-12-11T09:23:21Z",
   "Ready to Be World Tour": "2026-12-23T17:37:43Z",
   "Right Here World Tour": "2026-12-12T17:54:39Z",
   "SVT Japan Arena Tour": "2026-12-12T17:54:39Z",
   "The Most Beautiful Moment in Life On Stage Tour": "2026-12-12T02:45:43Z",
-  "The Red Bullet Tour": "2026-12-10T03:09:49Z",
+  "The Red Bullet Tour": "2026-12-31T14:51:53Z",
   "The Wings Tour": "2026-12-31T06:29:56Z",
   "This Is For World Tour": "2026-12-30T23:22:26Z",
-  "Twice 4th World Tour III": "2026-12-10T18:21:08Z",
+  "Twice 4th World Tour III": "2026-12-31T14:51:53Z",
   "Twicelights World Tour": "2026-12-11T09:23:21Z",
   "Warning Tour": "2026-12-31T06:29:56Z"
  }

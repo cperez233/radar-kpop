@@ -1,19 +1,5 @@
 {
  "sent": {
-  "rel:ateez:2026-11-16|feed": "2026-11-16T11:39:02Z",
-  "rel:ateez:2026-11-16|ntfy": "2026-11-16T11:39:02Z",
-  "rel:ateez:2026-11-16|pub:radarkpop-ateez-music": "2026-11-16T11:39:02Z",
-  "rel:ateez:2026-11-16|foro": "2026-11-16T11:39:02Z",
-  "news:ae92b2cad56f82ba|feed": "2026-11-16T11:39:02Z",
-  "news:59b71e4373cff1cf|feed": "2026-11-16T11:39:02Z",
-  "news:28299ec00aa9ea21|feed": "2026-11-16T11:39:02Z",
-  "news:d80bd76553e6ed2e|feed": "2026-11-16T11:39:02Z",
-  "news:138338db15408028|feed": "2026-11-16T11:39:02Z",
-  "news:846b2480f7f0ba72|feed": "2026-11-16T11:39:02Z",
-  "news:f1f17845f2b9d0a0|feed": "2026-11-16T11:39:02Z",
-  "news:06d1e5a7f63809dc|feed": "2026-11-16T11:39:02Z",
-  "news:bb9a59535acd9b02|feed": "2026-11-16T11:39:02Z",
-  "news:94cc82efab69b885|feed": "2026-11-16T11:39:02Z",
   "weekly:2026-47|feed": "2026-11-16T21:18:01Z",
   "weekly:2026-47|ntfy": "2026-11-16T21:18:01Z",
   "weekly:2026-47|pub:radarkpop-semana": "2026-11-16T21:18:01Z",
@@ -2485,7 +2471,29 @@
   "news:ca35304067a39359|pub:radarkpop-newjeans-news": "2026-12-31T06:40:16Z",
   "news:ca35304067a39359|foro": "2026-12-31T06:40:16Z",
   "news:495e9795801655e8|feed": "2026-12-31T06:40:16Z",
-  "news:a6beacd8fa8bec69|feed": "2026-12-31T06:40:16Z"
+  "news:a6beacd8fa8bec69|feed": "2026-12-31T06:40:16Z",
+  "news:5d7e0f46bdbebdde|feed": "2026-12-31T15:03:20Z",
+  "news:5d7e0f46bdbebdde|ntfy": "2026-12-31T15:03:20Z",
+  "news:5d7e0f46bdbebdde|pub:radarkpop-bts-news": "2026-12-31T15:03:20Z",
+  "news:5d7e0f46bdbebdde|foro": "2026-12-31T15:03:20Z",
+  "news:9370dc0caa95e0c3|feed": "2026-12-31T15:03:20Z",
+  "news:9370dc0caa95e0c3|ntfy": "2026-12-31T15:03:20Z",
+  "news:9370dc0caa95e0c3|pub:radarkpop-bts-news": "2026-12-31T15:03:20Z",
+  "news:9370dc0caa95e0c3|foro": "2026-12-31T15:03:20Z",
+  "news:54ab9cae79a02adf|feed": "2026-12-31T15:03:20Z",
+  "news:54ab9cae79a02adf|ntfy": "2026-12-31T15:03:20Z",
+  "news:54ab9cae79a02adf|pub:radarkpop-seventeen-news": "2026-12-31T15:03:20Z",
+  "news:54ab9cae79a02adf|foro": "2026-12-31T15:03:20Z",
+  "news:6127861a7b8ae79d|feed": "2026-12-31T15:03:20Z",
+  "news:453e80ff396d681f|feed": "2026-12-31T15:03:20Z",
+  "news:692e4bc5c644cc67|feed": "2026-12-31T15:03:20Z",
+  "news:64640d33c7eaba0e|feed": "2026-12-31T15:03:20Z",
+  "news:195d6fd46af2e0db|feed": "2026-12-31T15:03:20Z",
+  "news:20e2aacbe0c059d3|feed": "2026-12-31T15:03:20Z",
+  "news:bb7ce17cdc99eaf4|feed": "2026-12-31T15:03:20Z",
+  "news:df78a130273634e0|feed": "2026-12-31T15:03:20Z",
+  "news:62867036d04605cb|feed": "2026-12-31T15:03:20Z",
+  "news:235087e3f0437c5d|feed": "2026-12-31T15:03:20Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3757,7 +3765,6 @@
   }
  },
  "news_seen": [
-  "c8a8f7ca48d623a9",
   "c8bab2a35f480f6c",
   "c8c3edbbf6d395fe",
   "c8c592fb9fb6bb6f",
@@ -4110,6 +4117,7 @@
   "df666f928552b97b",
   "df6bfad82972a10c",
   "df6d838f909c8278",
+  "df78a130273634e0",
   "df8f108d6b8836e9",
   "df91eb9facff7351",
   "df9f99baee686f44",
@@ -4562,41 +4570,6 @@
   {
    "g": "bts",
    "w": [
-    "audaz",
-    "camiseta",
-    "concierto",
-    "eyes",
-    "jimin",
-    "primer",
-    "rasgada",
-    "recortada",
-    "tirantes",
-    "vestuario",
-    "yakarta"
-   ],
-   "t": "2026-12-29T10:12:16Z"
-  },
-  {
-   "g": "seventeen",
-   "w": [
-    "2024",
-    "here",
-    "japan",
-    "kinoafisha",
-    "live",
-    "pelicula",
-    "portal",
-    "posters",
-    "right",
-    "tour",
-    "viewing",
-    "world"
-   ],
-   "t": "2026-12-29T10:12:16Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "army",
     "cine",
     "concierto",
@@ -4715,6 +4688,46 @@
     "ultima"
    ],
    "t": "2026-12-31T06:38:29Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2026",
+    "agoto",
+    "arirang",
+    "fans",
+    "funciones",
+    "gira",
+    "millones",
+    "reunio"
+   ],
+   "t": "2026-12-31T15:00:52Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2026",
+    "arirang",
+    "asistentes",
+    "conciertos",
+    "millones"
+   ],
+   "t": "2026-12-31T15:00:52Z"
+  },
+  {
+   "g": "seventeen",
+   "w": [
+    "2024",
+    "again",
+    "cinemas",
+    "follow",
+    "kinoafisha",
+    "pelicula",
+    "portal",
+    "posters",
+    "tour"
+   ],
+   "t": "2026-12-31T15:00:52Z"
   }
  ],
  "discord_threads": {
