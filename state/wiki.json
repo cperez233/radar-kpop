@@ -58,7 +58,7 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-30T23:22:26Z",
- "last_run": "2026-12-31T14:51:53Z",
+ "last_run": "2026-12-31T21:16:07Z",
  "pages": {
   "Arirang World Tour": {
    "fetched": "2026-12-29T18:04:45Z",
@@ -374,8 +374,8 @@
    "title": "List of NewJeans live performances"
   },
   "Lngshot": {
-   "fetched": "2026-12-31T06:29:56Z",
-   "revid": 1394181868,
+   "fetched": "2026-12-31T21:16:07Z",
+   "revid": 1394253292,
    "rows": [],
    "title": "Lngshot"
   },
@@ -737,14 +737,12 @@
  },
  "pending": {
   "bts": [
-   "Map of the Soul Tour",
    "Love Yourself World Tour",
    "2017 BTS Live Trilogy Episode III: The Wings Tour",
    "The Most Beautiful Moment in Life On Stage Tour",
    "BTS World Tour: Love Yourself"
   ],
   "seventeen": [
-   "New_ World Tour",
    "Ode to You World Tour",
    "Haru Japan Tour",
    "Ideal Cut Tour",
@@ -753,12 +751,6 @@
    "Right Here World Tour",
    "Be The Sun World Tour",
    "Follow Tour"
-  ],
-  "skz": [
-   "Maniac World Tour"
-  ],
-  "twice": [
-   "Twicelights World Tour"
   ]
  },
  "rejected": {
@@ -775,10 +767,10 @@
   "Ideal Cut Tour": "2026-12-12T02:45:43Z",
   "In Your Area World Tour": "2026-12-30T23:22:26Z",
   "Love Yourself World Tour": "2026-12-11T09:23:21Z",
-  "Maniac World Tour": "2026-12-11T09:23:21Z",
-  "Map of the Soul Tour": "2026-12-10T18:21:08Z",
+  "Maniac World Tour": "2026-12-31T21:16:07Z",
+  "Map of the Soul Tour": "2026-12-31T21:16:07Z",
   "Music Bank World Tour": "2026-12-31T14:51:53Z",
-  "New_ World Tour": "2026-12-10T18:21:08Z",
+  "New_ World Tour": "2026-12-31T21:16:07Z",
   "Ode to You World Tour": "2026-12-11T09:23:21Z",
   "Ready to Be World Tour": "2026-12-23T17:37:43Z",
   "Right Here World Tour": "2026-12-12T17:54:39Z",
@@ -788,7 +780,7 @@
   "The Wings Tour": "2026-12-31T06:29:56Z",
   "This Is For World Tour": "2026-12-30T23:22:26Z",
   "Twice 4th World Tour III": "2026-12-31T14:51:53Z",
-  "Twicelights World Tour": "2026-12-11T09:23:21Z",
+  "Twicelights World Tour": "2026-12-31T21:16:07Z",
   "Warning Tour": "2026-12-31T06:29:56Z"
  }
 }

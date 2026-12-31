@@ -1,17 +1,5 @@
 {
  "sent": {
-  "weekly:2026-47|feed": "2026-11-16T21:18:01Z",
-  "weekly:2026-47|ntfy": "2026-11-16T21:18:01Z",
-  "weekly:2026-47|pub:radarkpop-semana": "2026-11-16T21:18:01Z",
-  "weekly:2026-47|foro": "2026-11-16T21:18:01Z",
-  "rel:ateez:2026-11-17|feed": "2026-11-16T21:18:01Z",
-  "rel:ateez:2026-11-17|ntfy": "2026-11-16T21:18:01Z",
-  "rel:ateez:2026-11-17|pub:radarkpop-ateez-music": "2026-11-16T21:18:01Z",
-  "rel:ateez:2026-11-17|foro": "2026-11-16T21:18:01Z",
-  "news:34c65a50a44244aa|feed": "2026-11-16T21:18:01Z",
-  "news:ab1d6efa19457af1|feed": "2026-11-16T21:18:01Z",
-  "news:1a7056edbcf39a12|feed": "2026-11-16T21:18:01Z",
-  "news:ed199b017fc964f2|feed": "2026-11-16T21:18:01Z",
   "news:9fc50fbf40a57489|feed": "2026-11-17T04:01:38Z",
   "news:9fc50fbf40a57489|ntfy": "2026-11-17T04:01:38Z",
   "news:9fc50fbf40a57489|pub:radarkpop-bts-news": "2026-11-17T04:01:38Z",
@@ -2493,7 +2481,13 @@
   "news:bb7ce17cdc99eaf4|feed": "2026-12-31T15:03:20Z",
   "news:df78a130273634e0|feed": "2026-12-31T15:03:20Z",
   "news:62867036d04605cb|feed": "2026-12-31T15:03:20Z",
-  "news:235087e3f0437c5d|feed": "2026-12-31T15:03:20Z"
+  "news:235087e3f0437c5d|feed": "2026-12-31T15:03:20Z",
+  "news:9f7ad39cfa9679bc|feed": "2026-12-31T21:27:10Z",
+  "news:7bcaaead03f097ec|feed": "2026-12-31T21:27:10Z",
+  "news:ea97abb0c1ab529b|feed": "2026-12-31T21:27:10Z",
+  "news:824de7e000371d09|feed": "2026-12-31T21:27:10Z",
+  "news:09f0b364dbf8cb60|feed": "2026-12-31T21:27:10Z",
+  "news:ba1fb1274dbaac08|feed": "2026-12-31T21:27:10Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3765,7 +3759,6 @@
   }
  },
  "news_seen": [
-  "c8bab2a35f480f6c",
   "c8c3edbbf6d395fe",
   "c8c592fb9fb6bb6f",
   "c8c7e5d61ca24a51",
@@ -4256,6 +4249,7 @@
   "ea58d6de718840a0",
   "ea6abf6c33343bfe",
   "ea88499f5b8ad013",
+  "ea97abb0c1ab529b",
   "eaacbbf21eb48d17",
   "eab475e5ef5beb9f",
   "eabab8a3674fb6f3",
@@ -4567,20 +4561,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "army",
-    "cine",
-    "concierto",
-    "historias",
-    "salvo",
-    "tambien",
-    "vida",
-    "vivieron"
-   ],
-   "t": "2026-12-29T18:10:54Z"
-  },
   {
    "g": "bts",
    "w": [
