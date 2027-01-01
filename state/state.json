@@ -1,36 +1,5 @@
 {
  "sent": {
-  "news:9fc50fbf40a57489|feed": "2026-11-17T04:01:38Z",
-  "news:9fc50fbf40a57489|ntfy": "2026-11-17T04:01:38Z",
-  "news:9fc50fbf40a57489|pub:radarkpop-bts-news": "2026-11-17T04:01:38Z",
-  "news:9fc50fbf40a57489|foro": "2026-11-17T04:01:38Z",
-  "news:ffabd4c22a5f2209|feed": "2026-11-17T04:01:38Z",
-  "news:ffabd4c22a5f2209|ntfy": "2026-11-17T04:01:38Z",
-  "news:ffabd4c22a5f2209|pub:radarkpop-bts-news": "2026-11-17T04:01:38Z",
-  "news:ffabd4c22a5f2209|foro": "2026-11-17T04:01:38Z",
-  "news:d1a82289c3fb5cb7|feed": "2026-11-17T04:01:38Z",
-  "news:d1a82289c3fb5cb7|ntfy": "2026-11-17T04:01:38Z",
-  "news:d1a82289c3fb5cb7|pub:radarkpop-bts-news": "2026-11-17T04:01:38Z",
-  "news:d1a82289c3fb5cb7|foro": "2026-11-17T04:01:38Z",
-  "official:skz:comeback:2026-11-17|feed": "2026-11-17T04:01:38Z",
-  "official:skz:comeback:2026-11-17|ntfy": "2026-11-17T04:01:38Z",
-  "official:skz:comeback:2026-11-17|pub:radarkpop-skz-music": "2026-11-17T04:01:38Z",
-  "official:skz:comeback:2026-11-17|foro": "2026-11-17T04:01:38Z",
-  "official:twice:comeback:2026-11-17|feed": "2026-11-17T04:01:38Z",
-  "official:twice:comeback:2026-11-17|ntfy": "2026-11-17T04:01:38Z",
-  "official:twice:comeback:2026-11-17|pub:radarkpop-twice-music": "2026-11-17T04:01:38Z",
-  "official:twice:comeback:2026-11-17|foro": "2026-11-17T04:01:38Z",
-  "official:seventeen:comeback:2026-11-17|feed": "2026-11-17T04:01:38Z",
-  "official:seventeen:comeback:2026-11-17|ntfy": "2026-11-17T04:01:38Z",
-  "official:seventeen:comeback:2026-11-17|pub:radarkpop-seventeen-music": "2026-11-17T04:01:38Z",
-  "official:seventeen:comeback:2026-11-17|foro": "2026-11-17T04:01:38Z",
-  "official:ateez:comeback:2026-11-17|feed": "2026-11-17T04:01:38Z",
-  "official:ateez:comeback:2026-11-17|ntfy": "2026-11-17T04:01:38Z",
-  "official:ateez:comeback:2026-11-17|pub:radarkpop-ateez-music": "2026-11-17T04:01:38Z",
-  "official:ateez:comeback:2026-11-17|foro": "2026-11-17T04:01:38Z",
-  "news:2ff6cc12deb78a99|feed": "2026-11-17T04:01:38Z",
-  "news:dddfce81c7c4c59a|feed": "2026-11-17T04:01:38Z",
-  "news:1cd4d241d093701e|feed": "2026-11-17T04:01:38Z",
   "news:1030623fa5ddf09f|feed": "2026-11-17T13:11:43Z",
   "news:1030623fa5ddf09f|ntfy": "2026-11-17T13:11:43Z",
   "news:1030623fa5ddf09f|pub:radarkpop-bts-news": "2026-11-17T13:11:43Z",
@@ -2501,7 +2470,15 @@
   "news:8654e69d48963c2f|feed": "2027-01-01T02:12:03Z",
   "news:8654e69d48963c2f|ntfy": "2027-01-01T02:12:03Z",
   "news:8654e69d48963c2f|pub:radarkpop-bts-news": "2027-01-01T02:12:03Z",
-  "news:8654e69d48963c2f|foro": "2027-01-01T02:12:03Z"
+  "news:8654e69d48963c2f|foro": "2027-01-01T02:12:03Z",
+  "news:e800117cd7c4370e|feed": "2027-01-01T10:00:52Z",
+  "news:e77729cc3af82aca|feed": "2027-01-01T10:00:52Z",
+  "news:82134f14b7c71bcc|feed": "2027-01-01T10:00:52Z",
+  "news:87871f9db637dd40|feed": "2027-01-01T10:00:52Z",
+  "news:17ec06f941eb4adf|feed": "2027-01-01T10:00:52Z",
+  "news:9e1d66eba0e9d317|feed": "2027-01-01T10:00:52Z",
+  "news:2b2cd0146764c479|feed": "2027-01-01T10:00:52Z",
+  "news:292494f758af6345|feed": "2027-01-01T10:00:52Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3773,8 +3750,6 @@
   }
  },
  "news_seen": [
-  "c8c3edbbf6d395fe",
-  "c8c592fb9fb6bb6f",
   "c8c7e5d61ca24a51",
   "c8efc95d0789bdf1",
   "c8ffc17f0ad8113b",
@@ -4229,6 +4204,7 @@
   "e75abb3d2f6f0108",
   "e75b2f7e17be6f07",
   "e772c631232a5c98",
+  "e77729cc3af82aca",
   "e781304ba4f3dc07",
   "e798c915c0e174f7",
   "e79ab03f1bd48ae5",
@@ -4236,6 +4212,7 @@
   "e7c70f29ea1de8ed",
   "e7cc0d1d7c57fd56",
   "e7f469a5d2bd3b1e",
+  "e800117cd7c4370e",
   "e8010fd96c4da292",
   "e812418c96433e18",
   "e820ef418c4ff216",
@@ -4578,21 +4555,6 @@
   {
    "g": "bts",
    "w": [
-    "armys",
-    "cine",
-    "concierto",
-    "convierten",
-    "durante",
-    "estado",
-    "fiesta",
-    "mexico",
-    "ultimo"
-   ],
-   "t": "2026-12-30T03:55:10Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "20266",
     "balance",
     "bestie",
@@ -4721,6 +4683,21 @@
     "todos"
    ],
    "t": "2027-01-01T02:09:55Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "armys",
+    "cine",
+    "concierto",
+    "convierten",
+    "durante",
+    "estado",
+    "fiesta",
+    "mexico",
+    "ultimo"
+   ],
+   "t": "2027-01-01T09:59:00Z"
   }
  ],
  "discord_threads": {
