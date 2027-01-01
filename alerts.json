@@ -1,6 +1,42 @@
 {
- "updated_at": "2026-12-31T21:25:01Z",
+ "updated_at": "2027-01-01T02:09:55Z",
  "alerts": [
+  {
+   "type": "stop_today",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Hoy Stray Kids abre en Seúl",
+   "body": "Gocheok Sky Dome, Seúl. Hora aproximada, confirma en la boletería.",
+   "title_en": "Today Stray Kids opens in Seoul",
+   "body_en": "Gocheok Sky Dome, Seoul. Approximate time, check with the box office.",
+   "when": "2027-01-01T02:09:55Z",
+   "url": null
+  },
+  {
+   "type": "stop_today",
+   "group": "ateez",
+   "group_name": "ATEEZ",
+   "title": "Hoy ATEEZ abre en Incheon",
+   "body": "Incheon. Hora aproximada, confirma en la boletería.",
+   "title_en": "Today ATEEZ opens in Incheon",
+   "body_en": "Incheon. Approximate time, check with the box office.",
+   "when": "2027-01-01T02:09:55Z",
+   "url": null
+  },
+  {
+   "type": "tour",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Gira: BTS",
+   "body": "La gira de BTS rompió todos los récords: 4,83 millones de fans y una recaudación histórica - NewsDigitales (Google Noticias)",
+   "title_en": "Tour: BTS",
+   "body_en": "The BTS tour broke all records: 4.83 million fans and a historic collection - NewsDigitals (Google News)",
+   "when": "2026-12-31T22:30:00Z",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRFh6MmRKMVZ4Y2xOZFhuWm1PVmhQQWVWdHFhOWZaMmVDcjNXX0ZRZHlXLU05Q1hSbDIya0ktMEUtQTIwUmZmeGZjX3BGUlhncXBSWmFmdFd2U1V2WkRpb0IyLWlWaVhFd2VsVGU0NEZDN1hlYkU3NmpNbG9yOHNrR0haRkRVT19BWEhpc25FVUtiWkRia3ctcERuR1M4ZUFtTFcwSDB2OE5NY1BBRDh5YTRiUDRWT1E4Q01ObElRREdTU2U0Yl9YbGlYZnR2X2ZNUTZ6NWdRWFF5ZEE?oc=5",
+   "src_lang": "es",
+   "body_orig": "La gira de BTS rompió todos los récords: 4,83 millones de fans y una recaudación histórica - NewsDigitales (Google Noticias)",
+   "auto": true
+  },
   {
    "type": "video",
    "group": "enhypen",
@@ -663,42 +699,6 @@
    "src_lang": "es",
    "body_orig": "Pósters de la película Seventeen World Tour [Right Here] in Japan: Live Viewing, 2024 en el portal Kinoafisha - kinoafisha.info (Google Noticias)",
    "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS tiene la gira más taquillera de 2026, según Billboard - Xpectro (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS has the highest-grossing tour of 2026, according to Billboard - Xpectro (Google News)",
-   "when": "2026-12-28T20:42:16Z",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd0x5MGxMSVJ5ZzJRblI5WWt6SDA5WUN2SVZabEpBYmhLXzQ2WTVnakppUm9aYkUyNFpqci1Ib3QzOWlDd2Y2c1ptNkE2MTFGM29uZ202eGZsOTQ0VVJwcEpyT1NzZnkzczFiTTNrSzEtbDNwS1RvaUIycjdXWEhnVnQ5RUc3UQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS tiene la gira más taquillera de 2026, según Billboard - Xpectro (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "birthday",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "🎂 Hoy cumple Sana (TWICE)",
-   "body": "Cumple 30 años. ¡생일 축하해, Sana!",
-   "title_en": "🎂 It's Sana's birthday (TWICE)",
-   "body_en": "Turning 30. Happy birthday, Sana! 생일 축하해!",
-   "when": "2026-12-28T19:28:23Z",
-   "url": null
-  },
-  {
-   "type": "weekly",
-   "group": "radar",
-   "group_name": "Radar K-pop",
-   "title": "📅 Tu semana K-pop",
-   "body": "🎤 Stray Kids en Seúl (1 ene 2027, 2 ene 2027)\n🎤 ATEEZ en Incheon (1 ene 2027, 22 ene 2027, 23 ene 2027, 25 ene 2027)\n🎂 Sana (TWICE) cumple 30 el 29 dic\n🎂 V (BTS) cumple 31 el 30 dic\n🎂 Joshua (SEVENTEEN) cumple 31 el 30 dic\n🎂 Jisoo (BLACKPINK) cumple 32 el 3 ene 2027\n🎂 Juhoon (CORTIS) cumple 19 el 3 ene 2027",
-   "title_en": "📅 Your K-pop week",
-   "body_en": "🎤 Stray Kids in Seoul (Jan 1, 2027, Jan 2, 2027)\n🎤 ATEEZ in Incheon (Jan 1, 2027, Jan 22, 2027, Jan 23, 2027, Jan 25, 2027)\n🎂 Sana (TWICE) turns 30 on Dec 29\n🎂 V (BTS) turns 31 on Dec 30\n🎂 Joshua (SEVENTEEN) turns 31 on Dec 30\n🎂 Jisoo (BLACKPINK) turns 32 on Jan 3, 2027\n🎂 Juhoon (CORTIS) turns 19 on Jan 3, 2027",
-   "when": "2026-12-28T19:28:23Z",
-   "url": null
   }
  ]
 }

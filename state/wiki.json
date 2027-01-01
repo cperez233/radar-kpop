@@ -58,12 +58,21 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-30T23:22:26Z",
- "last_run": "2026-12-31T21:16:07Z",
+ "last_run": "2027-01-01T02:01:20Z",
  "pages": {
   "Arirang World Tour": {
-   "fetched": "2026-12-29T18:04:45Z",
-   "revid": 1393875896,
+   "fetched": "2027-01-01T02:01:20Z",
+   "revid": 1394277172,
    "rows": [
+    {
+     "cancelled": false,
+     "city": "Kuala Lumpur",
+     "city_link": "Kuala Lumpur",
+     "country": "",
+     "date": "2026-12-12",
+     "venue": "TM National Stadium",
+     "venue_link": "Bukit Jalil National Stadium"
+    },
     {
      "cancelled": false,
      "city": "Bangkok",
@@ -737,14 +746,10 @@
  },
  "pending": {
   "bts": [
-   "Love Yourself World Tour",
-   "2017 BTS Live Trilogy Episode III: The Wings Tour",
    "The Most Beautiful Moment in Life On Stage Tour",
    "BTS World Tour: Love Yourself"
   ],
   "seventeen": [
-   "Ode to You World Tour",
-   "Haru Japan Tour",
    "Ideal Cut Tour",
    "SVT Japan Arena Tour",
    "Diamond Edge World Tour",
@@ -754,7 +759,7 @@
   ]
  },
  "rejected": {
-  "2017 BTS Live Trilogy Episode III: The Wings Tour": "2026-12-12T02:45:43Z",
+  "2017 BTS Live Trilogy Episode III: The Wings Tour": "2027-01-01T02:01:20Z",
   "5-Star Dome Tour": "2026-12-31T14:51:53Z",
   "BTS World Tour: Love Yourself": "2026-12-12T17:54:39Z",
   "Be The Sun World Tour": "2026-12-16T22:40:03Z",
@@ -763,15 +768,15 @@
   "Diamond Edge World Tour": "2026-12-12T17:54:39Z",
   "Dominate World Tour": "2026-12-31T06:29:56Z",
   "Follow Tour": "2026-12-16T22:40:03Z",
-  "Haru Japan Tour": "2026-12-12T02:45:43Z",
+  "Haru Japan Tour": "2027-01-01T02:01:20Z",
   "Ideal Cut Tour": "2026-12-12T02:45:43Z",
   "In Your Area World Tour": "2026-12-30T23:22:26Z",
-  "Love Yourself World Tour": "2026-12-11T09:23:21Z",
+  "Love Yourself World Tour": "2027-01-01T02:01:20Z",
   "Maniac World Tour": "2026-12-31T21:16:07Z",
   "Map of the Soul Tour": "2026-12-31T21:16:07Z",
   "Music Bank World Tour": "2026-12-31T14:51:53Z",
   "New_ World Tour": "2026-12-31T21:16:07Z",
-  "Ode to You World Tour": "2026-12-11T09:23:21Z",
+  "Ode to You World Tour": "2027-01-01T02:01:20Z",
   "Ready to Be World Tour": "2026-12-23T17:37:43Z",
   "Right Here World Tour": "2026-12-12T17:54:39Z",
   "SVT Japan Arena Tour": "2026-12-12T17:54:39Z",

@@ -2487,7 +2487,21 @@
   "news:ea97abb0c1ab529b|feed": "2026-12-31T21:27:10Z",
   "news:824de7e000371d09|feed": "2026-12-31T21:27:10Z",
   "news:09f0b364dbf8cb60|feed": "2026-12-31T21:27:10Z",
-  "news:ba1fb1274dbaac08|feed": "2026-12-31T21:27:10Z"
+  "news:ba1fb1274dbaac08|feed": "2026-12-31T21:27:10Z",
+  "today:skz:skz-wiki-20270101-seul|feed": "2027-01-01T02:12:03Z",
+  "today:skz:skz-wiki-20270101-seul|ntfy": "2027-01-01T02:12:03Z",
+  "today:skz:skz-wiki-20270101-seul|pub:radarkpop-skz-shows": "2027-01-01T02:12:03Z",
+  "today:skz:skz-wiki-20270101-seul|pub:radarkpop-pais-coreadelsur": "2027-01-01T02:12:03Z",
+  "today:skz:skz-wiki-20270101-seul|foro": "2027-01-01T02:12:03Z",
+  "today:ateez:ateez-auto-20270101-incheon|feed": "2027-01-01T02:12:03Z",
+  "today:ateez:ateez-auto-20270101-incheon|ntfy": "2027-01-01T02:12:03Z",
+  "today:ateez:ateez-auto-20270101-incheon|pub:radarkpop-ateez-shows": "2027-01-01T02:12:03Z",
+  "today:ateez:ateez-auto-20270101-incheon|pub:radarkpop-pais-coreadelsur": "2027-01-01T02:12:03Z",
+  "today:ateez:ateez-auto-20270101-incheon|foro": "2027-01-01T02:12:03Z",
+  "news:8654e69d48963c2f|feed": "2027-01-01T02:12:03Z",
+  "news:8654e69d48963c2f|ntfy": "2027-01-01T02:12:03Z",
+  "news:8654e69d48963c2f|pub:radarkpop-bts-news": "2027-01-01T02:12:03Z",
+  "news:8654e69d48963c2f|foro": "2027-01-01T02:12:03Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4564,21 +4578,6 @@
   {
    "g": "bts",
    "w": [
-    "2026",
-    "ano",
-    "arirang",
-    "conquista",
-    "exitoso",
-    "firma",
-    "historia",
-    "tour",
-    "world"
-   ],
-   "t": "2026-12-29T23:50:30Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "armys",
     "cine",
     "concierto",
@@ -4708,6 +4707,20 @@
     "tour"
    ],
    "t": "2026-12-31T15:00:52Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "fans",
+    "gira",
+    "historica",
+    "millones",
+    "recaudacion",
+    "records",
+    "rompio",
+    "todos"
+   ],
+   "t": "2027-01-01T02:09:55Z"
   }
  ],
  "discord_threads": {
