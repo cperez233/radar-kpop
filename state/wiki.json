@@ -58,7 +58,7 @@
  ],
  "fails": 0,
  "last_discovery": "2026-12-30T23:22:26Z",
- "last_run": "2027-01-01T09:50:15Z",
+ "last_run": "2027-01-01T18:00:01Z",
  "pages": {
   "Arirang World Tour": {
    "fetched": "2027-01-01T02:01:20Z",
@@ -744,24 +744,17 @@
    "title": "Run It World Tour"
   }
  },
- "pending": {
-  "seventeen": [
-   "Diamond Edge World Tour",
-   "Right Here World Tour",
-   "Be The Sun World Tour",
-   "Follow Tour"
-  ]
- },
+ "pending": {},
  "rejected": {
   "2017 BTS Live Trilogy Episode III: The Wings Tour": "2027-01-01T02:01:20Z",
   "5-Star Dome Tour": "2026-12-31T14:51:53Z",
   "BTS World Tour: Love Yourself": "2027-01-01T09:50:15Z",
-  "Be The Sun World Tour": "2026-12-16T22:40:03Z",
+  "Be The Sun World Tour": "2027-01-01T18:00:01Z",
   "Blackpink Arena Tour 2018": "2026-12-23T17:37:43Z",
   "Born Pink World Tour": "2026-12-23T17:37:43Z",
-  "Diamond Edge World Tour": "2026-12-12T17:54:39Z",
+  "Diamond Edge World Tour": "2027-01-01T18:00:01Z",
   "Dominate World Tour": "2026-12-31T06:29:56Z",
-  "Follow Tour": "2026-12-16T22:40:03Z",
+  "Follow Tour": "2027-01-01T18:00:01Z",
   "Haru Japan Tour": "2027-01-01T02:01:20Z",
   "Ideal Cut Tour": "2027-01-01T09:50:15Z",
   "In Your Area World Tour": "2026-12-30T23:22:26Z",
@@ -772,7 +765,7 @@
   "New_ World Tour": "2026-12-31T21:16:07Z",
   "Ode to You World Tour": "2027-01-01T02:01:20Z",
   "Ready to Be World Tour": "2026-12-23T17:37:43Z",
-  "Right Here World Tour": "2026-12-12T17:54:39Z",
+  "Right Here World Tour": "2027-01-01T18:00:01Z",
   "SVT Japan Arena Tour": "2027-01-01T09:50:15Z",
   "The Most Beautiful Moment in Life On Stage Tour": "2027-01-01T09:50:15Z",
   "The Red Bullet Tour": "2026-12-31T14:51:53Z",
