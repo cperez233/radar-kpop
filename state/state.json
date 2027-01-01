@@ -1,6 +1,5 @@
 {
  "sent": {
-  "news:ab4414c204efcadb|feed": "2026-11-17T21:50:09Z",
   "official:skz:comeback:2026-11-18|feed": "2026-11-18T03:32:12Z",
   "official:skz:comeback:2026-11-18|ntfy": "2026-11-18T03:32:12Z",
   "official:skz:comeback:2026-11-18|pub:radarkpop-skz-music": "2026-11-18T03:32:12Z",
@@ -2462,7 +2461,11 @@
   "news:dfa83da60b9267bc|feed": "2027-01-01T18:06:46Z",
   "news:b081e17d98edbfe7|feed": "2027-01-01T18:06:46Z",
   "news:a1ed07285106b215|feed": "2027-01-01T18:06:46Z",
-  "news:184f02b4f6c75e19|feed": "2027-01-01T18:06:46Z"
+  "news:184f02b4f6c75e19|feed": "2027-01-01T18:06:46Z",
+  "news:4832da68d46a1533|feed": "2027-01-01T23:38:04Z",
+  "news:4832da68d46a1533|ntfy": "2027-01-01T23:38:04Z",
+  "news:4832da68d46a1533|pub:radarkpop-bts-news": "2027-01-01T23:38:04Z",
+  "news:4832da68d46a1533|foro": "2027-01-01T23:38:04Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4539,50 +4542,6 @@
   {
    "g": "bts",
    "w": [
-    "20266",
-    "balance",
-    "bestie",
-    "emotiva",
-    "entretenimiento",
-    "mundo",
-    "pie",
-    "regreso",
-    "remontada",
-    "rescene",
-    "sigue"
-   ],
-   "t": "2026-12-30T23:31:32Z"
-  },
-  {
-   "g": "enhypen",
-   "w": [
-    "2027",
-    "blood",
-    "entradas",
-    "gira",
-    "jakarta",
-    "saga"
-   ],
-   "t": "2026-12-30T23:31:32Z"
-  },
-  {
-   "g": "enhypen",
-   "w": [
-    "2026",
-    "blood",
-    "kinoafisha",
-    "pelicula",
-    "portal",
-    "posters",
-    "saga",
-    "tour",
-    "world"
-   ],
-   "t": "2026-12-30T23:31:32Z"
-  },
-  {
-   "g": "bts",
-   "w": [
     "agotado",
     "ano",
     "ciudades",
@@ -4682,6 +4641,25 @@
     "ultimo"
    ],
    "t": "2027-01-01T09:59:00Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "concierto"
+   ],
+   "t": "2027-01-01T23:37:34Z"
+  },
+  {
+   "g": "enhypen",
+   "w": [
+    "2027",
+    "blood",
+    "entradas",
+    "gira",
+    "jakarta",
+    "saga"
+   ],
+   "t": "2027-01-01T23:37:34Z"
   }
  ],
  "discord_threads": {

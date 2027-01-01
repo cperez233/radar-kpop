@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T18:06:37Z",
+ "updated_at": "2027-01-01T23:37:34Z",
  "alerts": [
   {
    "type": "roster",
@@ -102,6 +102,20 @@
    "body_en": "웰컴 투 뷔슐랭 #BTS #방탄소년단 #RunBTS #달려라방탄 #달방 (YouTube)",
    "when": "2027-01-01T11:01:21Z",
    "url": "https://www.youtube.com/watch?v=WlIs3WPMx4I"
+  },
+  {
+   "type": "latam",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Latinoamérica: BTS",
+   "body": "bts concierto - Perú Informa (Google Noticias)",
+   "title_en": "Latin America: BTS",
+   "body_en": "bts concert - Perú Informa (Google News)",
+   "when": "2027-01-01T09:44:44Z",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbks0UDk1aDYxanFiZ25wQUZ3UjBfeEYxeFlSN09jYXZibGNicG1OSHlqNk1NN3Y2Z0kzMTJUMnIyMEZEcmVfV0s4QWJPaTFWSFBncGFBM0dpQzV6NUtOZExZcVpuUjN2akk1Ri02eXpoVS1yaGtfYWdoT1ZYZ0JOeHVBc2V3R3NYN01EVzNOY2hKb0NGd0Y0bjhOYjVZZ3ZwMFIw?oc=5",
+   "src_lang": "es",
+   "body_orig": "bts concierto - Perú Informa (Google Noticias)",
+   "auto": true
   },
   {
    "type": "video",
@@ -682,17 +696,6 @@
    "src_lang": "es",
    "body_orig": "“BTS también me salvó la vida”: las historias de las ARMY que vivieron el concierto en cine - El Frente (Google Noticias)",
    "auto": true
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "조슈아 (JOSHUA) '24hours' Official MV (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "조슈아 (JOSHUA) '24hours' Official MV (YouTube)",
-   "when": "2026-12-29T16:10:16Z",
-   "url": "https://www.youtube.com/watch?v=IrnVahVtcMY"
   }
  ]
 }
