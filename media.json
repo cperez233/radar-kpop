@@ -1,7 +1,34 @@
 {
- "updated_at": "2027-01-02T10:53:28Z",
+ "updated_at": "2027-01-02T17:19:14Z",
  "sample": false,
  "items": [
+  {
+   "type": "video",
+   "group": "skz",
+   "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
+   "date": "2027-01-02",
+   "published": "2027-01-02T13:57:55Z",
+   "url": "https://www.youtube.com/watch?v=9STqXkVh5sk",
+   "image": "https://i.ytimg.com/vi/9STqXkVh5sk/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
+   "date": "2027-01-02",
+   "published": "2027-01-02T13:57:04Z",
+   "url": "https://www.youtube.com/watch?v=Rbr3p3VgxOg",
+   "image": "https://i.ytimg.com/vi/Rbr3p3VgxOg/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
+   "date": "2027-01-02",
+   "published": "2027-01-02T13:56:22Z",
+   "url": "https://www.youtube.com/watch?v=ysvuM5eDGXA",
+   "image": "https://i.ytimg.com/vi/ysvuM5eDGXA/hqdefault.jpg"
+  },
   {
    "type": "video",
    "group": "twice",
@@ -14,11 +41,29 @@
   {
    "type": "video",
    "group": "lngshot",
+   "title": "LNGSHOT in 2026 MAMA | Behind the Scenes",
+   "date": "2027-01-02",
+   "published": "2027-01-02T11:00:02Z",
+   "url": "https://www.youtube.com/watch?v=3OKpxyspAZY",
+   "image": "https://i.ytimg.com/vi/3OKpxyspAZY/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
    "title": "ᴄᴀɴ’ᴛ ᴡᴀɪᴛ ᴛᴏ ᴍᴇᴇᴛ ʏᴏᴜ🤖🤖 #LNGSHOT #WOOJIN #LOUIS",
    "date": "2027-01-02",
    "published": "2027-01-02T03:00:21Z",
    "url": "https://www.youtube.com/watch?v=7KMIeeLFSO4",
    "image": "https://i.ytimg.com/vi/7KMIeeLFSO4/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "title": "[버노니 뭐하니?] 거꾸리!",
+   "date": "2027-01-02",
+   "published": "2027-01-02T11:00:00Z",
+   "url": "https://www.youtube.com/watch?v=6QRtPoEc7Pg",
+   "image": "https://i.ytimg.com/vi/6QRtPoEc7Pg/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -32,11 +77,29 @@
   {
    "type": "video",
    "group": "cortis",
-   "title": "우리도 1년 뒤면 성인 #CORTIS #코르티스",
+   "title": "[BDAY Project] 성인식",
    "date": "2027-01-02",
-   "published": "2027-01-02T04:00:37Z",
-   "url": "https://www.youtube.com/watch?v=6uVMUtDY3uc",
-   "image": "https://i.ytimg.com/vi/6uVMUtDY3uc/hqdefault.jpg"
+   "published": "2027-01-02T15:00:02Z",
+   "url": "https://www.youtube.com/watch?v=Xt1vs5dGZ7E",
+   "image": "https://i.ytimg.com/vi/Xt1vs5dGZ7E/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "title": "so ready for red carpet #CORTIS #코르티스",
+   "date": "2027-01-02",
+   "published": "2027-01-02T14:00:05Z",
+   "url": "https://www.youtube.com/watch?v=_ZiH3AaUIE8",
+   "image": "https://i.ytimg.com/vi/_ZiH3AaUIE8/hqdefault.jpg"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "title": "헐리우드스타여",
+   "date": "2027-01-02",
+   "published": "2027-01-02T11:59:57Z",
+   "url": "https://www.youtube.com/watch?v=5pq0GPNAe6k",
+   "image": "https://i.ytimg.com/vi/5pq0GPNAe6k/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -67,48 +130,12 @@
   },
   {
    "type": "video",
-   "group": "skz",
-   "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
-   "date": "2027-01-01",
-   "published": "2027-01-01T15:16:46Z",
-   "url": "https://www.youtube.com/watch?v=VqoJa-fLlyw",
-   "image": "https://i.ytimg.com/vi/VqoJa-fLlyw/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
-   "date": "2027-01-01",
-   "published": "2027-01-01T15:16:17Z",
-   "url": "https://www.youtube.com/watch?v=B09eOmdBs0Q",
-   "image": "https://i.ytimg.com/vi/B09eOmdBs0Q/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "title": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞",
-   "date": "2027-01-01",
-   "published": "2027-01-01T15:14:34Z",
-   "url": "https://www.youtube.com/watch?v=W_DLr6rO8WI",
-   "image": "https://i.ytimg.com/vi/W_DLr6rO8WI/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "lngshot",
    "title": "let’s goooo this my shhhh🌀 #LNGSHOT #Bananas",
    "date": "2027-01-01",
    "published": "2027-01-01T09:00:22Z",
    "url": "https://www.youtube.com/watch?v=TJaEGIRqj38",
    "image": "https://i.ytimg.com/vi/TJaEGIRqj38/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "lngshot",
-   "title": "All I need at ✌️✊ is my crew #LNGSHOT #BooThang",
-   "date": "2027-01-01",
-   "published": "2027-01-01T03:00:16Z",
-   "url": "https://www.youtube.com/watch?v=CK_ulXi_qVU",
-   "image": "https://i.ytimg.com/vi/CK_ulXi_qVU/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -139,24 +166,6 @@
   },
   {
    "type": "video",
-   "group": "cortis",
-   "title": "코어 누구 고를 거예요 #CORTIS #코르티스",
-   "date": "2027-01-01",
-   "published": "2027-01-01T14:00:22Z",
-   "url": "https://www.youtube.com/watch?v=CAcov-5nafU",
-   "image": "https://i.ytimg.com/vi/CAcov-5nafU/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "title": "2026_cartalk",
-   "date": "2027-01-01",
-   "published": "2027-01-01T11:59:56Z",
-   "url": "https://www.youtube.com/watch?v=PRWWigvzZ2g",
-   "image": "https://i.ytimg.com/vi/PRWWigvzZ2g/hqdefault.jpg"
-  },
-  {
-   "type": "video",
    "group": "twice",
    "title": "Happy 2027, ONCE!",
    "date": "2026-12-31",
@@ -181,15 +190,6 @@
    "published": "2026-12-31T12:59:57Z",
    "url": "https://www.youtube.com/watch?v=ttYE5lDjFvE",
    "image": "https://i.ytimg.com/vi/ttYE5lDjFvE/hqdefault.jpg"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "title": "[HOSHI TAMTAM] 호시 ‘TTEOKBOKKI’ 비하인드 (HOSHI's \"TTEOKBOKKI\" Recording & Video Shoot Sketch)",
-   "date": "2026-12-31",
-   "published": "2026-12-31T09:14:55Z",
-   "url": "https://www.youtube.com/watch?v=obLNHx-K_HI",
-   "image": "https://i.ytimg.com/vi/obLNHx-K_HI/hqdefault.jpg"
   },
   {
    "type": "video",
@@ -235,7 +235,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/38/c0/b438c0b1-c345-a172-14fc-757acf302887/mzaf_9159848860457120494.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2027-01-02T10"
+   "ytm_try": "2027-01-02T17"
   },
   {
    "type": "music",
@@ -319,7 +319,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/ee/17/daee178d-6dec-129f-67c3-a0df92c1bff4/mzaf_9031439663005733210.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2027-01-02T10"
+   "ytm_try": "2027-01-02T17"
   },
   {
    "type": "music",
@@ -343,7 +343,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/64/5e/d9645eaa-a9a6-96cc-96e6-34ba3fa8e250/mzaf_3699861929949260841.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2027-01-02T10"
+   "ytm_try": "2027-01-02T17"
   },
   {
    "type": "music",
@@ -392,7 +392,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2027-01-02T10"
+   "ytm_try": "2027-01-02T17"
   },
   {
    "type": "music",
@@ -410,7 +410,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/da/cc/badacc4d-875c-edcd-5004-39e477c9baa9/mzaf_6290537565215650350.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2027-01-02T10",
+   "ytm_try": "2027-01-02T17",
    "sp_try": "2027-01-02"
   },
   {
@@ -430,7 +430,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ee/a1/0feea18a-66e3-5364-919e-f56685c0d2d2/mzaf_2926928018918726965.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2027-01-02T10"
+   "ytm_try": "2027-01-02T17"
   },
   {
    "type": "music",
@@ -459,7 +459,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2027-01-02T10"
+   "ytm_try": "2027-01-02T17"
   },
   {
    "type": "music",
@@ -477,7 +477,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c9/79/6ac97982-749a-b44d-dbd4-25a4bad8d1a1/mzaf_130015778819592854.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2027-01-02T10",
+   "ytm_try": "2027-01-02T17",
    "sp_try": "2027-01-02"
   },
   {
@@ -517,7 +517,7 @@
      "p": ""
     }
    ],
-   "ytm_try": "2027-01-02T10"
+   "ytm_try": "2027-01-02T17"
   },
   {
    "type": "video",
@@ -682,7 +682,7 @@
    "url": "https://music.apple.com/us/album/twice-best-album-best-2015-2025-japanese-ver/6803033398",
    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/25/63/d4256363-1db3-8798-504b-17a90e7d463b/1200214831288.jpg/300x300bb.jpg",
    "ytm_v": 6,
-   "ytm_try": "2027-01-02T10",
+   "ytm_try": "2027-01-02T17",
    "sp_try": "2027-01-02"
   },
   {
@@ -1295,7 +1295,7 @@
      "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/6e/b6/ca6eb65d-1886-b446-6d6c-e5af212f44f6/mzaf_6521200481313476122.plus.aac.p.m4a"
     }
    ],
-   "ytm_try": "2027-01-02T10"
+   "ytm_try": "2027-01-02T17"
   },
   {
    "type": "music",

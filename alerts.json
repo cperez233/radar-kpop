@@ -1,6 +1,127 @@
 {
- "updated_at": "2027-01-02T11:01:19Z",
+ "updated_at": "2027-01-02T17:29:47Z",
  "alerts": [
+  {
+   "type": "next_stop",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Stray Kids sigue a Nonthaburi (Bangkok)",
+   "body": "Cerró en Seúl. Siguiente parada: Nonthaburi (Bangkok), Tailandia (16 ene 2027, 17 ene 2027), a unos 3.693 km.",
+   "title_en": "Stray Kids moves on to Nonthaburi (Bangkok)",
+   "body_en": "Wrapped up in Seoul. Next stop: Nonthaburi (Bangkok), Thailand (Jan 16, 2027, Jan 17, 2027), about 3,693 km away.",
+   "when": "2027-01-02T17:29:47Z",
+   "url": null
+  },
+  {
+   "type": "birthday",
+   "group": "blackpink",
+   "group_name": "BLACKPINK",
+   "title": "🎂 Hoy cumple Jisoo (BLACKPINK)",
+   "body": "Cumple 32 años. ¡생일 축하해, Jisoo!",
+   "title_en": "🎂 It's Jisoo's birthday (BLACKPINK)",
+   "body_en": "Turning 32. Happy birthday, Jisoo! 생일 축하해!",
+   "when": "2027-01-02T17:29:47Z",
+   "url": null
+  },
+  {
+   "type": "birthday",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "🎂 Hoy cumple Juhoon (CORTIS)",
+   "body": "Cumple 19 años. ¡생일 축하해, Juhoon!",
+   "title_en": "🎂 It's Juhoon's birthday (CORTIS)",
+   "body_en": "Turning 19. Happy birthday, Juhoon! 생일 축하해!",
+   "when": "2027-01-02T17:29:47Z",
+   "url": null
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "[BDAY Project] 성인식 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "[BDAY Project] 성인식 (YouTube)",
+   "when": "2027-01-02T15:00:02Z",
+   "url": "https://www.youtube.com/watch?v=Xt1vs5dGZ7E"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "so ready for red carpet #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "so ready for red carpet #CORTIS #코르티스 (YouTube)",
+   "when": "2027-01-02T14:00:05Z",
+   "url": "https://www.youtube.com/watch?v=_ZiH3AaUIE8"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞ (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞ (YouTube)",
+   "when": "2027-01-02T13:57:55Z",
+   "url": "https://www.youtube.com/watch?v=9STqXkVh5sk"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞ (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞ (YouTube)",
+   "when": "2027-01-02T13:57:04Z",
+   "url": "https://www.youtube.com/watch?v=Rbr3p3VgxOg"
+  },
+  {
+   "type": "video",
+   "group": "skz",
+   "group_name": "Stray Kids",
+   "title": "Nuevo video: Stray Kids",
+   "body": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞ (YouTube)",
+   "title_en": "New video: Stray Kids",
+   "body_en": "Stray Kids World Tour ＜RUN IT SEOUL SPECIAL＞ (YouTube)",
+   "when": "2027-01-02T13:56:22Z",
+   "url": "https://www.youtube.com/watch?v=ysvuM5eDGXA"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "헐리우드스타여 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "헐리우드스타여 (YouTube)",
+   "when": "2027-01-02T11:59:57Z",
+   "url": "https://www.youtube.com/watch?v=5pq0GPNAe6k"
+  },
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "LNGSHOT in 2026 MAMA | Behind the Scenes (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "LNGSHOT in 2026 MAMA | Behind the Scenes (YouTube)",
+   "when": "2027-01-02T11:00:02Z",
+   "url": "https://www.youtube.com/watch?v=3OKpxyspAZY"
+  },
+  {
+   "type": "video",
+   "group": "seventeen",
+   "group_name": "SEVENTEEN",
+   "title": "Nuevo video: SEVENTEEN",
+   "body": "[버노니 뭐하니?] 거꾸리! (YouTube)",
+   "title_en": "New video: SEVENTEEN",
+   "body_en": "[버노니 뭐하니?] 거꾸리! (YouTube)",
+   "when": "2027-01-02T11:00:00Z",
+   "url": "https://www.youtube.com/watch?v=6QRtPoEc7Pg"
+  },
   {
    "type": "video",
    "group": "enhypen",
@@ -563,136 +684,6 @@
    "body_en": "CORTIS (코르티스) ‘상남자 (Boy In Luv)’ Dance Practice | 원곡 : BTS (방탄소년단) (YouTube)",
    "when": "2026-12-30T23:59:58Z",
    "url": "https://www.youtube.com/watch?v=cBWrXLhsWYs"
-  },
-  {
-   "type": "comeback",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Comeback: BTS",
-   "body": "El regreso de BTS, que sigue en pie, y la remontada emotiva de Rescene y Bestie [Balance del mundo del entretenimiento 2026⑥] - 스타뉴스 (Google Noticias)",
-   "title_en": "Comeback: BTS",
-   "body_en": "The return of BTS, which is still standing, and the emotional comeback of Rescene and Bestie [Review of the world of entertainment 2026⑥] - 스타뉴스 (Google News)",
-   "when": "2026-12-30T21:55:09Z",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zRjR3RVhoZDNKSEU4blJOeWxvM1dGRkhZNW4xQXJ0XzN5aDJDOGVjTXh3RjdGa2RlRU5qS1NkLWJhOGFSR1d6UGhSbjNENElwSDhxUXJldGJnS21ST0Utb1Fub21xd0xKaFpmWjR0aE0zOW5tcGw0SQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "El regreso de BTS, que sigue en pie, y la remontada emotiva de Rescene y Bestie [Balance del mundo del entretenimiento 2026⑥] - 스타뉴스 (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Gira: ENHYPEN",
-   "body": "ENHYPEN Jakarta 2027: entradas para la gira BLOOD SAGA - KarloBag.eu (Google Noticias)",
-   "title_en": "Tour: ENHYPEN",
-   "body_en": "ENHYPEN Jakarta 2027: BLOOD SAGA tour tickets - KarloBag.eu (Google News)",
-   "when": "2026-12-30T18:28:57Z",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVGI0THZzNndqWmN6NVZObG9CLVNUQXVWTXhrS1hsRW94NUgyZENtbHdwOGVOVzRYMVU3ZEVIbWJ2QmpKWHRhY1lKRXdsd0hRak02ODFMaU1Qa0pHZEY5RGgwcUI3UFVNSzJ0YXJaNGxiLVVOV0kwYWhKTnJ6V1dzQ0NhaWVSTkh3d1ZkYmlaalJxZVVQaVdtYkRvdjE2SnJw?oc=5",
-   "src_lang": "es",
-   "body_orig": "ENHYPEN Jakarta 2027: entradas para la gira BLOOD SAGA - KarloBag.eu (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "video",
-   "group": "cortis",
-   "group_name": "CORTIS",
-   "title": "Nuevo video: CORTIS",
-   "body": "thanks COER! y’ll made us vibe like this 특별 국제 음악상·SNS 대상 Grand Prix at 68th JAPAN RECORD AWARDS🏆🏆 (YouTube)",
-   "title_en": "New video: CORTIS",
-   "body_en": "thanks COER! y’ll made us vibe like this 특별 국제 음악상·SNS 대상 Grand Prix at 68th JAPAN RECORD AWARDS🏆🏆 (YouTube)",
-   "when": "2026-12-30T14:39:52Z",
-   "url": "https://www.youtube.com/watch?v=GDf_Sf2RQXY"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "어느 때보다 뜨거웠던 2026 하반기 팟캐스트로 돌아보기 🎙️ | 반기결산 - ENHYPEN (엔하이픈) (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "어느 때보다 뜨거웠던 2026 하반기 팟캐스트로 돌아보기 🎙️ | 반기결산 - ENHYPEN (엔하이픈) (YouTube)",
-   "when": "2026-12-30T14:00:02Z",
-   "url": "https://www.youtube.com/watch?v=A2sP2nPksig"
-  },
-  {
-   "type": "video",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "Nuevo video: SEVENTEEN",
-   "body": "Goodbye 2026, Hello 2027 ◠‿◠ (YouTube)",
-   "title_en": "New video: SEVENTEEN",
-   "body_en": "Goodbye 2026, Hello 2027 ◠‿◠ (YouTube)",
-   "when": "2026-12-30T13:00:03Z",
-   "url": "https://www.youtube.com/watch?v=zn01oey-RNE"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "やっぱりENGENEが最高！#CDJ2627 #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "やっぱりENGENEが最高！#CDJ2627 #ENHYPEN (YouTube)",
-   "when": "2026-12-30T12:53:49Z",
-   "url": "https://www.youtube.com/watch?v=lII5wf-4q1Y"
-  },
-  {
-   "type": "video",
-   "group": "enhypen",
-   "group_name": "ENHYPEN",
-   "title": "Nuevo video: ENHYPEN",
-   "body": "WELCOME, 2027🍀✨🎉 #ENHYPEN (YouTube)",
-   "title_en": "New video: ENHYPEN",
-   "body_en": "WELCOME, 2027🍀✨🎉 #ENHYPEN (YouTube)",
-   "when": "2026-12-30T12:44:27Z",
-   "url": "https://www.youtube.com/watch?v=VESwUL6EcuI"
-  },
-  {
-   "type": "video",
-   "group": "ateez",
-   "group_name": "ATEEZ",
-   "title": "Nuevo video: ATEEZ",
-   "body": "ATEEZ(에이티즈) log_logbook#249 (YouTube)",
-   "title_en": "New video: ATEEZ",
-   "body_en": "ATEEZ(에이티즈) log_logbook#249 (YouTube)",
-   "when": "2026-12-30T09:59:23Z",
-   "url": "https://www.youtube.com/watch?v=keMt0NvIM_0"
-  },
-  {
-   "type": "video",
-   "group": "skz",
-   "group_name": "Stray Kids",
-   "title": "Nuevo video: Stray Kids",
-   "body": "#LE_SSERAFIM #KIMCHAEWON 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @LESSERAFIM_official (YouTube)",
-   "title_en": "New video: Stray Kids",
-   "body_en": "#LE_SSERAFIM #KIMCHAEWON 님의 #FOR_EVER Challenge #승민 #SKZ_PLAYER @LESSERAFIM_official (YouTube)",
-   "when": "2026-12-30T09:29:34Z",
-   "url": "https://www.youtube.com/watch?v=aWOuOKtAIvk"
-  },
-  {
-   "type": "video",
-   "group": "twice",
-   "group_name": "TWICE",
-   "title": "Nuevo video: TWICE",
-   "body": "MISAMO \"2026 KBS MUSIC BANK GLOBAL FESTIVAL IN JAPAN\" Final Rehearsal (Identity + Confetti) (YouTube)",
-   "title_en": "New video: TWICE",
-   "body_en": "MISAMO \"2026 KBS MUSIC BANK GLOBAL FESTIVAL IN JAPAN\" Final Rehearsal (Identity + Confetti) (YouTube)",
-   "when": "2026-12-30T09:00:10Z",
-   "url": "https://www.youtube.com/watch?v=ZTFgKNEu8aI"
-  },
-  {
-   "type": "latam",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Latinoamérica: BTS",
-   "body": "Armys convierten cine del Estado de México en una fiesta durante el último concierto de BTS - El Sol de México (Google Noticias)",
-   "title_en": "Latin America: BTS",
-   "body_en": "Armys turn cinema in the State of Mexico into a party during the last BTS concert - El Sol de México (Google News)",
-   "when": "2026-12-30T02:49:56Z",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb1BwN2ZvLU5IUXlDYnBNVjBfcmF2WWtON2c2cVQ3RFRYbG1MWURxMnNva1pBSGQwVjlYQjVsYlUwLXVfMTJiUU9nSW9iaDRRZlBkM09lcnBtY0RsNTF1b0xJTW1nZ0E0Y1RnUF9sc1RPeHEwOTBhY0R5OGgzcW5JTW1qaFhIMVNjT3RyRzhxRlowdVplN1FVLXNMZTM4UWNlc2hCWjJ6WjFIYnhVWm9LaDdVdzBINFVXVjFaQjNGUW8yT0hKODJNaUNwNElBT2NVb0Ytb2pINA?oc=5",
-   "src_lang": "es",
-   "body_orig": "Armys convierten cine del Estado de México en una fiesta durante el último concierto de BTS - El Sol de México (Google Noticias)",
-   "auto": true
   }
  ]
 }

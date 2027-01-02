@@ -1,37 +1,5 @@
 {
  "sent": {
-  "news:0d39fdb3a9e7c187|feed": "2026-11-18T12:12:41Z",
-  "news:0d39fdb3a9e7c187|ntfy": "2026-11-18T12:12:41Z",
-  "news:0d39fdb3a9e7c187|pub:radarkpop-bts-news": "2026-11-18T12:12:41Z",
-  "news:0d39fdb3a9e7c187|foro": "2026-11-18T12:12:41Z",
-  "news:6a2c5338f32535f1|feed": "2026-11-18T12:12:41Z",
-  "news:6a2c5338f32535f1|ntfy": "2026-11-18T12:12:41Z",
-  "news:6a2c5338f32535f1|pub:radarkpop-skz-news": "2026-11-18T12:12:41Z",
-  "news:6a2c5338f32535f1|foro": "2026-11-18T12:12:41Z",
-  "official:skz:tour:2026-11-18|feed": "2026-11-18T12:12:41Z",
-  "official:skz:tour:2026-11-18|ntfy": "2026-11-18T12:12:41Z",
-  "official:skz:tour:2026-11-18|pub:radarkpop-skz-shows": "2026-11-18T12:12:41Z",
-  "official:skz:tour:2026-11-18|foro": "2026-11-18T12:12:41Z",
-  "official:ateez:comeback:2026-11-18|feed": "2026-11-18T12:12:41Z",
-  "official:ateez:comeback:2026-11-18|ntfy": "2026-11-18T12:12:41Z",
-  "official:ateez:comeback:2026-11-18|pub:radarkpop-ateez-music": "2026-11-18T12:12:41Z",
-  "official:ateez:comeback:2026-11-18|foro": "2026-11-18T12:12:41Z",
-  "news:32d2b8142dfff845|feed": "2026-11-18T12:12:41Z",
-  "news:2b48357a23b61f80|feed": "2026-11-18T12:12:41Z",
-  "news:fb5b69e204f8fb4a|feed": "2026-11-18T12:12:41Z",
-  "news:31f1f6a02802a89a|feed": "2026-11-18T12:12:41Z",
-  "news:0b944c104a2bdc75|feed": "2026-11-18T12:12:41Z",
-  "news:326204048bd36038|feed": "2026-11-18T12:12:41Z",
-  "news:0f1d263026dfe120|feed": "2026-11-18T12:12:41Z",
-  "news:93613e739895215f|feed": "2026-11-18T12:12:41Z",
-  "news:79f4dc4868a46c7d|feed": "2026-11-18T12:12:41Z",
-  "news:99a0318c195ee7a0|feed": "2026-11-18T12:12:41Z",
-  "news:286f9a81497b945e|feed": "2026-11-18T12:12:41Z",
-  "news:d9f9984aa12546d8|feed": "2026-11-18T12:12:41Z",
-  "news:076beb68b1c86c63|feed": "2026-11-18T12:12:41Z",
-  "news:6e86902a1fdfa7ff|feed": "2026-11-18T12:12:41Z",
-  "news:c943ebf14111003e|feed": "2026-11-18T12:12:41Z",
-  "news:75efc74ea10ce106|feed": "2026-11-18T12:12:41Z",
   "new:skz:skz-auto-20261119-munich|feed": "2026-11-18T20:39:28Z",
   "new:skz:skz-auto-20261119-munich|ntfy": "2026-11-18T20:39:28Z",
   "new:skz:skz-auto-20261119-munich|pub:radarkpop-skz-shows": "2026-11-18T20:39:28Z",
@@ -2457,7 +2425,27 @@
   "news:f3abeaeb04772dae|feed": "2027-01-02T03:47:21Z",
   "news:2f720b1748bbacfb|feed": "2027-01-02T03:47:21Z",
   "news:120d8a1560116c2d|feed": "2027-01-02T11:03:08Z",
-  "news:2f47f6b6cdbfca57|feed": "2027-01-02T11:03:08Z"
+  "news:2f47f6b6cdbfca57|feed": "2027-01-02T11:03:08Z",
+  "next:skz:skz-wiki-20270102-seul|feed": "2027-01-02T17:33:35Z",
+  "next:skz:skz-wiki-20270102-seul|ntfy": "2027-01-02T17:33:35Z",
+  "next:skz:skz-wiki-20270102-seul|pub:radarkpop-skz-shows": "2027-01-02T17:33:35Z",
+  "next:skz:skz-wiki-20270102-seul|foro": "2027-01-02T17:33:35Z",
+  "bday:blackpink:jisoo:2027|feed": "2027-01-02T17:33:35Z",
+  "bday:blackpink:jisoo:2027|ntfy": "2027-01-02T17:33:35Z",
+  "bday:blackpink:jisoo:2027|pub:radarkpop-blackpink-members": "2027-01-02T17:33:35Z",
+  "bday:blackpink:jisoo:2027|foro": "2027-01-02T17:33:35Z",
+  "bday:cortis:juhoon:2027|feed": "2027-01-02T17:33:35Z",
+  "bday:cortis:juhoon:2027|ntfy": "2027-01-02T17:33:35Z",
+  "bday:cortis:juhoon:2027|pub:radarkpop-cortis-members": "2027-01-02T17:33:35Z",
+  "bday:cortis:juhoon:2027|foro": "2027-01-02T17:33:35Z",
+  "news:28fc3fd587d37641|feed": "2027-01-02T17:33:35Z",
+  "news:c6b61fff827601fc|feed": "2027-01-02T17:33:35Z",
+  "news:e5a23fe0a2ab073b|feed": "2027-01-02T17:33:35Z",
+  "news:39aee1f4fe9ae7eb|feed": "2027-01-02T17:33:35Z",
+  "news:87d3866ec7766384|feed": "2027-01-02T17:33:35Z",
+  "news:40f20257c8bf5820|feed": "2027-01-02T17:33:35Z",
+  "news:109039ca138cd585|feed": "2027-01-02T17:33:35Z",
+  "news:b4b05aceca86efbc|feed": "2027-01-02T17:33:35Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3729,7 +3717,6 @@
   }
  },
  "news_seen": [
-  "c8ffc17f0ad8113b",
   "c900372433f3974c",
   "c917979fed8e5d11",
   "c92fce943c2cb151",
@@ -4162,6 +4149,7 @@
   "e5768d48c71e00c1",
   "e5789247add0c92f",
   "e598d71578d4d304",
+  "e5a23fe0a2ab073b",
   "e5ad2bda2a82e939",
   "e5d09cc7b85528f3",
   "e614778ee510832b",
@@ -4531,46 +4519,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "2026",
-    "agoto",
-    "arirang",
-    "fans",
-    "funciones",
-    "gira",
-    "millones",
-    "reunio"
-   ],
-   "t": "2026-12-31T15:00:52Z"
-  },
-  {
-   "g": "bts",
-   "w": [
-    "2026",
-    "arirang",
-    "asistentes",
-    "conciertos",
-    "millones"
-   ],
-   "t": "2026-12-31T15:00:52Z"
-  },
-  {
-   "g": "seventeen",
-   "w": [
-    "2024",
-    "again",
-    "cinemas",
-    "follow",
-    "kinoafisha",
-    "pelicula",
-    "portal",
-    "posters",
-    "tour"
-   ],
-   "t": "2026-12-31T15:00:52Z"
-  },
   {
    "g": "bts",
    "w": [
