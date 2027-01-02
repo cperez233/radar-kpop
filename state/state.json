@@ -1,21 +1,5 @@
 {
  "sent": {
-  "official:skz:comeback:2026-11-18|feed": "2026-11-18T03:32:12Z",
-  "official:skz:comeback:2026-11-18|ntfy": "2026-11-18T03:32:12Z",
-  "official:skz:comeback:2026-11-18|pub:radarkpop-skz-music": "2026-11-18T03:32:12Z",
-  "official:skz:comeback:2026-11-18|foro": "2026-11-18T03:32:12Z",
-  "official:twice:comeback:2026-11-18|feed": "2026-11-18T03:32:12Z",
-  "official:twice:comeback:2026-11-18|ntfy": "2026-11-18T03:32:12Z",
-  "official:twice:comeback:2026-11-18|pub:radarkpop-twice-music": "2026-11-18T03:32:12Z",
-  "official:twice:comeback:2026-11-18|foro": "2026-11-18T03:32:12Z",
-  "official:lngshot:comeback:2026-11-18|feed": "2026-11-18T03:32:12Z",
-  "official:lngshot:comeback:2026-11-18|ntfy": "2026-11-18T03:32:12Z",
-  "official:lngshot:comeback:2026-11-18|pub:radarkpop-lngshot-music": "2026-11-18T03:32:12Z",
-  "official:lngshot:comeback:2026-11-18|foro": "2026-11-18T03:32:12Z",
-  "official:seventeen:comeback:2026-11-18|feed": "2026-11-18T03:32:12Z",
-  "official:seventeen:comeback:2026-11-18|ntfy": "2026-11-18T03:32:12Z",
-  "official:seventeen:comeback:2026-11-18|pub:radarkpop-seventeen-music": "2026-11-18T03:32:12Z",
-  "official:seventeen:comeback:2026-11-18|foro": "2026-11-18T03:32:12Z",
   "news:0d39fdb3a9e7c187|feed": "2026-11-18T12:12:41Z",
   "news:0d39fdb3a9e7c187|ntfy": "2026-11-18T12:12:41Z",
   "news:0d39fdb3a9e7c187|pub:radarkpop-bts-news": "2026-11-18T12:12:41Z",
@@ -2465,7 +2449,13 @@
   "news:4832da68d46a1533|feed": "2027-01-01T23:38:04Z",
   "news:4832da68d46a1533|ntfy": "2027-01-01T23:38:04Z",
   "news:4832da68d46a1533|pub:radarkpop-bts-news": "2027-01-01T23:38:04Z",
-  "news:4832da68d46a1533|foro": "2027-01-01T23:38:04Z"
+  "news:4832da68d46a1533|foro": "2027-01-01T23:38:04Z",
+  "news:5ac1090675e96aa6|feed": "2027-01-02T03:47:21Z",
+  "news:5ac1090675e96aa6|ntfy": "2027-01-02T03:47:21Z",
+  "news:5ac1090675e96aa6|pub:radarkpop-bts-news": "2027-01-02T03:47:21Z",
+  "news:5ac1090675e96aa6|foro": "2027-01-02T03:47:21Z",
+  "news:f3abeaeb04772dae|feed": "2027-01-02T03:47:21Z",
+  "news:2f720b1748bbacfb|feed": "2027-01-02T03:47:21Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -3737,7 +3727,6 @@
   }
  },
  "news_seen": [
-  "c8efc95d0789bdf1",
   "c8ffc17f0ad8113b",
   "c900372433f3974c",
   "c917979fed8e5d11",
@@ -4362,6 +4351,7 @@
   "f381ee34ae69ad71",
   "f397b51565e8a596",
   "f3a257401cc0bcf8",
+  "f3abeaeb04772dae",
   "f3acd7d6afac73f8",
   "f3eb3c91608708ca",
   "f408ff5a62b30dea",
@@ -4660,6 +4650,21 @@
     "saga"
    ],
    "t": "2027-01-01T23:37:34Z"
+  },
+  {
+   "g": "bts",
+   "w": [
+    "2027",
+    "conciertos",
+    "confirmados",
+    "detalles",
+    "fecha",
+    "mexico",
+    "pop",
+    "prepara",
+    "recibir"
+   ],
+   "t": "2027-01-02T03:47:11Z"
   }
  ],
  "discord_threads": {

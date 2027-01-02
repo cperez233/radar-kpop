@@ -1,6 +1,28 @@
 {
- "updated_at": "2027-01-01T23:37:34Z",
+ "updated_at": "2027-01-02T03:47:11Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "lngshot",
+   "group_name": "LNGSHOT",
+   "title": "Nuevo video: LNGSHOT",
+   "body": "ᴄᴀɴ’ᴛ ᴡᴀɪᴛ ᴛᴏ ᴍᴇᴇᴛ ʏᴏᴜ🤖🤖 #LNGSHOT #WOOJIN #LOUIS (YouTube)",
+   "title_en": "New video: LNGSHOT",
+   "body_en": "ᴄᴀɴ’ᴛ ᴡᴀɪᴛ ᴛᴏ ᴍᴇᴇᴛ ʏᴏᴜ🤖🤖 #LNGSHOT #WOOJIN #LOUIS (YouTube)",
+   "when": "2027-01-02T03:00:21Z",
+   "url": "https://www.youtube.com/watch?v=7KMIeeLFSO4"
+  },
+  {
+   "type": "video",
+   "group": "twice",
+   "group_name": "TWICE",
+   "title": "Nuevo video: TWICE",
+   "body": "💜👑🎂 #TWICE #트와이스 #SANA #사나 (YouTube)",
+   "title_en": "New video: TWICE",
+   "body_en": "💜👑🎂 #TWICE #트와이스 #SANA #사나 (YouTube)",
+   "when": "2027-01-02T03:00:10Z",
+   "url": "https://www.youtube.com/watch?v=Ruwox9_IZ74"
+  },
   {
    "type": "roster",
    "group": "seventeen",
@@ -13,6 +35,20 @@
    "url": null,
    "src_lang": "es",
    "body_orig": "Termina su servicio hoy. ¡Bienvenido de vuelta!",
+   "auto": true
+  },
+  {
+   "type": "latam",
+   "group": "bts",
+   "group_name": "BTS",
+   "title": "Latinoamérica: BTS",
+   "body": "México se prepara para recibir más K-pop en 2027: fecha y detalles de los conciertos confirmados - Infobae (Google Noticias)",
+   "title_en": "Latin America: BTS",
+   "body_en": "Mexico is preparing to receive more K-pop in 2027: date and details of confirmed concerts - Infobae (Google News)",
+   "when": "2027-01-01T17:02:00Z",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVA5Y3hQc3BRcUFYOHpWRlVPVFBSbTVMMnRaY3JsVXRlcjB6UW1iZ1dUMFhZRGtTN21oak10bk9GenpJUVdJM2dCNm5ZZG1OSVZDOEc3eXV4TU1rbzZaWTlYRWtJeTJrbkxmQnFPVnZoLU1vT3VuVjBaYXdQakY2bzI5b3M3eml5RkYyWXJYaHpMbXlTR2dNQ0RBTlo5VnpnYVRhSEtxNm5uUjJlbTBTZEMwa3FsaVhDSHI4d1lYOEtRZFZ1Ql9rMEVZZnpvc05PZU0zb9IB7wFBVV95cUxOVTUtNzhQMGVJdXdhWk1WZUoybng3TF95S1ZtUlhKNUtIRlVZVVdIajR0b3gwWnFDRFZESm54ZDVJNEo0SFExUjBaTzA2aHFTdXIzMnVFWDNfSk9EaGtTR1QzVlFhOVQ1aEJQVU5vcENhaVRVZlhWTkFhUGZ3T00ySDJ6bTFoNlNBdUtUMUR0b0hoSktQaTl6LUs1b2loeDJPZGpOR0tZSXZUNDZBMDhoVXZiOVBSWi1GUWFkbmpUQ0Z0WDB4QkgycWJQdE5tZ2xEbGhFWHRhUDdCUzctQWJZMGFGVXdINXhKV0t1Wk90SQ?oc=5",
+   "src_lang": "es",
+   "body_orig": "México se prepara para recibir más K-pop en 2027: fecha y detalles de los conciertos confirmados - Infobae (Google Noticias)",
    "auto": true
   },
   {
@@ -657,45 +693,6 @@
    "body_en": "Turning 31. Happy birthday, V! 생일 축하해!",
    "when": "2026-12-29T18:10:54Z",
    "url": null
-  },
-  {
-   "type": "birthday",
-   "group": "seventeen",
-   "group_name": "SEVENTEEN",
-   "title": "🎂 Hoy cumple Joshua (SEVENTEEN)",
-   "body": "Cumple 31 años. ¡생일 축하해, Joshua!",
-   "title_en": "🎂 It's Joshua's birthday (SEVENTEEN)",
-   "body_en": "Turning 31. Happy birthday, Joshua! 생일 축하해!",
-   "when": "2026-12-29T18:10:54Z",
-   "url": null
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "BTS conquista 2026 y firma el año más exitoso de su historia con ARIRANG World Tour - El Grafico (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "BTS conquers 2026 and signs the most successful year in its history with ARIRANG World Tour - El Grafico (Google News)",
-   "when": "2026-12-29T17:28:00Z",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY3RjY0FlLTB0U0pUaXdabmUzeVNqZHpZRDlrOWZ3NFpOUXBnUDdTbUpmVU9sRllQS0JpMldzemVqRm9PZjE3eHNxV2pPMGRYUS1xTGZwZmtvOUJQX3U0VXMwbVhiMzZpSG5ITkI0ajQwOHVHb1VNTU1KNmE1LTVYVmcwT3lWYUpCQ3lKLUcydXU4a0kwREpFd2UyUUFxcHlpUTBxd3owM1NyeWg1RnF1UkMtRU9uR1VCejlxWjdqMms1Xzhhb0R1Tm9yV0RaUQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "BTS conquista 2026 y firma el año más exitoso de su historia con ARIRANG World Tour - El Grafico (Google Noticias)",
-   "auto": true
-  },
-  {
-   "type": "tour",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "Gira: BTS",
-   "body": "“BTS también me salvó la vida”: las historias de las ARMY que vivieron el concierto en cine - El Frente (Google Noticias)",
-   "title_en": "Tour: BTS",
-   "body_en": "“BTS also saved my life”: the stories of the ARMYs who experienced the concert at the cinema - El Frente (Google News)",
-   "when": "2026-12-29T17:20:29Z",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMDFRS2ZwN1A4eXdTSTlIck1CQzdnbG1VQlBvUTRMNndxc0pnbHB3RkxVY0JHaGQ1RjZ6dGVkTVplb2kwdDFaLXpwZEFhN0pfWC1nZEVRemo3ZElGZXdxaHBoVXg0LXNVNVRwR0NlMnQ0SEhHckYzdnJwei0wSjVSenM0NXVYV3FEd3drU3RrU3BBY3R5bGhHdEl6TU5tQ1VqbC1mRVRMN0U4UWJKS0hGUjZITQ?oc=5",
-   "src_lang": "es",
-   "body_orig": "“BTS también me salvó la vida”: las historias de las ARMY que vivieron el concierto en cine - El Frente (Google Noticias)",
-   "auto": true
   }
  ]
 }
