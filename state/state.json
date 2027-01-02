@@ -2455,7 +2455,9 @@
   "news:5ac1090675e96aa6|pub:radarkpop-bts-news": "2027-01-02T03:47:21Z",
   "news:5ac1090675e96aa6|foro": "2027-01-02T03:47:21Z",
   "news:f3abeaeb04772dae|feed": "2027-01-02T03:47:21Z",
-  "news:2f720b1748bbacfb|feed": "2027-01-02T03:47:21Z"
+  "news:2f720b1748bbacfb|feed": "2027-01-02T03:47:21Z",
+  "news:120d8a1560116c2d|feed": "2027-01-02T11:03:08Z",
+  "news:2f47f6b6cdbfca57|feed": "2027-01-02T11:03:08Z"
  },
  "snapshot": {
   "bts-20261009-lima": {
@@ -4529,40 +4531,6 @@
   "ffff12b083c9a4d9"
  ],
  "news_topics": [
-  {
-   "g": "bts",
-   "w": [
-    "agotado",
-    "ano",
-    "ciudades",
-    "conciertos",
-    "este",
-    "gira",
-    "millones",
-    "moviliza",
-    "mundial",
-    "personas"
-   ],
-   "t": "2026-12-31T06:38:29Z"
-  },
-  {
-   "g": "newjeans",
-   "w": [
-    "abre",
-    "actriz",
-    "boca",
-    "este",
-    "fin",
-    "hare",
-    "hora",
-    "mano",
-    "minji",
-    "regreso",
-    "todo",
-    "ultima"
-   ],
-   "t": "2026-12-31T06:38:29Z"
-  },
   {
    "g": "bts",
    "w": [

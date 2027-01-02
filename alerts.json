@@ -1,6 +1,28 @@
 {
- "updated_at": "2027-01-02T03:47:11Z",
+ "updated_at": "2027-01-02T11:01:19Z",
  "alerts": [
+  {
+   "type": "video",
+   "group": "enhypen",
+   "group_name": "ENHYPEN",
+   "title": "Nuevo video: ENHYPEN",
+   "body": "🔫 #JAKE #ENHYPEN (YouTube)",
+   "title_en": "New video: ENHYPEN",
+   "body_en": "🔫 #JAKE #ENHYPEN (YouTube)",
+   "when": "2027-01-02T08:00:27Z",
+   "url": "https://www.youtube.com/watch?v=dzc1p0C0Hfs"
+  },
+  {
+   "type": "video",
+   "group": "cortis",
+   "group_name": "CORTIS",
+   "title": "Nuevo video: CORTIS",
+   "body": "우리도 1년 뒤면 성인 #CORTIS #코르티스 (YouTube)",
+   "title_en": "New video: CORTIS",
+   "body_en": "우리도 1년 뒤면 성인 #CORTIS #코르티스 (YouTube)",
+   "when": "2027-01-02T04:00:37Z",
+   "url": "https://www.youtube.com/watch?v=6uVMUtDY3uc"
+  },
   {
    "type": "video",
    "group": "lngshot",
@@ -671,28 +693,6 @@
    "src_lang": "es",
    "body_orig": "Armys convierten cine del Estado de México en una fiesta durante el último concierto de BTS - El Sol de México (Google Noticias)",
    "auto": true
-  },
-  {
-   "type": "next_stop",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "BTS sigue a Melbourne",
-   "body": "Cerró en Yakarta. Siguiente parada: Melbourne, Australia (10 feb 2027, 12 feb 2027, 13 feb 2027), a unos 5.206 km.",
-   "title_en": "BTS moves on to Melbourne",
-   "body_en": "Wrapped up in Jakarta. Next stop: Melbourne, Australia (Feb 10, 2027, Feb 12, 2027, Feb 13, 2027), about 5,206 km away.",
-   "when": "2026-12-29T18:10:54Z",
-   "url": null
-  },
-  {
-   "type": "birthday",
-   "group": "bts",
-   "group_name": "BTS",
-   "title": "🎂 Hoy cumple V (BTS)",
-   "body": "Cumple 31 años. ¡생일 축하해, V!",
-   "title_en": "🎂 It's V's birthday (BTS)",
-   "body_en": "Turning 31. Happy birthday, V! 생일 축하해!",
-   "when": "2026-12-29T18:10:54Z",
-   "url": null
   }
  ]
 }
